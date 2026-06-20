@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise C2 — Tamper-Evident Black Box</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Plotly -->
+    <script src="https://cdn.plot.ly/plotly-2.32.0.min.js"></script>
+    
+    <!-- Leaflet for Geospatial Map -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Three.js for Digital Twin -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand">
+                <span class="icon-logo">🧊</span>
+                <div>
+                    <h1>CRYONODE</h1>
+                    <span class="badge">Phase 3 C2</span>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <button class="nav-item active" data-view="fleet-view">🌍 Geospatial Fleet</button>
+                <button class="nav-item" data-view="twin-view">🧊 Digital Twin</button>
+                <button class="nav-item" data-view="ledger-view">📜 Immutable Ledger</button>
+                <button class="nav-item" data-view="operations-view">⚙️ Fleet Operations</button>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="status-indicator">
+                    <span class="pulse-dot"></span> Live MQTT Stream
+                </div>
+                <div class="auth-status">Identity: Zero Trust ECDSA</div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            
+            <!-- 1. Geospatial Fleet View -->
+            <section id="fleet-view" class="view-section active">
+                <header class="view-header">
+                    <h2>Global Fleet Tracking</h2>
+                    <p>Real-time location and status of all deployed cold-chain black boxes.</p>
+                </header>
+                <div class="card map-card">
+                    <div id="fleetMap" style="height: 600px; width: 100%; border-radius: 12px;"></div>
+                </div>
+            </section>
+
+            <!-- 2. Digital Twin View -->
+            <section id="twin-view" class="view-section">
+                <header class="view-header">
+                    <h2>Live Digital Twin (DEV-CC-LIVE-001)</h2>
+                    <p>WebGL spatial twin mirroring the exact kinematic state of the active payload.</p>
+                </header>
+                <div class="twin-grid">
+                    <div class="card twin-canvas-card">
+                        <div id="twinCanvas" style="height: 500px; width: 100%;"></div>
+                    </div>
+                    <div class="card telemetry-card">
+                        <h3>Live Telemetry Stream</h3>
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <div class="stat-value" id="liveTemp">—</div>
+                                <div class="stat-label">Internal Temp</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-value" id="liveVib">—</div>
+                                <div class="stat-label">Kinetic Force</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-value" id="liveThreat">—</div>
+                                <div class="stat-label">Threat Score</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-value" id="liveDoor">SECURE</div>
+                                <div class="stat-label">Perimeter State</div>
+                            </div>
+                        </div>
+                        <div class="mqtt-log" id="mqttLog">
+                            <div class="log-line text-muted">Awaiting MQTT data stream...</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Immutable Ledger View (The original verifier) -->
+            <section id="ledger-view" class="view-section">
+                <header class="view-header">
+                    <h2>Distributed Immutable Ledger</h2>
+                    <p>Upload offline logs to verify ECDSA signatures and kinematic integrity.</p>
+                </header>
+                
+                <!-- Upload Section -->
+                <div class="card upload-card" id="uploadSection">
+                    <div class="upload-zone" id="dropZone">
+                        <div class="upload-icon">📤</div>
+                        <h2>Verify Cryptographic Log</h2>
+                        <p>Drag & drop a signed JSON log file or click to browse</p>
+                        <input type="file" id="fileInput" accept=".json" hidden>
+                        <button class="btn btn-primary" onclick="document.getElementById('fileInput').click()">
+                            Select Log File
+                        </button>
+                    </div>
+                    <div class="upload-progress" id="uploadProgress" style="display:none;">
+                        <div class="spinner"></div>
+                        <p>Verifying ECDSA Chain...</p>
+                    </div>
+                </div>
+
+                <!-- Verification Result -->
+                <div class="card result-card mt-4" id="resultSection" style="display:none;">
+                    <div class="result-header" id="resultHeader">
+                        <div class="result-icon" id="resultIcon"></div>
+                        <div class="result-text">
+                            <h2 id="resultTitle"></h2>
+                            <p id="resultSubtitle"></p>
+                        </div>
+                    </div>
+
+                    <div class="stats-grid">
+                        <div class="stat-card"><div class="stat-value" id="statRecords">—</div><div class="stat-label">Total Records</div></div>
+                        <div class="stat-card"><div class="stat-value stat-valid" id="statValid">—</div><div class="stat-label">Valid Signatures</div></div>
+                        <div class="stat-card"><div class="stat-value stat-tampered" id="statTampered">—</div><div class="stat-label">Tampered</div></div>
+                        <div class="stat-card"><div class="stat-value" id="statTemp">—</div><div class="stat-label">Avg Temp</div></div>
+                        <div class="stat-card"><div class="stat-value" id="statShocks">—</div><div class="stat-label">Shocks</div></div>
+                        <div class="stat-card"><div class="stat-value" id="statThreatScore">—</div><div class="stat-label">Max Threat</div></div>
+                    </div>
+
+                    <div class="action-bar mt-4">
+                        <button class="btn btn-secondary" id="btnReport">📄 Export Forensic Report</button>
+                        <button class="btn btn-secondary" id="btnNewUpload">📤 Verify Another</button>
+                    </div>
+                </div>
+
+                <!-- Chart Section -->
+                <div class="card chart-card mt-4" id="chartSection" style="display:none;">
+                    <h3>Historical Telemetry</h3>
+                    <div id="plotlyChart" style="width:100%; min-height:500px;"></div>
+                </div>
+            </section>
+
+            <!-- 4. Operations View -->
+            <section id="operations-view" class="view-section">
+                <header class="view-header">
+                    <h2>Fleet Operations & Security</h2>
+                    <p>Manage over-the-air updates and automated incident response channels.</p>
+                </header>
+                
+                <div class="twin-grid">
+                    <div class="card">
+                        <h3>Secure Over-The-Air (OTA) Updates</h3>
+                        <p class="text-muted mb-4">Push cryptographically signed firmware updates to the edge fleet.</p>
+                        <div class="form-group">
+                            <label>Target Fleet Segment</label>
+                            <select class="input-field">
+                                <option>All Devices</option>
+                                <option>DEV-CC-LIVE-001</option>
+                            </select>
+                        </div>
+                        <div class="form-group mt-3">
+                            <label>Firmware Package</label>
+                            <input type="file" class="input-field">
+                        </div>
+                        <button class="btn btn-primary mt-3" id="btnTriggerOta">Push Encrypted OTA</button>
+                        <p id="otaStatus" class="mt-2 text-green"></p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Automated Incident Webhooks</h3>
+                        <p class="text-muted mb-4">Configure backend workers to instantly trigger webhooks when Threat Score > 80.</p>
+                        <div class="form-group">
+                            <label>Discord / Slack Webhook URL</label>
+                            <input type="text" class="input-field" placeholder="https://discord.com/api/webhooks/...">
+                        </div>
+                        <button class="btn btn-secondary mt-3" id="btnTestWebhook">Test Incident Webhook</button>
+                        <p id="webhookStatus" class="mt-2 text-cyan"></p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Application Script -->
+    <script>
+        // --- Navigation ---
+        const navItems = document.querySelectorAll('.nav-item');
+        const viewSections = document.querySelectorAll('.view-section');
+
+        navItems.forEach(item => {
+            item.addEventListener('click', () => {
+                navItems.forEach(nav => nav.classList.remove('active'));
+                viewSections.forEach(view => view.classList.remove('active'));
+                
+                item.classList.add('active');
+                document.getElementById(item.dataset.view).classList.add('active');
+                
+                if (item.dataset.view === 'fleet-view') {
+                    if (window.fleetMap) window.fleetMap.invalidateSize();
+                } else if (item.dataset.view === 'twin-view') {
+                    // Fix WebGL canvas size when switching tabs
+                    const container = document.getElementById('twinCanvas');
+                    if (window.twinRenderer && window.twinCamera) {
+                        window.twinRenderer.setSize(container.clientWidth, container.clientHeight);
+                        window.twinCamera.aspect = container.clientWidth / container.clientHeight;
+                        window.twinCamera.updateProjectionMatrix();
+                    }
+                }
+            });
+        });
+
+        // --- Leaflet Map ---
+        window.fleetMap = L.map('fleetMap').setView([37.7749, -122.4194], 13);
+        L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+            attribution: '&copy; <a href="https://carto.com/">CARTO</a>'
+        }).addTo(window.fleetMap);
+        
+        const mapMarker = L.marker([37.7749, -122.4194]).addTo(window.fleetMap);
+        mapMarker.bindPopup("<b>DEV-CC-LIVE-001</b><br>Status: Active");
+
+        // --- Three.js Digital Twin ---
+        const initTwin = () => {
+            const container = document.getElementById('twinCanvas');
+            const scene = new THREE.Scene();
+            const camera = new THREE.PerspectiveCamera(75, container.clientWidth / container.clientHeight, 0.1, 1000);
+            const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+            
+            renderer.setSize(container.clientWidth, container.clientHeight);
+            container.appendChild(renderer.domElement);
+
+            // Group holds the entire box (base + lid)
+            const group = new THREE.Group();
+            
+            const material = new THREE.MeshPhysicalMaterial({
+                color: 0x00f0ff,
+                metalness: 0.8,
+                roughness: 0.2,
+                transmission: 0.5,
+                opacity: 0.8,
+                transparent: true,
+                side: THREE.DoubleSide
+            });
+            const edgeMat = new THREE.LineBasicMaterial({ color: 0xffffff });
+
+            // Base of the box
+            const baseGeo = new THREE.BoxGeometry(2, 0.8, 1.5);
+            const baseMesh = new THREE.Mesh(baseGeo, material);
+            baseMesh.position.y = -0.1; // Shift down
+            baseMesh.add(new THREE.LineSegments(new THREE.EdgesGeometry(baseGeo), edgeMat));
+            group.add(baseMesh);
+
+            // Lid Hinge Point
+            const lidGroup = new THREE.Group();
+            lidGroup.position.set(0, 0.3, -0.75); // Back-top edge of the base
+            
+            // Lid Geometry
+            const lidGeo = new THREE.BoxGeometry(2, 0.2, 1.5);
+            const lidMesh = new THREE.Mesh(lidGeo, material);
+            // Offset lid so the pivot point is at the hinge
+            lidMesh.position.set(0, 0.1, 0.75); 
+            lidMesh.add(new THREE.LineSegments(new THREE.EdgesGeometry(lidGeo), edgeMat));
+            
+            lidGroup.add(lidMesh);
+            group.add(lidGroup);
+            
+            scene.add(group);
+
+            // Lighting
+            const ambientLight = new THREE.AmbientLight(0xffffff, 0.5);
+            scene.add(ambientLight);
+            const pointLight = new THREE.PointLight(0x00f0ff, 2);
+            pointLight.position.set(5, 5, 5);
+            scene.add(pointLight);
+
+            camera.position.z = 4;
+            camera.position.y = 2;
+            camera.lookAt(0,0,0);
+
+            // Render loop
+            const animate = () => {
+                requestAnimationFrame(animate);
+                // Slowly rotate to show it's alive if no data
+                group.rotation.y += 0.005;
+                renderer.render(scene, camera);
+            };
+            animate();
+            
+            // Expose globally for resizing
+            window.twinRenderer = renderer;
+            window.twinCamera = camera;
+            
+            return { group, lidGroup, material };
+        };
+        const twinObjects = initTwin();
+
+        // --- Live SSE Telemetry ---
+        const evtSource = new EventSource("/api/stream");
+        evtSource.onmessage = (event) => {
+            const data = JSON.parse(event.data);
+            
+            // Update Map (Safely fallback if no GPS module is connected)
+            const lat = data.lat !== undefined ? data.lat : 37.7749;
+            const lon = data.lon !== undefined ? data.lon : -122.4194;
+            const newLatLng = new L.LatLng(lat, lon);
+            mapMarker.setLatLng(newLatLng);
+            window.fleetMap.panTo(newLatLng);
+
+            // Update Twin Rotation (Pitch & Roll)
+            twinObjects.group.rotation.x = data.pitch * (Math.PI / 180);
+            twinObjects.group.rotation.z = data.roll * (Math.PI / 180);
+            
+            // Handle Door State (Open/Close the Lid)
+            if (data.door_state === 1.0) {
+                // Hinge it open 120 degrees
+                twinObjects.lidGroup.rotation.x = -Math.PI / 1.5; 
+            } else {
+                // Close it
+                twinObjects.lidGroup.rotation.x = 0; 
+            }
+
+            // Update Stats
+            document.getElementById('liveTemp').textContent = `${data.temperature}°C`;
+            document.getElementById('liveVib').textContent = `${data.vibration}g`;
+            document.getElementById('liveThreat').textContent = data.threat_score;
+            document.getElementById('liveDoor').textContent = data.door_state === 1.0 ? "BREACHED" : "SECURE";
+            
+            // Update Threat Colors to match new ESP32 LED Statuses
+            let colorHex = 0x00f0ff; // Default cyan/green
+            let colorStr = '#00f0ff';
+            
+            if (data.threat_score === 100) {
+                colorHex = 0x800080; colorStr = '#800080'; // Purple (Critical)
+            } else if (data.threat_score >= 85) {
+                colorHex = 0xff0000; colorStr = '#ff0000'; // Red (Thermal)
+            } else if (data.threat_score >= 75) {
+                colorHex = 0xffff00; colorStr = '#ffff00'; // Yellow (Kinetic)
+            } else if (data.threat_score >= 70) {
+                colorHex = 0x00ffff; colorStr = '#00ffff'; // Cyan (Moisture High)
+            } else if (data.threat_score >= 65) {
+                colorHex = 0x0000ff; colorStr = '#0000ff'; // Blue (Moisture Low)
+            } else if (data.threat_score >= 60) {
+                colorHex = 0xff7d00; colorStr = '#ff7d00'; // Orange (Shock)
+            } else {
+                colorHex = 0x00ff00; colorStr = '#00ff00'; // Green (Secure)
+            }
+            
+            document.getElementById('liveThreat').style.color = colorStr;
+            twinObjects.material.color.setHex(colorHex);
+
+            // Update Log (Safely handle missing timestamps)
+            const logDiv = document.getElementById('mqttLog');
+            const newLine = document.createElement('div');
+            newLine.className = 'log-line';
+            
+            // Inject current browser time since ESP32 doesn't send GPS/RTC time
+            const now = new Date().toLocaleTimeString();
+            newLine.textContent = `[${now}] MQTT: Temp=${data.temperature} Vib=${data.vibration} Threat=${data.threat_score}`;
+            
+            logDiv.prepend(newLine);
+            if (logDiv.children.length > 10) logDiv.removeChild(logDiv.lastChild);
+        };
+
+        // --- Operations Mocks ---
+        document.getElementById('btnTriggerOta').addEventListener('click', async () => {
+            const res = await fetch('/api/ota/trigger', { method: 'POST' });
+            const data = await res.json();
+            document.getElementById('otaStatus').textContent = `${data.status} (${data.version})`;
+            setTimeout(() => document.getElementById('otaStatus').textContent='', 4000);
+        });
+
+        document.getElementById('btnTestWebhook').addEventListener('click', async () => {
+            const res = await fetch('/api/webhooks/test', { method: 'POST' });
+            const data = await res.json();
+            document.getElementById('webhookStatus').textContent = data.status;
+            setTimeout(() => document.getElementById('webhookStatus').textContent='', 4000);
+        });
+
+        // --- Ledger/Upload (Original Logic) ---
+        const dropZone = document.getElementById('dropZone');
+        const fileInput = document.getElementById('fileInput');
+        let currentLogId = null;
+
+        dropZone.addEventListener('dragover', e => { e.preventDefault(); dropZone.classList.add('drag-over'); });
+        dropZone.addEventListener('dragleave', () => dropZone.classList.remove('drag-over'));
+        dropZone.addEventListener('drop', e => { e.preventDefault(); dropZone.classList.remove('drag-over'); if(e.dataTransfer.files.length) uploadFile(e.dataTransfer.files[0]); });
+        fileInput.addEventListener('change', e => { if(e.target.files.length) uploadFile(e.target.files[0]); });
+
+        async function uploadFile(file) {
+            document.getElementById('uploadProgress').style.display = 'flex';
+            dropZone.style.display = 'none';
+            const formData = new FormData();
+            formData.append('file', file);
+            try {
+                const res = await fetch('/api/upload', { method: 'POST', body: formData });
+                const data = await res.json();
+                if (!res.ok) { alert(data.error || 'Upload failed'); resetUpload(); return; }
+                currentLogId = data.log_id;
+                showResult(data);
+                loadChart(data.log_id);
+            } catch (err) { alert('Upload error: ' + err.message); resetUpload(); }
+        }
+
+        function resetUpload() {
+            document.getElementById('uploadProgress').style.display = 'none';
+            dropZone.style.display = 'flex';
+            fileInput.value = '';
+        }
+
+        function showResult(data) {
+            document.getElementById('uploadProgress').style.display = 'none';
+            document.getElementById('uploadSection').style.display = 'none';
+            document.getElementById('resultSection').style.display = 'block';
+
+            const header = document.getElementById('resultHeader');
+            const icon = document.getElementById('resultIcon');
+            const title = document.getElementById('resultTitle');
+            const subtitle = document.getElementById('resultSubtitle');
+
+            if (data.is_valid) {
+                header.className = 'result-header result-valid';
+                icon.textContent = '✅';
+                title.textContent = 'ECDSA Chain Verified';
+                subtitle.textContent = `${data.record_count} records cryptographically verified — no tampering detected.`;
+            } else {
+                header.className = 'result-header result-tampered';
+                icon.textContent = '🔴';
+                title.textContent = 'Signatures Compromised!';
+                subtitle.textContent = `${data.tampered_records} record(s) failed verification. First tamper at index ${data.first_tamper_index}.`;
+            }
+
+            document.getElementById('statRecords').textContent = data.record_count;
+            document.getElementById('statValid').textContent = data.record_count - data.tampered_records;
+            document.getElementById('statTampered').textContent = data.tampered_records;
+            
+            const stats = data.sensor_stats || {};
+            if (stats.temperature) document.getElementById('statTemp').textContent = stats.temperature.avg + '°C';
+            if (stats.vibration) document.getElementById('statShocks').textContent = stats.vibration.shock_count || 0;
+            if (stats.threat_score) document.getElementById('statThreatScore').textContent = stats.threat_score;
+        }
+
+        async function loadChart(logId) {
+            document.getElementById('chartSection').style.display = 'block';
+            try {
+                const res = await fetch(`/api/logs/${logId}/chart`);
+                const chartData = await res.json();
+                Plotly.newPlot('plotlyChart', chartData.data, chartData.layout, {
+                    responsive: true,
+                    paper_bgcolor: 'rgba(0,0,0,0)',
+                    plot_bgcolor: 'rgba(0,0,0,0)',
+                    font: { color: '#e2e8f0' }
+                });
+            } catch (err) { console.error('Chart error:', err); }
+        }
+
+        document.getElementById('btnNewUpload').addEventListener('click', () => {
+            document.getElementById('resultSection').style.display = 'none';
+            document.getElementById('chartSection').style.display = 'none';
+            document.getElementById('uploadSection').style.display = 'block';
+            resetUpload();
+        });
+
+        document.getElementById('btnReport').addEventListener('click', async () => {
+            if (!currentLogId) return;
+            window.open(`/api/logs/${currentLogId}/report?format=markdown`, '_blank');
+        });
+
+    </script>
+</body>
+</html>

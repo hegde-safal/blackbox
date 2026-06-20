@@ -1,0 +1,3510 @@
+{
+  "version": "1.0",
+  "device_id": "DEV-CC-EXCUR-001",
+  "genesis_hash": "bb859940c9368443e5e656ce3a5ffefd4caefdaeb4c538afdb5c7b33f5f0638f",
+  "record_count": 100,
+  "chain_head": "26a8ad55f99e8a1fb9a7181c11fed690eabd4a4f19f75c32f618ca663b2e9cfc",
+  "exported_at": "2026-04-30T06:36:40.651364+00:00",
+  "records": [
+    {
+      "index": 0,
+      "timestamp": "2026-04-28T06:00:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.62,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 68.28,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.058,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "bb859940c9368443e5e656ce3a5ffefd4caefdaeb4c538afdb5c7b33f5f0638f",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 100.0
+      },
+      "hash": "89bb3d335cfc2f137d3e7d09eb4152bde4d317007d247ca87e2b7b85d1893c37",
+      "hmac_tag": "cb2b7746615e23ec81e60f71bbaf1245eb972081ca90e6b20f22214a85f65dc0"
+    },
+    {
+      "index": 1,
+      "timestamp": "2026-04-28T06:05:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.65,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.71,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.056,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "89bb3d335cfc2f137d3e7d09eb4152bde4d317007d247ca87e2b7b85d1893c37",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 99.5
+      },
+      "hash": "f05c78b763ed56d47dc355d1205721d6282231b577a67d8b37a41000bc18b1fe",
+      "hmac_tag": "5ca59183b60bd6afacaa4505a897860d6240553b915e015c2b6d1d8fe5ec83c2"
+    },
+    {
+      "index": 2,
+      "timestamp": "2026-04-28T06:10:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.75,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.65,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.059,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "f05c78b763ed56d47dc355d1205721d6282231b577a67d8b37a41000bc18b1fe",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 99.0
+      },
+      "hash": "fd8d1c19738c66803a247fa47b8018a199d58c896b545fb3fa0d600dec40bf89",
+      "hmac_tag": "f4bfcbd2c2174c785471d64aca9bdc4a74f2a7465e8ea79cc55c7b4e9c8130c6"
+    },
+    {
+      "index": 3,
+      "timestamp": "2026-04-28T06:15:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.95,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 71.03,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.05,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "fd8d1c19738c66803a247fa47b8018a199d58c896b545fb3fa0d600dec40bf89",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 98.5
+      },
+      "hash": "9922f6524a1478729922d62a788ca2a6c30b8b9f395119f8adb265b53448ed64",
+      "hmac_tag": "404eb899a4e916ffc3e25328ed539af56693759166177015559b59a8daf84a22"
+    },
+    {
+      "index": 4,
+      "timestamp": "2026-04-28T06:20:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.69,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 68.73,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.059,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "9922f6524a1478729922d62a788ca2a6c30b8b9f395119f8adb265b53448ed64",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 98.0
+      },
+      "hash": "ac951f2d151f59d7ee38eeb1a97fadc62957698f92280ab46d9e19a58feb9f9a",
+      "hmac_tag": "9c4be3f8719858e3695116d30a1b82cf97f364f01f25a8b79885429ceddf76be"
+    },
+    {
+      "index": 5,
+      "timestamp": "2026-04-28T06:25:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.14,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.36,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.056,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "ac951f2d151f59d7ee38eeb1a97fadc62957698f92280ab46d9e19a58feb9f9a",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 97.5
+      },
+      "hash": "4d11700927b01452d924868d5be784ae4331fcfd6fd7534b26b207949f5c81d2",
+      "hmac_tag": "0d6ac9ac0134126f076ed233a4c928192e03f0aa89451c178a4c412a9542e3f2"
+    },
+    {
+      "index": 6,
+      "timestamp": "2026-04-28T06:30:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.55,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.28,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.064,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "4d11700927b01452d924868d5be784ae4331fcfd6fd7534b26b207949f5c81d2",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 97.0
+      },
+      "hash": "7f2cd239194ed1ddd698154f4749557a543bf1b6cb7260c05031dbe908504317",
+      "hmac_tag": "89c591b11d5fb9d1c3c22663aa6beb16e9560a9e3242533ea08aeb65d1ab999b"
+    },
+    {
+      "index": 7,
+      "timestamp": "2026-04-28T06:35:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.83,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.15,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.068,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "7f2cd239194ed1ddd698154f4749557a543bf1b6cb7260c05031dbe908504317",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 96.5
+      },
+      "hash": "cf86d02abae3509cb50774e641a027d34daf3fa3a1655356bf2d321d5ca6e83c",
+      "hmac_tag": "4f66f979c9b604e884e5bafdf8e7c064e240146ae19729313eeaf1cfe467bf4e"
+    },
+    {
+      "index": 8,
+      "timestamp": "2026-04-28T06:40:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.08,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 72.79,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.086,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "cf86d02abae3509cb50774e641a027d34daf3fa3a1655356bf2d321d5ca6e83c",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 96.0
+      },
+      "hash": "96152e5d56d3f4019577896cd6ef77bcd12f9ff72dd5b90fad4251474dded6e4",
+      "hmac_tag": "3d1d2f081b34f0018c96f7dd1a5bb406c522593cdf53a22b8936e68f18065a61"
+    },
+    {
+      "index": 9,
+      "timestamp": "2026-04-28T06:45:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.9,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.6,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.07,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "96152e5d56d3f4019577896cd6ef77bcd12f9ff72dd5b90fad4251474dded6e4",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 95.5
+      },
+      "hash": "2dfee9d636d2eca42056cc23bfaa9a3ae41efcdd9b8332ccb8142adb12fd8dbf",
+      "hmac_tag": "7e7d0ec1307ef572adb0c4778a23511714ea37eb3352311ca71bed84788b94a5"
+    },
+    {
+      "index": 10,
+      "timestamp": "2026-04-28T06:50:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.83,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.91,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.071,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "2dfee9d636d2eca42056cc23bfaa9a3ae41efcdd9b8332ccb8142adb12fd8dbf",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 95.0
+      },
+      "hash": "16d31f4db25cd4426e06f2f52eec9f2b1d0977dae2dc19da0079e9e88e280ea7",
+      "hmac_tag": "de6c685a403f1057f0e89d6632ab2f0c3efc0b5591aa3f2ba521f12c8354abc8"
+    },
+    {
+      "index": 11,
+      "timestamp": "2026-04-28T06:55:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.45,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.72,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 1.698,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "16d31f4db25cd4426e06f2f52eec9f2b1d0977dae2dc19da0079e9e88e280ea7",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 94.5
+      },
+      "hash": "3f8afc133036b3a403ec7f3ac0410856448141f09d458279dd6fd20c2aef9613",
+      "hmac_tag": "6b33d9f7b63af4516e596b1b0737012fb0286889d13509c2a068c4b780c88b68"
+    },
+    {
+      "index": 12,
+      "timestamp": "2026-04-28T07:00:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.22,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 74.16,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.075,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "3f8afc133036b3a403ec7f3ac0410856448141f09d458279dd6fd20c2aef9613",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 94.0
+      },
+      "hash": "a8acc7770aec43ca7cc7d5dc41edbbb12153d46eac8634d3de828d9082e1db2a",
+      "hmac_tag": "7328160ca3a3962bfb6b3d3d9ef36b570b5dbed758368838a9f49962288c7db6"
+    },
+    {
+      "index": 13,
+      "timestamp": "2026-04-28T07:05:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.74,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.86,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.067,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "a8acc7770aec43ca7cc7d5dc41edbbb12153d46eac8634d3de828d9082e1db2a",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 93.5
+      },
+      "hash": "7f0fcac15463befb6757f5c0c2e875e20882d50e112d90d5ad6fdfc9159a94bf",
+      "hmac_tag": "3a775da709d0d1e2767fe352660e556d34ee91b68fe37a06bf7799b6e41bfd09"
+    },
+    {
+      "index": 14,
+      "timestamp": "2026-04-28T07:10:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.55,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 71.66,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.057,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "7f0fcac15463befb6757f5c0c2e875e20882d50e112d90d5ad6fdfc9159a94bf",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 93.0
+      },
+      "hash": "b1c7f36eaf9b11952e1dfe4ce30797f5da1eec3d17a9a14d5183b3aa3378126d",
+      "hmac_tag": "6840b07033a6d83b19f845fe7f86d8db70e0ee2a32d188e84eff3871215748da"
+    },
+    {
+      "index": 15,
+      "timestamp": "2026-04-28T07:15:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.06,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.77,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.052,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "b1c7f36eaf9b11952e1dfe4ce30797f5da1eec3d17a9a14d5183b3aa3378126d",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 92.5
+      },
+      "hash": "a015ca6bd6aa26391378f3a4af76bac8e5d455b00de5b4fa01c35c8d3c058b12",
+      "hmac_tag": "27ec32cc22c41b0ac59feb956ba1a5c4638fb34d6739d7f9335398014b2f64b9"
+    },
+    {
+      "index": 16,
+      "timestamp": "2026-04-28T07:20:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.89,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 73.44,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.057,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "a015ca6bd6aa26391378f3a4af76bac8e5d455b00de5b4fa01c35c8d3c058b12",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 92.0
+      },
+      "hash": "a5ff4d3a78ba04e7dbc4ac00378e01bafdf950bd1dfe2c48205137cc20393f46",
+      "hmac_tag": "b5b347b369e107cdc39bff2ec35cedeb9dcb8fa5d3118f1b3697df1b3e3a28c2"
+    },
+    {
+      "index": 17,
+      "timestamp": "2026-04-28T07:25:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.13,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 76.13,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.053,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "a5ff4d3a78ba04e7dbc4ac00378e01bafdf950bd1dfe2c48205137cc20393f46",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 91.5
+      },
+      "hash": "71232d8bc7e38c078dd6a2a7063fc9412ef4d6a6e73145133eea30984a631f23",
+      "hmac_tag": "5a6fde4711d86628e53d6aaafa2c14286d9073a431b8bd77ccfd8dcebd14bc16"
+    },
+    {
+      "index": 18,
+      "timestamp": "2026-04-28T07:30:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.75,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 73.21,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.077,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "71232d8bc7e38c078dd6a2a7063fc9412ef4d6a6e73145133eea30984a631f23",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 91.0
+      },
+      "hash": "ab1669e005580e00521b46a3bd51e5493a5435742de05e329e77ef53a9913f44",
+      "hmac_tag": "4f7772edc96f38fe8d43f5dd0734efb1a57edc075e54abaa91f2b4dda2c86b5a"
+    },
+    {
+      "index": 19,
+      "timestamp": "2026-04-28T07:35:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.48,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.85,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.056,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "ab1669e005580e00521b46a3bd51e5493a5435742de05e329e77ef53a9913f44",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 90.5
+      },
+      "hash": "d535e24ac9cc02e40566389a4bf9a2a5c30b061aa2c0331cadc4c7a6ab0f5a08",
+      "hmac_tag": "cdb4574aaeccc4ee26ac18452166c70437c2aad814e2dcaad39377d34b6ad3ac"
+    },
+    {
+      "index": 20,
+      "timestamp": "2026-04-28T07:40:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.65,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 72.17,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.06,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "d535e24ac9cc02e40566389a4bf9a2a5c30b061aa2c0331cadc4c7a6ab0f5a08",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 90.0
+      },
+      "hash": "7dac3b5ff190b4563462709fe2d4f87ac3ae9418e397fba75704242c03922b08",
+      "hmac_tag": "7ed0ae3f5f5bbfbda39c377598db7325f8a7292198c4a7486fa19a7bdfc5c373"
+    },
+    {
+      "index": 21,
+      "timestamp": "2026-04-28T07:45:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.69,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.75,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.055,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "7dac3b5ff190b4563462709fe2d4f87ac3ae9418e397fba75704242c03922b08",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 89.5
+      },
+      "hash": "d0356ea6bc74c1514725bf958eeed145038357d3a224bed325cd3b69078f85b9",
+      "hmac_tag": "5d6189778f774632f825ab6374b1b6c02358301c30abe784f264b394ccbf3c11"
+    },
+    {
+      "index": 22,
+      "timestamp": "2026-04-28T07:50:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.34,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 71.11,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.052,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "d0356ea6bc74c1514725bf958eeed145038357d3a224bed325cd3b69078f85b9",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 89.0
+      },
+      "hash": "8223a925b450ce76faa6fd314ef1fcc0e4274f17889308c19ca9272b5dbc47d4",
+      "hmac_tag": "7640e2501993316f7b311688b7934142eee66c86838b3aec020ddafd6d5dbcc4"
+    },
+    {
+      "index": 23,
+      "timestamp": "2026-04-28T07:55:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.36,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 72.99,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.064,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "8223a925b450ce76faa6fd314ef1fcc0e4274f17889308c19ca9272b5dbc47d4",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 88.5
+      },
+      "hash": "fc9d61382630625e19086a54278100b1ba50a1adbdee4d0bf0b5e23d61160d0c",
+      "hmac_tag": "df2dbb75e981839dae38659afb63e5b51023e075b0f797ffec722a02b2e3d6aa"
+    },
+    {
+      "index": 24,
+      "timestamp": "2026-04-28T08:00:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.51,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.88,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.083,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "fc9d61382630625e19086a54278100b1ba50a1adbdee4d0bf0b5e23d61160d0c",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 88.0
+      },
+      "hash": "c392fe35d24bdb0cac957c6c776cfd24299111841fc825b5499047190c753763",
+      "hmac_tag": "fffea9ee9c9d84a9fe996fcba25b41758ba222fc2e88a4379f572e2bda440370"
+    },
+    {
+      "index": 25,
+      "timestamp": "2026-04-28T08:05:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.3,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 68.14,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.073,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "c392fe35d24bdb0cac957c6c776cfd24299111841fc825b5499047190c753763",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 87.5
+      },
+      "hash": "51b2b2f18e5ffeed162f42419d05417dd2fcaa93c7252cab82eb850d8e665711",
+      "hmac_tag": "a8363d39ff7d15b99615523dafcf2913ecfd82fc840f51352dedbc3c1aa6ea4a"
+    },
+    {
+      "index": 26,
+      "timestamp": "2026-04-28T08:10:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.39,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 68.16,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.056,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "51b2b2f18e5ffeed162f42419d05417dd2fcaa93c7252cab82eb850d8e665711",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 87.0
+      },
+      "hash": "6d2c5cd17b922a8294838013cac6f6c15f8e82002091558dd4715f835a7dbeb0",
+      "hmac_tag": "d3ed002e9dde34990b34b2c243b131a089c4253654b4c77181793e4c0170cf50"
+    },
+    {
+      "index": 27,
+      "timestamp": "2026-04-28T08:15:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.66,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.36,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.058,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "6d2c5cd17b922a8294838013cac6f6c15f8e82002091558dd4715f835a7dbeb0",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 86.5
+      },
+      "hash": "e1185a6f4cadca7130aa21cf605082a4212122716687725a132db10265c6ca34",
+      "hmac_tag": "e8da881bd3c85cd71a9f91c30aa670da658c4bbd404c74e5b8573e4837e30b8e"
+    },
+    {
+      "index": 28,
+      "timestamp": "2026-04-28T08:20:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.4,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.86,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.061,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "e1185a6f4cadca7130aa21cf605082a4212122716687725a132db10265c6ca34",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 86.0
+      },
+      "hash": "6fdc0316686f83c738bd71293b238731c3244de9b1d2ab1bdacd6b326d373909",
+      "hmac_tag": "9a736f2df4729ac479f5fd5c04e9d1fac26ced078f1ac0a9006b819532d0d0cc"
+    },
+    {
+      "index": 29,
+      "timestamp": "2026-04-28T08:25:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.99,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 71.71,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.067,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "6fdc0316686f83c738bd71293b238731c3244de9b1d2ab1bdacd6b326d373909",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 85.5
+      },
+      "hash": "e8cbba4a7738c09857e283eded5a552ae234098d58391939f13e6c7c9655bd30",
+      "hmac_tag": "b6e4edd5c9f3419016cda6a345bd86a1ca3cb0d21881e94ff63e3fc18ef06e8a"
+    },
+    {
+      "index": 30,
+      "timestamp": "2026-04-28T08:30:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.58,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 72.3,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.078,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "e8cbba4a7738c09857e283eded5a552ae234098d58391939f13e6c7c9655bd30",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 85.0
+      },
+      "hash": "c6cd8819d4b3e1a816ede7cf2e7a76059913215a9bd5a84928c5f62c8283c708",
+      "hmac_tag": "5c9388eb4745394ba72c19571830b94272440fbb666bfe62044d3f7b70599343"
+    },
+    {
+      "index": 31,
+      "timestamp": "2026-04-28T08:35:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.96,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.58,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.055,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "c6cd8819d4b3e1a816ede7cf2e7a76059913215a9bd5a84928c5f62c8283c708",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 84.5
+      },
+      "hash": "376804ad155d4b2792a3fce536c8050bb2ddec198d3766e0305498e2e23ad1ff",
+      "hmac_tag": "4f311868b2287a7a32a7500d9efc28b0d2136fb3ba8a2f7705a807251287d3d8"
+    },
+    {
+      "index": 32,
+      "timestamp": "2026-04-28T08:40:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.87,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.21,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.073,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "376804ad155d4b2792a3fce536c8050bb2ddec198d3766e0305498e2e23ad1ff",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 84.0
+      },
+      "hash": "229c2233a9db2ff8bf74ca8792c7fde84b1d253c804113b9af4325f62f821e84",
+      "hmac_tag": "2434d5dbf5113e416855d9e8eb20d5584c65f6d3bf03f10a9114b7e83bee4d3d"
+    },
+    {
+      "index": 33,
+      "timestamp": "2026-04-28T08:45:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.66,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.7,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.065,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "229c2233a9db2ff8bf74ca8792c7fde84b1d253c804113b9af4325f62f821e84",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 83.5
+      },
+      "hash": "8c7d13d3c2f7698eb6558114d3cf034c9e98d1b37dcfb3fe8d05d3af523e3b5b",
+      "hmac_tag": "10712d58bacaa584c05bc896e54a8905fecf406aca5ef8fd473945590367ecfe"
+    },
+    {
+      "index": 34,
+      "timestamp": "2026-04-28T08:50:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.4,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.66,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.067,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "8c7d13d3c2f7698eb6558114d3cf034c9e98d1b37dcfb3fe8d05d3af523e3b5b",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 83.0
+      },
+      "hash": "3a22540b8886800647a2cdd55200e482f3c419430a7c189c2b4c7bfd9f57dd14",
+      "hmac_tag": "441b9e310b0c5b6b6a3095b430981977eae1bdb58b171a6e7b0954127b73ccb5"
+    },
+    {
+      "index": 35,
+      "timestamp": "2026-04-28T08:55:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.81,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.44,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.05,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "3a22540b8886800647a2cdd55200e482f3c419430a7c189c2b4c7bfd9f57dd14",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 82.5
+      },
+      "hash": "8cf793e40a0bca7cb6fc53a2fb993a2cecee64f0e7d3026d36edd9c1cf1127ff",
+      "hmac_tag": "9b7b3fda0205e7580c1929b8924859199cb57ee8fe433100adba00ab13568c8b"
+    },
+    {
+      "index": 36,
+      "timestamp": "2026-04-28T09:00:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.33,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.54,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.053,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "8cf793e40a0bca7cb6fc53a2fb993a2cecee64f0e7d3026d36edd9c1cf1127ff",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 82.0
+      },
+      "hash": "3928a3020ac8db92721ba0c35951cc4d60affe7bf77517b577372621f45e56ea",
+      "hmac_tag": "7f3a4cc09b0f14d1e93551b6d28e4583fe3ed3451f29b1a0079d049c97bac042"
+    },
+    {
+      "index": 37,
+      "timestamp": "2026-04-28T09:05:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.52,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.53,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.068,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "3928a3020ac8db92721ba0c35951cc4d60affe7bf77517b577372621f45e56ea",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 81.5
+      },
+      "hash": "0ed65554920be5e837b977ea44afc28b4d64730d798d869dbfce72e7fb3e1b5b",
+      "hmac_tag": "8e9818b9da3daf03b3a1643d09b61e9990b17b1956a3ae4eb89851093bea2cc8"
+    },
+    {
+      "index": 38,
+      "timestamp": "2026-04-28T09:10:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.4,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.81,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.07,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "0ed65554920be5e837b977ea44afc28b4d64730d798d869dbfce72e7fb3e1b5b",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 81.0
+      },
+      "hash": "adea9474064fe7d9dc184fec3793734519a544a9932bb5b4034dfcb89b24f7f1",
+      "hmac_tag": "02b3bf816d36ad910938596a7291f494cce949d06fa263f854a9b651d71fa4eb"
+    },
+    {
+      "index": 39,
+      "timestamp": "2026-04-28T09:15:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.22,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.82,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.074,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "adea9474064fe7d9dc184fec3793734519a544a9932bb5b4034dfcb89b24f7f1",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 80.5
+      },
+      "hash": "13da9ffde70e90e4511b39a15b6eb0fc591798af6af1c34c758a098b5c77103e",
+      "hmac_tag": "43467ff29d45ce6c78d0e94de196e24a674bce7641b3a7e963fe2feb49454a89"
+    },
+    {
+      "index": 40,
+      "timestamp": "2026-04-28T09:20:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.25,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.4,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.095,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 1.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "13da9ffde70e90e4511b39a15b6eb0fc591798af6af1c34c758a098b5c77103e",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 80.0
+      },
+      "hash": "0ecde9e9b0716499240c62fb0417be530050c1ea7b34fc413cee326e89a5232b",
+      "hmac_tag": "416437a3dab31777f67e867be78999db0151aec350ad611e21d594f158c0325e"
+    },
+    {
+      "index": 41,
+      "timestamp": "2026-04-28T09:25:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 6.01,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 62.11,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.057,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 1.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "0ecde9e9b0716499240c62fb0417be530050c1ea7b34fc413cee326e89a5232b",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 79.5
+      },
+      "hash": "e93f489e8ca10fe177d2f651fcbe82cb750620e6e7700fa3ffd62376045bb7ed",
+      "hmac_tag": "9e61cee4d6ebd12f152d39814af276c6da19b7119dae497f20593c5420971e41"
+    },
+    {
+      "index": 42,
+      "timestamp": "2026-04-28T09:30:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 8.53,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 61.95,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.052,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 1.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "e93f489e8ca10fe177d2f651fcbe82cb750620e6e7700fa3ffd62376045bb7ed",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 79.0
+      },
+      "hash": "83f9ae5def282645be08df01abfd4234def31c4a3ed143e408a286525ab597a0",
+      "hmac_tag": "e63e5c2796e5581f5a61512c031e10295b2915bdb5268c56682e3951380a5f53"
+    },
+    {
+      "index": 43,
+      "timestamp": "2026-04-28T09:35:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 11.19,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 63.25,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.052,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 1.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "83f9ae5def282645be08df01abfd4234def31c4a3ed143e408a286525ab597a0",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 78.5
+      },
+      "hash": "202b91a7c26b4be975466c99107437a723a652ad57ba4d359938d2e883fbe644",
+      "hmac_tag": "8f4ccc327a6dbef7157d3b2ff245e1e7c251046ebc57396e2affb0c1de91cd8f"
+    },
+    {
+      "index": 44,
+      "timestamp": "2026-04-28T09:40:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 12.1,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.14,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.078,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 1.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "202b91a7c26b4be975466c99107437a723a652ad57ba4d359938d2e883fbe644",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 78.0
+      },
+      "hash": "80156f15b9fcc50f97fab51d163884a5b651e2bf02816758f881be93ea5cbb39",
+      "hmac_tag": "ec09f311280dcdd7b0d04fc623f4f7d432f8c8ebe96189c1c0582c93db31ad86"
+    },
+    {
+      "index": 45,
+      "timestamp": "2026-04-28T09:45:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 13.02,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 63.26,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.065,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 1.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "80156f15b9fcc50f97fab51d163884a5b651e2bf02816758f881be93ea5cbb39",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 77.5
+      },
+      "hash": "adb03f91ca62d5dfda16ba5eb73366f0bb540deb39ee4e034debb36e5a26bdaf",
+      "hmac_tag": "482eab4c4b822d77aa59f2d4d1ad6a6d2d782b2a6190158ee4918600c824ff47"
+    },
+    {
+      "index": 46,
+      "timestamp": "2026-04-28T09:50:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 14.42,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.48,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.062,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "adb03f91ca62d5dfda16ba5eb73366f0bb540deb39ee4e034debb36e5a26bdaf",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 77.0
+      },
+      "hash": "26f16d9e4d5766a3b8bfe9e0cfdddf27f159aa990b0bfdcd7d92e27b44da875d",
+      "hmac_tag": "10d335d0516f0eb18008b264404dbcc7c5f5c24d701e6ca32dccf12a48243c53"
+    },
+    {
+      "index": 47,
+      "timestamp": "2026-04-28T09:55:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 14.58,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 63.34,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.059,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "26f16d9e4d5766a3b8bfe9e0cfdddf27f159aa990b0bfdcd7d92e27b44da875d",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 76.5
+      },
+      "hash": "b6aeddb3ac4c6542c3811d1999ad01ba0c624316318900fe96e1e3a19ce42afe",
+      "hmac_tag": "045662d6b031bff2fe3704cf5021b083056ebfdfccad262d280bc612c01bd506"
+    },
+    {
+      "index": 48,
+      "timestamp": "2026-04-28T10:00:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 14.57,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.8,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.055,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "b6aeddb3ac4c6542c3811d1999ad01ba0c624316318900fe96e1e3a19ce42afe",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 76.0
+      },
+      "hash": "c297b41552dd15a17cf509d462d25872046f1aaba6ed220f97bf7be4ed194fb8",
+      "hmac_tag": "40f6b9069ad4fe420fd8b85b18c6477f1fa348f31a2e92645646d312e4d1d0f4"
+    },
+    {
+      "index": 49,
+      "timestamp": "2026-04-28T10:05:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 14.33,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.97,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.058,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "c297b41552dd15a17cf509d462d25872046f1aaba6ed220f97bf7be4ed194fb8",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 75.5
+      },
+      "hash": "5f397dbfae6ae7423dcd0b661d39714c10d6f29d9e803111246e483b105a6311",
+      "hmac_tag": "5a13315e5cf63ce3c4333d87fd75b24b6654259250727c2a3c6d4d83bf0150b3"
+    },
+    {
+      "index": 50,
+      "timestamp": "2026-04-28T10:10:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 13.84,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.03,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.068,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "5f397dbfae6ae7423dcd0b661d39714c10d6f29d9e803111246e483b105a6311",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 75.0
+      },
+      "hash": "24db7844efcd4a7240019ad29d507f51fa4ce7cb1e1fec9f8195981923ab1d9e",
+      "hmac_tag": "97ca298e311c7a3029fef3c47e24890139d2a4ce9667edf11c357ce5b48ded11"
+    },
+    {
+      "index": 51,
+      "timestamp": "2026-04-28T10:15:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 12.49,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.35,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.061,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "24db7844efcd4a7240019ad29d507f51fa4ce7cb1e1fec9f8195981923ab1d9e",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 74.5
+      },
+      "hash": "0359fba07df7f02f0dfafca00e3b1bec8b8fdbcf26ff2c662754993e4277c1c6",
+      "hmac_tag": "1a1e98b92f196b2c41a4ad58951f602bcc62f61152b416029d9835c96ca2d9c6"
+    },
+    {
+      "index": 52,
+      "timestamp": "2026-04-28T10:20:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 10.72,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.67,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.069,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "0359fba07df7f02f0dfafca00e3b1bec8b8fdbcf26ff2c662754993e4277c1c6",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 74.0
+      },
+      "hash": "da72e278f9d7afbdcfb98f64e56a9550d195c59d0d856e895fbd58647994ccfb",
+      "hmac_tag": "e00ee11b248ee95563b7b5cac14743eb6e151e4e1adc25f10edb3a364536260e"
+    },
+    {
+      "index": 53,
+      "timestamp": "2026-04-28T10:25:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 9.18,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 60.9,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.073,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "da72e278f9d7afbdcfb98f64e56a9550d195c59d0d856e895fbd58647994ccfb",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 73.5
+      },
+      "hash": "f5ae017baaadcfb4f43d6ba6780462f668af245641b500df2bc7e6aed11a59d8",
+      "hmac_tag": "45b8d4da4159256b453ca4954a9dbdaa36d6a2fedaf20865e1a11cf7344228db"
+    },
+    {
+      "index": 54,
+      "timestamp": "2026-04-28T10:30:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 6.58,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.43,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.074,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "f5ae017baaadcfb4f43d6ba6780462f668af245641b500df2bc7e6aed11a59d8",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 73.0
+      },
+      "hash": "ffa8b7b68c654d8f7e1525a18b04e13008762576e7dbf1b3f09a8ecb0952aae7",
+      "hmac_tag": "901a084cf6daaee5a5fb039a9e997371718cc39a523112777900f04d51e19db6"
+    },
+    {
+      "index": 55,
+      "timestamp": "2026-04-28T10:35:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.11,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.02,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.072,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "ffa8b7b68c654d8f7e1525a18b04e13008762576e7dbf1b3f09a8ecb0952aae7",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 72.5
+      },
+      "hash": "0b1af937e955eeb23c4099148dafae295c809929c6feaaaa2c15573b3906b80a",
+      "hmac_tag": "720c566bc5b8c445ca2e8cee334532cb3ca49ab1afdadadee506240e3ddeda9e"
+    },
+    {
+      "index": 56,
+      "timestamp": "2026-04-28T10:40:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.81,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 71.02,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.052,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "0b1af937e955eeb23c4099148dafae295c809929c6feaaaa2c15573b3906b80a",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 72.0
+      },
+      "hash": "cbbdd13279d19554ace4bf18dcc8a71fb12dc36001a829877ce9bffa8719a37b",
+      "hmac_tag": "85d73c7b1a0415bdd9e36a7c7304b5b17b805d53994c08eff8713b6d83a29819"
+    },
+    {
+      "index": 57,
+      "timestamp": "2026-04-28T10:45:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.94,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.12,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 2.07,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "cbbdd13279d19554ace4bf18dcc8a71fb12dc36001a829877ce9bffa8719a37b",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 71.5
+      },
+      "hash": "2cc3bc41edf83e83bdcf70915986bc3e57831203c64d3a3b0b7a14e9b252f18f",
+      "hmac_tag": "e6de983497e4896aa39713ceb2fd916f474cf37c5335d93df5d0e337a12c1988"
+    },
+    {
+      "index": 58,
+      "timestamp": "2026-04-28T10:50:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.21,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.75,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.061,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "2cc3bc41edf83e83bdcf70915986bc3e57831203c64d3a3b0b7a14e9b252f18f",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 71.0
+      },
+      "hash": "b3af31ea8f221d848094ea044ee06c8305c1fd8901f786863d9ee135f6460cc2",
+      "hmac_tag": "0e2f14e404cf4807ecb1c5b57ed419eec757afa9f6a2806bb5a88f8ab67cefc2"
+    },
+    {
+      "index": 59,
+      "timestamp": "2026-04-28T10:55:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.64,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 62.7,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.06,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "b3af31ea8f221d848094ea044ee06c8305c1fd8901f786863d9ee135f6460cc2",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 70.5
+      },
+      "hash": "3302642418f0219789a562267b624faadfbeef8422e8b6a2fb1e197b474d7081",
+      "hmac_tag": "4708f54f99d10f09cac406155bafd3289d817ac846ab59966b0182614ef2567c"
+    },
+    {
+      "index": 60,
+      "timestamp": "2026-04-28T11:00:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.74,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.53,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.099,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "3302642418f0219789a562267b624faadfbeef8422e8b6a2fb1e197b474d7081",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 70.0
+      },
+      "hash": "fcfa4a561b1fdbcc5bebf3eaab40a7aa34281608080fa394cb5253ef5b665543",
+      "hmac_tag": "23405ff914ec0aaf8cf7ca5ad3b005c573c9cab18427c5f6defad159b02c33a6"
+    },
+    {
+      "index": 61,
+      "timestamp": "2026-04-28T11:05:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.23,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.14,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.07,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "fcfa4a561b1fdbcc5bebf3eaab40a7aa34281608080fa394cb5253ef5b665543",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 69.5
+      },
+      "hash": "d014c3fea7ae68783beaa2d6d56504acafe5f07e1c508a73d9a23e0ede12faff",
+      "hmac_tag": "b5f7ce8dd79924ca6c09f9a3aed14250d666430f4d02d14ea800cb4f12955c71"
+    },
+    {
+      "index": 62,
+      "timestamp": "2026-04-28T11:10:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.56,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 68.96,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.068,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "d014c3fea7ae68783beaa2d6d56504acafe5f07e1c508a73d9a23e0ede12faff",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 69.0
+      },
+      "hash": "3e29f34f5022b11cd256cd89ec751ec77b7cac8dc3f6e405d3da3f92b92392a9",
+      "hmac_tag": "6880033236397660c3882891bd36a30d35df96bfc76fdbb0babfe591d529bd7b"
+    },
+    {
+      "index": 63,
+      "timestamp": "2026-04-28T11:15:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.65,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.85,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 1.337,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "3e29f34f5022b11cd256cd89ec751ec77b7cac8dc3f6e405d3da3f92b92392a9",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 68.5
+      },
+      "hash": "d6d8990afcf0b02baee890a56bb1bfd2aeb1e39fb3bbf37e58ecda32421f42f8",
+      "hmac_tag": "e73b94dc628228d00042cfc0df0c85918ea1192b594dc945479ecace120d7c95"
+    },
+    {
+      "index": 64,
+      "timestamp": "2026-04-28T11:20:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.47,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 63.79,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.059,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "d6d8990afcf0b02baee890a56bb1bfd2aeb1e39fb3bbf37e58ecda32421f42f8",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 68.0
+      },
+      "hash": "9a7f85e96a39fbb5b60067ccb885f299759d192116e40de89112adb010959bba",
+      "hmac_tag": "8b0dd739d21f358880c5995e55cef3eafe6e0902b6bbf89d99e6fa51da810b57"
+    },
+    {
+      "index": 65,
+      "timestamp": "2026-04-28T11:25:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.12,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.05,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.053,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "9a7f85e96a39fbb5b60067ccb885f299759d192116e40de89112adb010959bba",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 67.5
+      },
+      "hash": "baef7cfcdc1ffb3c2b88538db1a6e544060bedf6822143fffb617c18fc05704a",
+      "hmac_tag": "9301b1efb6a05e4502820e854a09bfceed20c9aabfb28fff431aaf6a0e44b048"
+    },
+    {
+      "index": 66,
+      "timestamp": "2026-04-28T11:30:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.92,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.82,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.052,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "baef7cfcdc1ffb3c2b88538db1a6e544060bedf6822143fffb617c18fc05704a",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 67.0
+      },
+      "hash": "c7bcc93b288f93f2d25a572aa12ec1fc210362c8a77d1fdd57348932d8a6336c",
+      "hmac_tag": "d905dfc49a6ccad75e078189b6cded72dbab88a9b8c5b697a2368c205e31f250"
+    },
+    {
+      "index": 67,
+      "timestamp": "2026-04-28T11:35:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.4,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 73.53,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.07,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "c7bcc93b288f93f2d25a572aa12ec1fc210362c8a77d1fdd57348932d8a6336c",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 66.5
+      },
+      "hash": "f768d20ba950a2d85d5318fe130872ae5de0bf1cb2adfb8abe3210518edb1247",
+      "hmac_tag": "2c922c43d1750b9dbf2f6a6f203bcea4167dfde4eb38850f6514e1cbceffaf62"
+    },
+    {
+      "index": 68,
+      "timestamp": "2026-04-28T11:40:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.19,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 68.55,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.081,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "f768d20ba950a2d85d5318fe130872ae5de0bf1cb2adfb8abe3210518edb1247",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 66.0
+      },
+      "hash": "c8ed4f6a0cc5eaa264ca4a83ecfefddb1c570900e00c113ffd3876813db52ea2",
+      "hmac_tag": "138fcca3ea44ff094d676d028ff288fc475657cdab6bdc1004bfd0b7926bb221"
+    },
+    {
+      "index": 69,
+      "timestamp": "2026-04-28T11:45:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.88,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 68.29,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.068,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "c8ed4f6a0cc5eaa264ca4a83ecfefddb1c570900e00c113ffd3876813db52ea2",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 65.5
+      },
+      "hash": "89d2061bf81fb64a22d2fe1354a54b39ab979a337e9bfb634a08c4a926ea21c5",
+      "hmac_tag": "6868d35496b10f96a83998d5ad622855343ee14fddfe3d5ef01a8b4ad505077e"
+    },
+    {
+      "index": 70,
+      "timestamp": "2026-04-28T11:50:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.11,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 71.41,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.093,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "89d2061bf81fb64a22d2fe1354a54b39ab979a337e9bfb634a08c4a926ea21c5",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 65.0
+      },
+      "hash": "0627465d321e85553ea7acc4ce73b4b298dfce411740bee5e6cfc9eac94a736b",
+      "hmac_tag": "a023adb0e71f158c8c456e6b2af17bc77cff96126c093cd1e77d3a8cd87ddc28"
+    },
+    {
+      "index": 71,
+      "timestamp": "2026-04-28T11:55:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.18,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.45,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.051,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "0627465d321e85553ea7acc4ce73b4b298dfce411740bee5e6cfc9eac94a736b",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 64.5
+      },
+      "hash": "3faf257512516f37a2e1d75ffa5ed83236dba41f253ef8e42efc1440ba70e50d",
+      "hmac_tag": "77657eccf1be5f638ad46555d9dd12bd8d885e7e4b9bc6807cab9f8b2d59a503"
+    },
+    {
+      "index": 72,
+      "timestamp": "2026-04-28T12:00:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.93,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.21,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.08,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "3faf257512516f37a2e1d75ffa5ed83236dba41f253ef8e42efc1440ba70e50d",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 64.0
+      },
+      "hash": "9607ceb9e194a521a786f3ddc0d01dc8efa3d518da79135eb1eccd5fe8060d1e",
+      "hmac_tag": "ba1bdc5cdacdef5be1188a7de0f69287ae623256fbd483cc38e8ec0c5da1ccc0"
+    },
+    {
+      "index": 73,
+      "timestamp": "2026-04-28T12:05:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.83,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.03,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.057,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "9607ceb9e194a521a786f3ddc0d01dc8efa3d518da79135eb1eccd5fe8060d1e",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 63.5
+      },
+      "hash": "06a10e6fbad1f3cc86386dccb0e1498974e8ad6c45fdb7d237d790c647eacaef",
+      "hmac_tag": "bead996ab2be7856be4f5704f1e360b0c24af3a6b095c08e3900e9f345e92f0f"
+    },
+    {
+      "index": 74,
+      "timestamp": "2026-04-28T12:10:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.34,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 72.64,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 1.098,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "06a10e6fbad1f3cc86386dccb0e1498974e8ad6c45fdb7d237d790c647eacaef",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 63.0
+      },
+      "hash": "4fb81a5d299b6846c55f716ff8e135e86454f6417bfdfe5f772ad44b17dc119f",
+      "hmac_tag": "cb7a203524af6ca8fa13f6b85dd4b568480572d3d29a0a4dd5055be211e9933e"
+    },
+    {
+      "index": 75,
+      "timestamp": "2026-04-28T12:15:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.83,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 71.63,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.062,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "4fb81a5d299b6846c55f716ff8e135e86454f6417bfdfe5f772ad44b17dc119f",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 62.5
+      },
+      "hash": "4b458e79039d3b204d8e3adc3f2cd428c5a3b6e3a699476f8cee432172070593",
+      "hmac_tag": "9c6b93d22c80574cdf60fa8a5b339e0e22e07a95e71449d69822e6d087c7fccb"
+    },
+    {
+      "index": 76,
+      "timestamp": "2026-04-28T12:20:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.87,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.08,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.068,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "4b458e79039d3b204d8e3adc3f2cd428c5a3b6e3a699476f8cee432172070593",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 62.0
+      },
+      "hash": "12cf5d45a48d8c744cf89a318d20a3f059cc2483b6d283e4a102898aff885a6e",
+      "hmac_tag": "3c86d9f1b6fc2d76ade43351f47d7998b3da2c862c584dbe407af95f0f05da43"
+    },
+    {
+      "index": 77,
+      "timestamp": "2026-04-28T12:25:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.96,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.37,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.05,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "12cf5d45a48d8c744cf89a318d20a3f059cc2483b6d283e4a102898aff885a6e",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 61.5
+      },
+      "hash": "f1f666b94a2276ce541438299eb12e7c07b70effdc2b107ff5d4cdd6ce5c25e1",
+      "hmac_tag": "dadd744b99f58c48bf19b7421e1397160e7309e8f1e337ed53e91c9851274e9c"
+    },
+    {
+      "index": 78,
+      "timestamp": "2026-04-28T12:30:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.04,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.61,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.066,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "f1f666b94a2276ce541438299eb12e7c07b70effdc2b107ff5d4cdd6ce5c25e1",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 61.0
+      },
+      "hash": "b001f20ade362e96917a640c398a6a3d14bcb03dc2770ba73c97f344670cd3a3",
+      "hmac_tag": "114c3539cbef7f41e199c08588e370c854b9daa38e896ee5f55a47d5e8e2ac16"
+    },
+    {
+      "index": 79,
+      "timestamp": "2026-04-28T12:35:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.41,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.64,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.051,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "b001f20ade362e96917a640c398a6a3d14bcb03dc2770ba73c97f344670cd3a3",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 60.5
+      },
+      "hash": "c2d716c47926f6f1f073b5fe687f63689cef964748a8faea31308cfb999fe916",
+      "hmac_tag": "c72cbdb7092218e6678166e4c5262907c654cfac51f7524e4816a59fbb4d3e47"
+    },
+    {
+      "index": 80,
+      "timestamp": "2026-04-28T12:40:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.18,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 72.31,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.059,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "c2d716c47926f6f1f073b5fe687f63689cef964748a8faea31308cfb999fe916",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 60.0
+      },
+      "hash": "ba952cdaf694d9cd01c57645da14618ac78ccd7c17457dd63d18779ec9f86b31",
+      "hmac_tag": "116373077e4e45f8f4e1712cbb863ee0ff488df13f4ac286014e7ab0a2d04aca"
+    },
+    {
+      "index": 81,
+      "timestamp": "2026-04-28T12:45:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.24,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.96,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.077,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "ba952cdaf694d9cd01c57645da14618ac78ccd7c17457dd63d18779ec9f86b31",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 59.5
+      },
+      "hash": "fa25631179ddc79149676e763cbabcb05d5c4abb0f113a643c54db3af7915afb",
+      "hmac_tag": "980355ab64f5fd31bda4536c9e3a9fd60e5b303daca47ce07561a945d3d2554e"
+    },
+    {
+      "index": 82,
+      "timestamp": "2026-04-28T12:50:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.76,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 72.3,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.062,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "fa25631179ddc79149676e763cbabcb05d5c4abb0f113a643c54db3af7915afb",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 59.0
+      },
+      "hash": "e068d7cc209b2e95619eb00474567c0338f85242896a0ce915147b4683611ed8",
+      "hmac_tag": "4074c51bd148e884d70863b94ab7cec484b79179fda5e485a852c842281b0f4e"
+    },
+    {
+      "index": 83,
+      "timestamp": "2026-04-28T12:55:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.39,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.85,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 1.739,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "e068d7cc209b2e95619eb00474567c0338f85242896a0ce915147b4683611ed8",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 58.5
+      },
+      "hash": "20cc0d698fa1262500271992f49d71184bef54a8dbf50acc1325070c21b6e7de",
+      "hmac_tag": "0cb9500c7fb70b3146af8c3d86a4d992b3306335084091df3fde8f84373f6ae3"
+    },
+    {
+      "index": 84,
+      "timestamp": "2026-04-28T13:00:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.58,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.83,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.063,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "20cc0d698fa1262500271992f49d71184bef54a8dbf50acc1325070c21b6e7de",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 58.0
+      },
+      "hash": "c52bbeb8732612210ec7d00bfac3b4f675e1198473d463ef39c51c1e7f0c18da",
+      "hmac_tag": "0bbd634c86efb93bc36f0ecb02eada607fba71e658008afff21bb88ca29f1a66"
+    },
+    {
+      "index": 85,
+      "timestamp": "2026-04-28T13:05:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.86,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.02,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.056,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "c52bbeb8732612210ec7d00bfac3b4f675e1198473d463ef39c51c1e7f0c18da",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 57.5
+      },
+      "hash": "405a04086d9e3fc2b4432bd3b22d803bd175b53dd298ab8c639812a4275ebe34",
+      "hmac_tag": "717d2c498564539bc36d24457ad26833059b1fd2c28a896c375c880dc95d3e04"
+    },
+    {
+      "index": 86,
+      "timestamp": "2026-04-28T13:10:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.54,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.41,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.059,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "405a04086d9e3fc2b4432bd3b22d803bd175b53dd298ab8c639812a4275ebe34",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 57.0
+      },
+      "hash": "3ab1497f82be5c954ae599742c1fd9e025867f03f2158400f3ebf3e4042957c2",
+      "hmac_tag": "330c84b8dda3a67c4d9bb8eafccefcb495fe21bd7dd6116b9beb447a35286975"
+    },
+    {
+      "index": 87,
+      "timestamp": "2026-04-28T13:15:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.49,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 71.55,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.083,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "3ab1497f82be5c954ae599742c1fd9e025867f03f2158400f3ebf3e4042957c2",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 56.5
+      },
+      "hash": "f96c147d38568a40ff04fc65fc5250138fd70b4f050cf8fdbf0cb29d304c3987",
+      "hmac_tag": "32d626abaef490154a7eb4d8843521590eec5a01ddd306fac7aa0f2f72f8fc26"
+    },
+    {
+      "index": 88,
+      "timestamp": "2026-04-28T13:20:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.39,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 71.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.052,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "f96c147d38568a40ff04fc65fc5250138fd70b4f050cf8fdbf0cb29d304c3987",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 56.0
+      },
+      "hash": "01ac459db4c58e65ebf2ce5a267fd938a89055b63cde692be41aac3d46734372",
+      "hmac_tag": "5e9f58b82981fc7159b2c4b900f3c8ed9487a57a7f8e68906775c3d3992178c6"
+    },
+    {
+      "index": 89,
+      "timestamp": "2026-04-28T13:25:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.88,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.65,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.071,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "01ac459db4c58e65ebf2ce5a267fd938a89055b63cde692be41aac3d46734372",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 55.5
+      },
+      "hash": "470e3e3b074aba72f1cbd8731e6a311c1a1f5c46862bbbbabd8ff67e3cbd9732",
+      "hmac_tag": "2e6bf1d75cd2e7abb93045b043c7206ebac81111fe572e5ca237b563cde7a2b5"
+    },
+    {
+      "index": 90,
+      "timestamp": "2026-04-28T13:30:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.0,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.5,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.065,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "470e3e3b074aba72f1cbd8731e6a311c1a1f5c46862bbbbabd8ff67e3cbd9732",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 55.0
+      },
+      "hash": "a5baad16004b69d9889363e404a0220c992ba67f735fb21576157d1115c3f6e5",
+      "hmac_tag": "e84fd377cea3a5d746d2073f2c7a1bf9b4e99cf202b1ee7b677114fb61c07929"
+    },
+    {
+      "index": 91,
+      "timestamp": "2026-04-28T13:35:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.83,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.89,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.084,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "a5baad16004b69d9889363e404a0220c992ba67f735fb21576157d1115c3f6e5",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 54.5
+      },
+      "hash": "423d3156ae70a947731d9b6de9352ca4ccc22e175eb05bcc5f19bc1176becb4b",
+      "hmac_tag": "6030d24f7b6749f7ad991fb074bad915dbe7c674669bd7e11aba6f03ce41a2d3"
+    },
+    {
+      "index": 92,
+      "timestamp": "2026-04-28T13:40:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.04,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.73,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.059,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "423d3156ae70a947731d9b6de9352ca4ccc22e175eb05bcc5f19bc1176becb4b",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 54.0
+      },
+      "hash": "95c4e9509068f1d89d8f1bd6ccfdce7dd1366b4231e80696d8bd7b6e940ff591",
+      "hmac_tag": "a6ff8da3f2882e5f7818463f27cca31d32601af2ea5d0453e63f63960fb91745"
+    },
+    {
+      "index": 93,
+      "timestamp": "2026-04-28T13:45:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.8,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.28,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.052,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "95c4e9509068f1d89d8f1bd6ccfdce7dd1366b4231e80696d8bd7b6e940ff591",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 53.5
+      },
+      "hash": "8c601316b07e6570b35adb53fd652ebfde26b07c756e4043ca2dcc39978bc3b1",
+      "hmac_tag": "04454bc59356eadb634fc0eb99ca1723600e9e41cbcab18e658257059a0fabe5"
+    },
+    {
+      "index": 94,
+      "timestamp": "2026-04-28T13:50:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.35,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.71,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.065,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "8c601316b07e6570b35adb53fd652ebfde26b07c756e4043ca2dcc39978bc3b1",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 53.0
+      },
+      "hash": "1a9ea0203f49e4f6ae2624ef25e0384f0c66971a66d0da5c2f75459a6941692d",
+      "hmac_tag": "096fbb9f4d4b5119e2d09c00c72647b56960cf7e8e77406847c6d8cbc78a19a3"
+    },
+    {
+      "index": 95,
+      "timestamp": "2026-04-28T13:55:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.83,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.63,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.05,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "1a9ea0203f49e4f6ae2624ef25e0384f0c66971a66d0da5c2f75459a6941692d",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 52.5
+      },
+      "hash": "688aaed1e57f487104a076a465a9bdde96f5a38bb6b18209b25287eb5649b945",
+      "hmac_tag": "4c7e707900deb662136a237898b4a58ae0c1c720868ac9add0aa278f9651ddb3"
+    },
+    {
+      "index": 96,
+      "timestamp": "2026-04-28T14:00:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.91,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.83,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.055,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "688aaed1e57f487104a076a465a9bdde96f5a38bb6b18209b25287eb5649b945",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 52.0
+      },
+      "hash": "229502cfccfacc7398cc4800cac7835beed635f10b5bd61f9eb0da3bf3980661",
+      "hmac_tag": "b7fc59252108b783a9ec1d49075b1067c36e135a6bc83df5db5d99db8e61cd30"
+    },
+    {
+      "index": 97,
+      "timestamp": "2026-04-28T14:05:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.55,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.32,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.066,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "229502cfccfacc7398cc4800cac7835beed635f10b5bd61f9eb0da3bf3980661",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 51.5
+      },
+      "hash": "74948ccb09e3e3213f5e418c8bfa3dac8b7b5c00ccee4a44e8ae5bf74c3fe918",
+      "hmac_tag": "3b28405dc674b8c9bc88cfb61fba392e4fe6b46437502faaa0aada1652f1eea6"
+    },
+    {
+      "index": 98,
+      "timestamp": "2026-04-28T14:10:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.06,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.59,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.062,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "74948ccb09e3e3213f5e418c8bfa3dac8b7b5c00ccee4a44e8ae5bf74c3fe918",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 51.0
+      },
+      "hash": "f3ba79946ce748e584de3f44a1eb3f9fb00100d2b69e4a222d7247b51635de44",
+      "hmac_tag": "6ebd073e6472abd229f45ab03ee1422e4b9966183348342c913f62c65861f011"
+    },
+    {
+      "index": 99,
+      "timestamp": "2026-04-28T14:15:00+00:00",
+      "device_id": "DEV-CC-EXCUR-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.97,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.91,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.066,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "f3ba79946ce748e584de3f44a1eb3f9fb00100d2b69e4a222d7247b51635de44",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 50.5
+      },
+      "hash": "26a8ad55f99e8a1fb9a7181c11fed690eabd4a4f19f75c32f618ca663b2e9cfc",
+      "hmac_tag": "a47dcce3c5ca99ccd12bd064fcc547eac20fcbeda2a83195bfa963cb79041c37"
+    }
+  ]
+}

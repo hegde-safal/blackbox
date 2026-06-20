@@ -1,0 +1,3610 @@
+{
+  "version": "1.0",
+  "device_id": "DEV-CC-NORM-001",
+  "genesis_hash": "bb859940c9368443e5e656ce3a5ffefd4caefdaeb4c538afdb5c7b33f5f0638f",
+  "record_count": 100,
+  "chain_head": "2b0097704340c749a633d1672efcce67bbb54f47d1ddb0449cec4aee6c798cba",
+  "exported_at": "2026-06-12T06:32:28.144087+00:00",
+  "records": [
+    {
+      "index": 0,
+      "timestamp": "2026-04-28T06:00:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.46,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.65,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.052,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "bb859940c9368443e5e656ce3a5ffefd4caefdaeb4c538afdb5c7b33f5f0638f",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 100.0,
+        "wifi_rssi": -62
+      },
+      "hash": "ec39a7c7db4ef0734739876234b4acece006cd35d8ccfc670e8e09b4a10d5859",
+      "ecdsa_signature": "BcQTQN2Ojv9Se+1nhMoRWzmL7zvWT44Eygt9WkiTe0Xwa4W7wYGRi/EVNtfBWFSD9hY9aBXLTX17DURu9eAeIg=="
+    },
+    {
+      "index": 1,
+      "timestamp": "2026-04-28T06:05:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.79,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.09,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.889,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "ec39a7c7db4ef0734739876234b4acece006cd35d8ccfc670e8e09b4a10d5859",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 99.5,
+        "wifi_rssi": -61
+      },
+      "hash": "c0bf7c7e9a7745aeb8f4aa7318a783152b4af5f7e24cd865199258999e0ab5b0",
+      "ecdsa_signature": "ARsg52J3zAi5H0SxiJkryrcqjTcaEpvN1acAJfCulYcnhTMGTXNrqQ9Z/C3tkL8pg2MMwszJQlmqUggRicg+5g=="
+    },
+    {
+      "index": 2,
+      "timestamp": "2026-04-28T06:10:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.34,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.06,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.057,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "c0bf7c7e9a7745aeb8f4aa7318a783152b4af5f7e24cd865199258999e0ab5b0",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 99.0,
+        "wifi_rssi": -59
+      },
+      "hash": "ede434e6b27f85b5b6b077412316092caa31bd0a4ee6c5f6d8dde57f1f3cc25a",
+      "ecdsa_signature": "7YPRSjnjpoPmJOKEBZgXIwJt4v6xBQu783dvKNVmKXual2rVeTVGoEn3WKF6eVz6bnf4E/QaIg09YIe0nXIH6g=="
+    },
+    {
+      "index": 3,
+      "timestamp": "2026-04-28T06:15:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.26,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 62.8,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 1.778,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "ede434e6b27f85b5b6b077412316092caa31bd0a4ee6c5f6d8dde57f1f3cc25a",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 98.5,
+        "wifi_rssi": -58
+      },
+      "hash": "8b8ea0933cd963d79125575aa306d541bf7405ac6a220c66e95e3501e17a64e7",
+      "ecdsa_signature": "0Ar/ZiQqju0PS9tadqW8aQxQsKmMzkSI4YQLDKM/EwReMdSACktECw9yRWeawUpKz1/slgFPXN/1ZOJTjsAXNg=="
+    },
+    {
+      "index": 4,
+      "timestamp": "2026-04-28T06:20:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.69,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.15,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.067,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "8b8ea0933cd963d79125575aa306d541bf7405ac6a220c66e95e3501e17a64e7",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 98.0,
+        "wifi_rssi": -48
+      },
+      "hash": "96e6392900a6f0e193b032acea9029903ab93d4c21c06098209e0912d8a38dfd",
+      "ecdsa_signature": "d8FP6gw9q6tuefmt/BK40QjdPQkGie0U4vMJHiisSF44pQx0tPBLIuM294SdOL7Bofw5lcIgNodWQ8HI6UJyGA=="
+    },
+    {
+      "index": 5,
+      "timestamp": "2026-04-28T06:25:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.77,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.28,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.064,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "96e6392900a6f0e193b032acea9029903ab93d4c21c06098209e0912d8a38dfd",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 97.5,
+        "wifi_rssi": -46
+      },
+      "hash": "63f7b678b6b24a77697f0c0102d4c6a254fe509c6e3c668e1166e2cb8fea16e5",
+      "ecdsa_signature": "soXI/08Ziip9SEKLaIcBLQnuJNaX10F54rAnWpm8HiSaGNSdFAP3Euo45LnY/XqVbYPbNURYU5ggOsc8I+4geQ=="
+    },
+    {
+      "index": 6,
+      "timestamp": "2026-04-28T06:30:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.84,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.23,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.069,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "63f7b678b6b24a77697f0c0102d4c6a254fe509c6e3c668e1166e2cb8fea16e5",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 97.0,
+        "wifi_rssi": -65
+      },
+      "hash": "ba4bcd79e45619e51931c62a59bdab48b9772e57e1dadda22c610dd2a1930a83",
+      "ecdsa_signature": "fkDGpfVY8CC/qtSdwGs2QW7rEtMnrFmFkKgTCsWyzcix9OjIQjuDXD2STtmU16UpQmkZoNP3FzlIypiVtX4eag=="
+    },
+    {
+      "index": 7,
+      "timestamp": "2026-04-28T06:35:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.88,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.01,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.077,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "ba4bcd79e45619e51931c62a59bdab48b9772e57e1dadda22c610dd2a1930a83",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 96.5,
+        "wifi_rssi": -47
+      },
+      "hash": "43002920390d35727f997d67a59cf56328cbd5397c65155d1480f8c807833f8d",
+      "ecdsa_signature": "8Kl9iHuXqOEMDLYD+nc59W1YN807odMm9i6q+fwTKjQLxp+xWyxEzLZJAAyXoS5V+4w6SbwbsSBjb1LO+1JuCw=="
+    },
+    {
+      "index": 8,
+      "timestamp": "2026-04-28T06:40:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.17,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.56,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.052,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "43002920390d35727f997d67a59cf56328cbd5397c65155d1480f8c807833f8d",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 96.0,
+        "wifi_rssi": -48
+      },
+      "hash": "14f1105d8a7e64ff1f84101696d97828f3159b71b40cce757b6437146e1a7f90",
+      "ecdsa_signature": "dtG0QsDmuE2LJJc84EndlzQiqEyXmEXbk0GaLE9niQXmfnHB7I1zEWzrFQ6RQ2T2eDwvW+hOAcrPo7Ko7przuA=="
+    },
+    {
+      "index": 9,
+      "timestamp": "2026-04-28T06:45:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.11,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.75,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.065,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "14f1105d8a7e64ff1f84101696d97828f3159b71b40cce757b6437146e1a7f90",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 95.5,
+        "wifi_rssi": -50
+      },
+      "hash": "c220e194fb01ac4b315ea4bf19c2a00d1b5f17ac10313c1ed30c52b0c3ce5247",
+      "ecdsa_signature": "9ffSUV5QN94zbV5wo2iplSepcTVMVVb3xcCPDFQ8zOcU+ObLP4sETlCU5g8i+t9sjuPYJNa2r8ZjaJf0FtXdyQ=="
+    },
+    {
+      "index": 10,
+      "timestamp": "2026-04-28T06:50:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.86,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 68.52,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.055,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "c220e194fb01ac4b315ea4bf19c2a00d1b5f17ac10313c1ed30c52b0c3ce5247",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 95.0,
+        "wifi_rssi": -64
+      },
+      "hash": "adfe84d4a9a24040ed77fa2f1b3cdd799cf414fec1bfdefc497363707cdd8b25",
+      "ecdsa_signature": "gzX0v9zTSpAz3zy5emF0xykbYQClVParhKUzI7aY520X6Vm7/ctcR2uy2vYVGAAbOjeM8aCKrfl8iN7D+02llA=="
+    },
+    {
+      "index": 11,
+      "timestamp": "2026-04-28T06:55:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.7,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.04,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.069,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "adfe84d4a9a24040ed77fa2f1b3cdd799cf414fec1bfdefc497363707cdd8b25",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 94.5,
+        "wifi_rssi": -59
+      },
+      "hash": "2797dbd37aea0f63a5e93347ae9891c69790a208dad5b275bfec1cc072977400",
+      "ecdsa_signature": "C2ibijqObQHSTlF+e8Pt/bKlGJly+iEyC38xjW3tn1MPqrDWEdEdW0JlVR0SgmzmnLhZZ8Sy3fye0AlYgzzkKQ=="
+    },
+    {
+      "index": 12,
+      "timestamp": "2026-04-28T07:00:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.33,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 71.95,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.066,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "2797dbd37aea0f63a5e93347ae9891c69790a208dad5b275bfec1cc072977400",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 94.0,
+        "wifi_rssi": -46
+      },
+      "hash": "f18aa7b5f727a4d607339f367c06caabcd8c8007c64975fbe409875c421fb609",
+      "ecdsa_signature": "F3EL4MP0BmGWnIwGEOGsG3BGaplsf27pZuVAdzJXK/Ea/Eplpa+Mvuazzid9xwlc/G8ZiX7zQqyT6XN4H8Ltvg=="
+    },
+    {
+      "index": 13,
+      "timestamp": "2026-04-28T07:05:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.67,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.96,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.055,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "f18aa7b5f727a4d607339f367c06caabcd8c8007c64975fbe409875c421fb609",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 93.5,
+        "wifi_rssi": -53
+      },
+      "hash": "e4e7ce3e8960b91cb911c099a7e030a947057b3f1420e550ae01b52780dde1c1",
+      "ecdsa_signature": "Hbm2OHdzSe0rx0wCykFT+FJ/yfZxC/5N0JetUlN6M0LTRnnuTh0c8Vg9AlS0uT+VL4lBg7Xk2j86XNs1IbihWA=="
+    },
+    {
+      "index": 14,
+      "timestamp": "2026-04-28T07:10:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.54,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.74,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.079,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "e4e7ce3e8960b91cb911c099a7e030a947057b3f1420e550ae01b52780dde1c1",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 93.0,
+        "wifi_rssi": -60
+      },
+      "hash": "67f188b6a1a3cf76c99c2fe93e77d348dd798a5a1ccb63322b66982ebf29c276",
+      "ecdsa_signature": "O60sVBY9j9opk1Agu6nFIAL4Sim4kTG7Wu9greqvo2rqeVGoH06G3UR3GKH5CoVzp5Z3qzSLkwWZWfDBF1ompw=="
+    },
+    {
+      "index": 15,
+      "timestamp": "2026-04-28T07:15:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.69,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.48,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.077,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "67f188b6a1a3cf76c99c2fe93e77d348dd798a5a1ccb63322b66982ebf29c276",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 92.5,
+        "wifi_rssi": -53
+      },
+      "hash": "1016c3cd8ca27a2b42f9094affa8288900bb5213576d0e1c68c8f609bb9e8a3a",
+      "ecdsa_signature": "fWe6yZi3JwzYCFnO4d9Frh3l07UgYxahwlyidO0gCgBmZ0ipzZtEiinjBXEgLFVhJExCbgTS4UOWqPj43GCC1w=="
+    },
+    {
+      "index": 16,
+      "timestamp": "2026-04-28T07:20:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.15,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.54,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.082,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "1016c3cd8ca27a2b42f9094affa8288900bb5213576d0e1c68c8f609bb9e8a3a",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 92.0,
+        "wifi_rssi": -63
+      },
+      "hash": "f3899f263b1937ba47ebeb1194d46751fd1b77ba06ea9c879b525228cfbe8d69",
+      "ecdsa_signature": "5Ke0kixz13remSp9RVjghc5n17aAEyMRkrXpBni+LBvipWy53TDlifo4VrpMzze9vIataiALxevFa4QODofT9Q=="
+    },
+    {
+      "index": 17,
+      "timestamp": "2026-04-28T07:25:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.66,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.84,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.058,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "f3899f263b1937ba47ebeb1194d46751fd1b77ba06ea9c879b525228cfbe8d69",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 91.5,
+        "wifi_rssi": -61
+      },
+      "hash": "7ff31a0381e07b1297dea675e94f7daa0865367a66a96ba0e34af09df9f100a3",
+      "ecdsa_signature": "Hq9DG4pBT3JvvSjCpAHN3xo0jR57Sqz3KjiDk7pdacUAVRAmgcDRfzNt9KYH3WGKzn0CTz3t9DPOAqNdYFcEyg=="
+    },
+    {
+      "index": 18,
+      "timestamp": "2026-04-28T07:30:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.21,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 68.06,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.057,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "7ff31a0381e07b1297dea675e94f7daa0865367a66a96ba0e34af09df9f100a3",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 91.0,
+        "wifi_rssi": -58
+      },
+      "hash": "a773aaf67fac83ebd8df44c8a32695d12a2072860e2e0dc60999c72aec19fc4e",
+      "ecdsa_signature": "FpdOcmcI2qjIEvkkJ77gbeySVqZB6WHBou5a3d1/CDGro8ptfoPtuNLRa13Q+RzP+vdp7iDvQ1lUlWGZM6EwyA=="
+    },
+    {
+      "index": 19,
+      "timestamp": "2026-04-28T07:35:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.51,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.22,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.061,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "a773aaf67fac83ebd8df44c8a32695d12a2072860e2e0dc60999c72aec19fc4e",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 90.5,
+        "wifi_rssi": -59
+      },
+      "hash": "ba23dd88d3be431fcaa82cdb9f0206301e821bcab28555e34bae7915fc22d33f",
+      "ecdsa_signature": "MIdNADJ/56YmpwMbUq69bp7JbZ538M0WcKIICb7nj1aeLeEnQWinwI4BIgWkJWFm90X+zt4Dnb4i96WpvILEaA=="
+    },
+    {
+      "index": 20,
+      "timestamp": "2026-04-28T07:40:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.79,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.76,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.052,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "ba23dd88d3be431fcaa82cdb9f0206301e821bcab28555e34bae7915fc22d33f",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 90.0,
+        "wifi_rssi": -62
+      },
+      "hash": "aafd0b92e52fc3981f7f297722eca89d82c1bd9f61c654d98c84c0121e3594f6",
+      "ecdsa_signature": "oJn9428v1TMKhUwKwaA9Jp/1exdMSDEyzob/xScffJ+GAhtSVUjDLaKAaZ1WnFpXED4QO82DS5VTSDzsiRX4EQ=="
+    },
+    {
+      "index": 21,
+      "timestamp": "2026-04-28T07:45:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.46,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.61,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.084,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "aafd0b92e52fc3981f7f297722eca89d82c1bd9f61c654d98c84c0121e3594f6",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 89.5,
+        "wifi_rssi": -54
+      },
+      "hash": "50aeb996b2edc1f480eb9098691d086f153b448d636bb3685c30479276a16f57",
+      "ecdsa_signature": "SP+YNHE4r6GA67rKB+VjVj8of5DRXp6fiARVm/L1BMmhPMyPDIuQuZkj9nYmSlYz+qW+VmHnq0tWsmDaVO99Qg=="
+    },
+    {
+      "index": 22,
+      "timestamp": "2026-04-28T07:50:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.12,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 68.3,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.089,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "50aeb996b2edc1f480eb9098691d086f153b448d636bb3685c30479276a16f57",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 89.0,
+        "wifi_rssi": -61
+      },
+      "hash": "ab101173f0b0f8136473fd88cc7db85fafd48f6e3ae4c6db1fec157256df2dc1",
+      "ecdsa_signature": "fGuaj8MfPp7fKKfLViuItuzQCof/nXOHcd9wJkZU3IH6K0QaNmDJFT3ImTGsLjuoIkocmp8Y+oBSHDFb5M2yzA=="
+    },
+    {
+      "index": 23,
+      "timestamp": "2026-04-28T07:55:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.17,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.42,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.074,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "ab101173f0b0f8136473fd88cc7db85fafd48f6e3ae4c6db1fec157256df2dc1",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 88.5,
+        "wifi_rssi": -65
+      },
+      "hash": "058b57f5752a0a2251c352654f809741c04192ae396b6d6961c19e80be878ce3",
+      "ecdsa_signature": "HnJ2K9V6OdqgrH1wxIB+yB56/fPuWhTVONiZLKvyMYFzDuVjpawPoXmbbg46IWAIYmiYscBdPA7hSO2RDs4VRw=="
+    },
+    {
+      "index": 24,
+      "timestamp": "2026-04-28T08:00:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.15,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.75,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.059,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "058b57f5752a0a2251c352654f809741c04192ae396b6d6961c19e80be878ce3",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 88.0,
+        "wifi_rssi": -62
+      },
+      "hash": "2c3e02c5d761fc27c03bdc911b4708f17cf59a0fd0f4e264e1176025f5986cac",
+      "ecdsa_signature": "QuPbo+6go8wcUXUhv7nnr0e/Erai6q7lZZAxllDyDNOV7ef2DjBVxVBr+FFPKEp5hArprl2iiwniyoNO8vqR7A=="
+    },
+    {
+      "index": 25,
+      "timestamp": "2026-04-28T08:05:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.1,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 71.13,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.063,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "2c3e02c5d761fc27c03bdc911b4708f17cf59a0fd0f4e264e1176025f5986cac",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 87.5,
+        "wifi_rssi": -64
+      },
+      "hash": "0ab72d06c50050918cae3ac2b961b168e3dfdbd11aac535d3ad1b51a3cecbe6d",
+      "ecdsa_signature": "dd4xB3vkiWERCDotIM9elixkmC7UVsh+c744MhcyizEOrSCr/YtZ7M5VkCU+M1pVt/ICsaxrefitZ8k63ejGpg=="
+    },
+    {
+      "index": 26,
+      "timestamp": "2026-04-28T08:10:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.13,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.9,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.087,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "0ab72d06c50050918cae3ac2b961b168e3dfdbd11aac535d3ad1b51a3cecbe6d",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 87.0,
+        "wifi_rssi": -54
+      },
+      "hash": "7000780b90f8b20ed8f0b8abd8ca00dd9dabf152b110726ef9101ef45a3f655f",
+      "ecdsa_signature": "Rf8Tbc/LjRikJ7SvYOQt8w6bP05ZlxGtmV9YKh8avc/M1jgyr2ndNDkmu6PbRsHXJFm+lbfqCfLzgqPpRZUUaA=="
+    },
+    {
+      "index": 27,
+      "timestamp": "2026-04-28T08:15:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.84,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.38,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.065,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "7000780b90f8b20ed8f0b8abd8ca00dd9dabf152b110726ef9101ef45a3f655f",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 86.5,
+        "wifi_rssi": -47
+      },
+      "hash": "7c4daf6708baee86966e82f2294ff51c4f7bc8dfd3769ee19008da8fc236631c",
+      "ecdsa_signature": "7B5QCCRViqOUdu6GHESzzhbDPHjtK0yV+jOi14NOwPkkve/BhaJbFYB64iQ8ponmeAbaNVQY6uHIcPoVflSy9Q=="
+    },
+    {
+      "index": 28,
+      "timestamp": "2026-04-28T08:20:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.36,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.19,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.081,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "7c4daf6708baee86966e82f2294ff51c4f7bc8dfd3769ee19008da8fc236631c",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 86.0,
+        "wifi_rssi": -49
+      },
+      "hash": "75d0720404293aba9b0ce2b6b6f1d87a6608e22a6f2b99811301a8ba687b38a7",
+      "ecdsa_signature": "XNc7KNCl2dSqqpVroZS/5DczjBCixezUu4cGNZpEl2pJMw9ZtRG2/E9jg5MqDpy7uX3eNmENQf/YxUTkSXo0WA=="
+    },
+    {
+      "index": 29,
+      "timestamp": "2026-04-28T08:25:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.25,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 63.12,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.091,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "75d0720404293aba9b0ce2b6b6f1d87a6608e22a6f2b99811301a8ba687b38a7",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 85.5,
+        "wifi_rssi": -61
+      },
+      "hash": "0ef342e5eaf761f67f8686004bc4932f432827846c1449a55cb9b1b37a36144c",
+      "ecdsa_signature": "YyxH7p8KeXlSYbpFstsHOGW1Wr3sjesrBwf0Sg6QeF2pmMkrUOlvQBqcPm5bEPTSVcfoFaVHYqyGaK+5+q0UIA=="
+    },
+    {
+      "index": 30,
+      "timestamp": "2026-04-28T08:30:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.23,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 63.92,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.056,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "0ef342e5eaf761f67f8686004bc4932f432827846c1449a55cb9b1b37a36144c",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 85.0,
+        "wifi_rssi": -51
+      },
+      "hash": "e47b1912f026513fd85adc1c38a1cf625ff22add02776ac923ec8ddfa2ebc624",
+      "ecdsa_signature": "6lOfRYaNH4Wc0A5ivAGMvIH6UwTZgbTOVBJb7wOnQEQudyhi539+IEKjpDo6Yf1qtUhZe2YIaYYO/TljDW5tOA=="
+    },
+    {
+      "index": 31,
+      "timestamp": "2026-04-28T08:35:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.36,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.66,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.07,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "e47b1912f026513fd85adc1c38a1cf625ff22add02776ac923ec8ddfa2ebc624",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 84.5,
+        "wifi_rssi": -56
+      },
+      "hash": "fdcdc6fffa0324266d15cb9deb78afa8e805e39cec3d0c23aabef00b1fc3a171",
+      "ecdsa_signature": "j2qxZHn5bIKs24XXw3aNceptjVtmlbhMklFLEVnRAmWQNdBTssWB3op1m/HGY+XxvFoVbOHUXJ/kr9DsZxECvg=="
+    },
+    {
+      "index": 32,
+      "timestamp": "2026-04-28T08:40:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.67,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.74,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.06,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "fdcdc6fffa0324266d15cb9deb78afa8e805e39cec3d0c23aabef00b1fc3a171",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 84.0,
+        "wifi_rssi": -63
+      },
+      "hash": "f93560ebbcf078e72411b233a227e83c5df291915e2020d794c0dcc5feeac68a",
+      "ecdsa_signature": "uZJDsxIpkYnarFdEOiZRuvjE+iGtkbDcvbHeLj6gPcsf7/YMcq915ECkVn7z5Ih4mpDQVLRB5ZMI2y93NRSjkg=="
+    },
+    {
+      "index": 33,
+      "timestamp": "2026-04-28T08:45:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.16,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 62.01,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 1.621,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "f93560ebbcf078e72411b233a227e83c5df291915e2020d794c0dcc5feeac68a",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 83.5,
+        "wifi_rssi": -46
+      },
+      "hash": "8052dc72884aec764fdfed33c33605a8ce4642322cd668151f0aebf98f23e695",
+      "ecdsa_signature": "iDC6X5g/bG2fZQHCP4WPlSxBJd49u3oVwCEgIuhXJJ/7YKGHRKYUGcXvADCSsxGd5hepI1V6vkNpSgi7l5F7mQ=="
+    },
+    {
+      "index": 34,
+      "timestamp": "2026-04-28T08:50:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.12,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 68.54,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.055,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "8052dc72884aec764fdfed33c33605a8ce4642322cd668151f0aebf98f23e695",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 83.0,
+        "wifi_rssi": -60
+      },
+      "hash": "c8f8bfdd569949d0411df0715df84da13a8b4dffb906edfb21edb411f9346f80",
+      "ecdsa_signature": "9xOjK/VuQW1iM8mk0UuKGgj1PS+jOfGMtFRac3az3jcyF93If+4L75s0R0AtsU1KFBLL5WbIJp2hy2G+O1241A=="
+    },
+    {
+      "index": 35,
+      "timestamp": "2026-04-28T08:55:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.98,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.19,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.06,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "c8f8bfdd569949d0411df0715df84da13a8b4dffb906edfb21edb411f9346f80",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 82.5,
+        "wifi_rssi": -63
+      },
+      "hash": "40c93964e1ef0b00010ff43e862a5f0a19ff5f7f9e6772d85e143503edc8d6c5",
+      "ecdsa_signature": "91MF7Gow+cAGkWyD8X1EGb5M9AIZyZO7Ub2B39kp2IaLO5uzyAUrTXC7otXtiYGuXl+BXW2/ZGE5S4SL7Dr9rg=="
+    },
+    {
+      "index": 36,
+      "timestamp": "2026-04-28T09:00:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.91,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 62.98,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.07,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "40c93964e1ef0b00010ff43e862a5f0a19ff5f7f9e6772d85e143503edc8d6c5",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 82.0,
+        "wifi_rssi": -58
+      },
+      "hash": "806037d5360e422ae57dc9d21e2905dc09f63f186cc9cff83494b56b7122c628",
+      "ecdsa_signature": "+xCe+6PmYT7EqDdjikvWonS1RTpxk295GnYlnnWxAhd2A7eGqUQg6E3l0LuyLITR5shOyW53ZRHAmQoH3j6OBw=="
+    },
+    {
+      "index": 37,
+      "timestamp": "2026-04-28T09:05:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.22,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 62.16,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.066,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "806037d5360e422ae57dc9d21e2905dc09f63f186cc9cff83494b56b7122c628",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 81.5,
+        "wifi_rssi": -46
+      },
+      "hash": "de0442286e8b1c39a8d25f27a6e9f20e2ae162b5814b01272429929a6373f5ad",
+      "ecdsa_signature": "5UtuPBRNPzcCeybx+sBNOzGery5kuSb4O7r8EdPHnWbUKKXzrY2NQ8VKGdTClxGkZl0h8O+Pz/S0fdIcBjCw1A=="
+    },
+    {
+      "index": 38,
+      "timestamp": "2026-04-28T09:10:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.82,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 58.06,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.067,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "de0442286e8b1c39a8d25f27a6e9f20e2ae162b5814b01272429929a6373f5ad",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 81.0,
+        "wifi_rssi": -48
+      },
+      "hash": "a4c050e246485dcf7ffa741a5ebb30a79dfe2579767b745e9abd5354ad5661d9",
+      "ecdsa_signature": "HqvwNro/I9ZbxaaIBRIUZARQ4PU4F1r7tZ8CTji7C6+vWMvx+HYTNajLv7mKlJvQKjkq1I85kyGb8HyYyc8/iw=="
+    },
+    {
+      "index": 39,
+      "timestamp": "2026-04-28T09:15:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.47,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 62.95,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.063,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "a4c050e246485dcf7ffa741a5ebb30a79dfe2579767b745e9abd5354ad5661d9",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 80.5,
+        "wifi_rssi": -58
+      },
+      "hash": "6e248353b23b80b3c85c918799e05736793e487ad41a8c854c31ed26fdd44166",
+      "ecdsa_signature": "dZwWpWREPa2iQBhUrypNN9GsnclBychNSeGeALf3YeqPJoE6lVWI7psAGIQ1WkWE1Eqd4jqqSEvB2y6HFUe/qw=="
+    },
+    {
+      "index": 40,
+      "timestamp": "2026-04-28T09:20:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.5,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.77,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.056,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "6e248353b23b80b3c85c918799e05736793e487ad41a8c854c31ed26fdd44166",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 80.0,
+        "wifi_rssi": -62
+      },
+      "hash": "9f93d556701038d0a62512e6a5106429b4e5cd05bd892d6dc5ded9983b4badcd",
+      "ecdsa_signature": "H+FQRTaCJREtj9k8JiBjHBJikTt4+lZulWFseqoVuFeDmMXzwwmCTEMbid5VNrIVOry0x6QGrD/eyRgdQMJWmg=="
+    },
+    {
+      "index": 41,
+      "timestamp": "2026-04-28T09:25:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.35,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.92,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.067,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "9f93d556701038d0a62512e6a5106429b4e5cd05bd892d6dc5ded9983b4badcd",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 79.5,
+        "wifi_rssi": -45
+      },
+      "hash": "62c97fd68a9960fda11cf9585227180501fabd66cdf355b1b195d2dc8d1e8303",
+      "ecdsa_signature": "XgKvIA5a7C6sa6Cl1d7TltQy5hx2abpEpFyjm7v5C4Ha9q4NYcg5h68A10BBARUC3AAwB89hUHPHUFSvKnMAOg=="
+    },
+    {
+      "index": 42,
+      "timestamp": "2026-04-28T09:30:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.18,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 61.5,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.057,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "62c97fd68a9960fda11cf9585227180501fabd66cdf355b1b195d2dc8d1e8303",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 79.0,
+        "wifi_rssi": -51
+      },
+      "hash": "97e9336765a4ce66079fb7ee91eb25edf2e5a18d3cee46c88a01bcd9081bcfba",
+      "ecdsa_signature": "VGTuzqeFKPrIEasq4xmHZUXKk4XcSK+3B9xTh37+SMDX4SpQdb89LrFuZxzWKqc+6Vxih3V0jUMtvkQfeHYGBw=="
+    },
+    {
+      "index": 43,
+      "timestamp": "2026-04-28T09:35:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.44,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.1,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.082,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "97e9336765a4ce66079fb7ee91eb25edf2e5a18d3cee46c88a01bcd9081bcfba",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 78.5,
+        "wifi_rssi": -45
+      },
+      "hash": "cf656a0b4b4ca5b6623c6b0772f4eae7adc783f0fe43735e561a7b68fae6e66a",
+      "ecdsa_signature": "lsDfbeVZzaUK0fYQAxr/XWFJQq6sKeZ2LrtrX56Tqapey0cCXNRL71rUhMczZO6yNmQJ5aKT8XAtElrx6cOd/g=="
+    },
+    {
+      "index": 44,
+      "timestamp": "2026-04-28T09:40:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.89,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 62.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.055,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "cf656a0b4b4ca5b6623c6b0772f4eae7adc783f0fe43735e561a7b68fae6e66a",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 78.0,
+        "wifi_rssi": -62
+      },
+      "hash": "8b706bff4e6227b949411c5648407a4f5a9cf8ac6fa7973f772a6986d4329f5e",
+      "ecdsa_signature": "TlfoJqYUz6HC3CFXYZfXiHXmUq/qj9Bo0kbT5zq+ju7aOpO2yH32vbnfptLj/J+szV+SR3sU2ANBgRGBR6D36w=="
+    },
+    {
+      "index": 45,
+      "timestamp": "2026-04-28T09:45:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.4,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 60.85,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.07,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "8b706bff4e6227b949411c5648407a4f5a9cf8ac6fa7973f772a6986d4329f5e",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 77.5,
+        "wifi_rssi": -51
+      },
+      "hash": "cf796ae60af8e3967ecf67e373e0c1b164519bef7a14ad7ee6e14af42df2c7ad",
+      "ecdsa_signature": "sJ0Eueeyl+2waxoownyKBQh8mLnagjJyhTsjvMU61G2R/xFFKbMmTlY16a8QzTGxYolDk8Dtqj9fuL7HqlGGng=="
+    },
+    {
+      "index": 46,
+      "timestamp": "2026-04-28T09:50:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.18,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 61.5,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.082,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "cf796ae60af8e3967ecf67e373e0c1b164519bef7a14ad7ee6e14af42df2c7ad",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 77.0,
+        "wifi_rssi": -63
+      },
+      "hash": "8dc45fb3a229a5d5c28216e748bfcd4049b04871cc7c5c832c690919baaf6b15",
+      "ecdsa_signature": "2MvML3asODwirnAtWDnI8KG+6mLGheEcPDCqddllCBQIggflHIlQye6klVUI1pfcgVtHo3uaBybt8iRzuovDHA=="
+    },
+    {
+      "index": 47,
+      "timestamp": "2026-04-28T09:55:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.72,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 57.56,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.057,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "8dc45fb3a229a5d5c28216e748bfcd4049b04871cc7c5c832c690919baaf6b15",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 76.5,
+        "wifi_rssi": -46
+      },
+      "hash": "f828537ce5fffacb81567fa0477f290ca7f2e3df6a6f4babec19d43d75176f21",
+      "ecdsa_signature": "VgOeOAfQ5MnUEMskIJu61+I/cCv9OdtXlybTPkKsmjxuKD68GrzUGO16xg62OxVr+v9ZRLvkpNCJ6nGwy6uwzg=="
+    },
+    {
+      "index": 48,
+      "timestamp": "2026-04-28T10:00:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.02,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 61.81,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.061,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "f828537ce5fffacb81567fa0477f290ca7f2e3df6a6f4babec19d43d75176f21",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 76.0,
+        "wifi_rssi": -52
+      },
+      "hash": "2d635284483e305ff88d4b04f199d63b85eaf2ee7fd5bbc9f3686b88c1138078",
+      "ecdsa_signature": "+FUVRDMGsYpIAKbM1AfXS+C3Edrh3uo+D1lTratrKiJLp21e+vK489MhUDnPA+Y/Il8ggZ8RSdTL8wCFpPeTiw=="
+    },
+    {
+      "index": 49,
+      "timestamp": "2026-04-28T10:05:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.31,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 58.13,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.077,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "2d635284483e305ff88d4b04f199d63b85eaf2ee7fd5bbc9f3686b88c1138078",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 75.5,
+        "wifi_rssi": -63
+      },
+      "hash": "a280982b89174d960e56e15fd3ff1c818210ca41b7dde6e99956151be6f87f4b",
+      "ecdsa_signature": "g+oFANdlrLTYkwiep815tqlxuCyMvuhGc/4aWAdwYA+QvloDfGKcXHJ+sJwzl58nvcRto/9c+5RlZ+Oc0BWMTg=="
+    },
+    {
+      "index": 50,
+      "timestamp": "2026-04-28T10:10:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.62,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 60.57,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.073,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "a280982b89174d960e56e15fd3ff1c818210ca41b7dde6e99956151be6f87f4b",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 75.0,
+        "wifi_rssi": -53
+      },
+      "hash": "bc3452b6b31590a88cba043ac9c449fb5580da876a2889f0fcbf12a767d32567",
+      "ecdsa_signature": "YJEU+cs/B5JP2glL7CNBSyBusvye04QkGcOEuA8sNGGtOFxa8/w77HmH2IxoQTY6q1m04kdYhaC5yEQbBFCoMQ=="
+    },
+    {
+      "index": 51,
+      "timestamp": "2026-04-28T10:15:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.18,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 63.12,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.08,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "bc3452b6b31590a88cba043ac9c449fb5580da876a2889f0fcbf12a767d32567",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 74.5,
+        "wifi_rssi": -57
+      },
+      "hash": "d5821090084e816701e1b93f05977ce376843f000a50471a90711a655e70157f",
+      "ecdsa_signature": "Q2dvAjJ28/aniqas5miWdQfniDN1l4UCM1E0l6NcZanRA3ojF5T2FgCxaSnAFMP8tZC21PvWuISGFdMJ4TxgPQ=="
+    },
+    {
+      "index": 52,
+      "timestamp": "2026-04-28T10:20:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.29,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.46,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.094,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "d5821090084e816701e1b93f05977ce376843f000a50471a90711a655e70157f",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 74.0,
+        "wifi_rssi": -45
+      },
+      "hash": "f34e7ac4bab7759f505f2410b6c17f8f5ceded24c7a7923e3097334019cb3f2f",
+      "ecdsa_signature": "RfBN+lTs6Ftg8QlnSvrLxhx/VLEJyrwexSDCsrNltxbZYkCK+ZLs12GUuPLMU97sGETQ0nG64HFU3tpICTWJdw=="
+    },
+    {
+      "index": 53,
+      "timestamp": "2026-04-28T10:25:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.18,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 55.55,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.069,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "f34e7ac4bab7759f505f2410b6c17f8f5ceded24c7a7923e3097334019cb3f2f",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 73.5,
+        "wifi_rssi": -47
+      },
+      "hash": "398af37078ced29ec5b5a3bb0e6363fef6c1e55709f6c1b323f69bc93f092e07",
+      "ecdsa_signature": "P5qYAHTYIUrQdeKa1+zJlOGABTq8DI4DWJx1FIcd11fC4A9t+n/Imoz/GZPulzwVPOmNMxORoucDZrlIcFzqAA=="
+    },
+    {
+      "index": 54,
+      "timestamp": "2026-04-28T10:30:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.64,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 62.13,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.062,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "398af37078ced29ec5b5a3bb0e6363fef6c1e55709f6c1b323f69bc93f092e07",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 73.0,
+        "wifi_rssi": -52
+      },
+      "hash": "e777654b6061eb78af76e796bc227e919a4df9ae4f0ae5abec7794d16079ae92",
+      "ecdsa_signature": "7LwqX7BOeA59LvD8GubCO8VDz82kuqhOTCQlELOeynTL7r8hIx8OFOxruE0yj35Vt86/pYUTM40LgQkUCeQyzQ=="
+    },
+    {
+      "index": 55,
+      "timestamp": "2026-04-28T10:35:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.17,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 62.08,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.059,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "e777654b6061eb78af76e796bc227e919a4df9ae4f0ae5abec7794d16079ae92",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 72.5,
+        "wifi_rssi": -54
+      },
+      "hash": "2763ad397fa44196406c57b0c9d798aac5c398b7c9f578b0b434edbd2f1e4f4b",
+      "ecdsa_signature": "0R6gm/ljHJ45hMsrCDwTu507Nz3DtzKFJR5S0w41ZxJVfFSsA7ZAnVUVE/V7ROMM8XTmWX5FK2tIze4yKtwlIg=="
+    },
+    {
+      "index": 56,
+      "timestamp": "2026-04-28T10:40:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.25,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 59.29,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.051,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "2763ad397fa44196406c57b0c9d798aac5c398b7c9f578b0b434edbd2f1e4f4b",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 72.0,
+        "wifi_rssi": -54
+      },
+      "hash": "6d540e1356d7edfc60225bfa23563d082e8ff1eea00e349e3ad93b947e28f3b9",
+      "ecdsa_signature": "d+O1yVG/psFe7/lPxqIoV19GbqOYtma8t9N9BiuA4hHjHI02cxoBhtwr1Z9sN9jLBf2+smhNOwrE+8JrTSchEw=="
+    },
+    {
+      "index": 57,
+      "timestamp": "2026-04-28T10:45:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.85,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.2,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.054,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "6d540e1356d7edfc60225bfa23563d082e8ff1eea00e349e3ad93b947e28f3b9",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 71.5,
+        "wifi_rssi": -53
+      },
+      "hash": "42c86241d55d5050bfd77b8a492f48c1cc02349e9ad98fa69ddd4bd658355ca3",
+      "ecdsa_signature": "jFSwNeJlzb7jtM4pdnyTZrcCATB0NAEhfssASDTvlaI08/urs5G8Lwkkpqob7BVA3K2Yz7Iew5qbzrds5s6fXQ=="
+    },
+    {
+      "index": 58,
+      "timestamp": "2026-04-28T10:50:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.94,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.24,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.065,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "42c86241d55d5050bfd77b8a492f48c1cc02349e9ad98fa69ddd4bd658355ca3",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 71.0,
+        "wifi_rssi": -55
+      },
+      "hash": "c8de539725a218072e3cda4302b0ba43ba1ce383fed3e8b7ec4d8e78bafa091c",
+      "ecdsa_signature": "JN83uKPJhhBnXKJBBt4KzvPLxS6dQkSNLovvfSo+9LgdfYKQ/lTY33LZ98PLYB6FaxulJ25jZNvbzqJyeUN5oA=="
+    },
+    {
+      "index": 59,
+      "timestamp": "2026-04-28T10:55:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.69,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.69,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.077,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "c8de539725a218072e3cda4302b0ba43ba1ce383fed3e8b7ec4d8e78bafa091c",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 70.5,
+        "wifi_rssi": -60
+      },
+      "hash": "237071556cc79773c64519e51a73ec06907303d793b4758ed40dd49cbab6ffb4",
+      "ecdsa_signature": "BSA3YdMu6krnzXe+BZA+44twC9SzfyXCa4/dlzW1lrohg5qb8TtcMF4YWAjQn20CK8L8t8IsFHpVcHiTwCGvog=="
+    },
+    {
+      "index": 60,
+      "timestamp": "2026-04-28T11:00:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.7,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 68.53,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.077,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "237071556cc79773c64519e51a73ec06907303d793b4758ed40dd49cbab6ffb4",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 70.0,
+        "wifi_rssi": -46
+      },
+      "hash": "6768ee9b28a9445963c493de436d2a3a7d26a5d2ed7d4e658381dd0d6777db1b",
+      "ecdsa_signature": "9xrIzGe7fJ800UIokqFCDp4KgCD8ldjqi1Ouc8ZFldAOr9zYmepSsi5PCD3puJcXBJcRKh0K4O6nICp0xlEn2g=="
+    },
+    {
+      "index": 61,
+      "timestamp": "2026-04-28T11:05:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.77,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.89,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.051,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "6768ee9b28a9445963c493de436d2a3a7d26a5d2ed7d4e658381dd0d6777db1b",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 69.5,
+        "wifi_rssi": -53
+      },
+      "hash": "b8ab484d1de38a14cfea4e89574cede23abe3b83ee4af8b4632fa0141e1f0427",
+      "ecdsa_signature": "0q5dR/egspLa30KKqouXmGrrbeMjQ0Kg8mfN5qPvoJhXr59p8S9g4mjU5XYGlgBDqtv6ODn5hTMsPg8gH1zGrQ=="
+    },
+    {
+      "index": 62,
+      "timestamp": "2026-04-28T11:10:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.73,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.59,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.057,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "b8ab484d1de38a14cfea4e89574cede23abe3b83ee4af8b4632fa0141e1f0427",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 69.0,
+        "wifi_rssi": -49
+      },
+      "hash": "c9bef3022182a467da97b1fce2326e2ae157506e6d2aa67e700d879b1dc27095",
+      "ecdsa_signature": "xJrT6hQmhN4QexWmhTEy/gjzDE5CTM2YpozVtXUlwQexcp5NADINgkQ8Lhn+46kQHRH1uyptOtjVtMx46Y1/yA=="
+    },
+    {
+      "index": 63,
+      "timestamp": "2026-04-28T11:15:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.12,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 61.41,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.061,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "c9bef3022182a467da97b1fce2326e2ae157506e6d2aa67e700d879b1dc27095",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 68.5,
+        "wifi_rssi": -49
+      },
+      "hash": "b306b2c53018eff026325094b1bc16f93669aff3cb38b608e7f687fbb51b0fa7",
+      "ecdsa_signature": "GBKteuFqu4e6YjLxDK4vj3sTguiT+j6IGNQ5AWYCXtQXtXcoS/4lSj1tlNnLVzhERdJKQGQ5T6/MCdn1ippkWA=="
+    },
+    {
+      "index": 64,
+      "timestamp": "2026-04-28T11:20:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.33,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.6,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.081,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "b306b2c53018eff026325094b1bc16f93669aff3cb38b608e7f687fbb51b0fa7",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 68.0,
+        "wifi_rssi": -46
+      },
+      "hash": "80839dce84af6690292a643c49fc1e7dc04c45514b736e0530fa69396e5f2ac9",
+      "ecdsa_signature": "jFaodQrZi3hqiPSfBjLnci9+fbHNJxYg5g22xtwzl0U8EtGnN49RYqGxFazFERemNnKg49k4Ks/Rng51tUNp8g=="
+    },
+    {
+      "index": 65,
+      "timestamp": "2026-04-28T11:25:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.86,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.75,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.058,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "80839dce84af6690292a643c49fc1e7dc04c45514b736e0530fa69396e5f2ac9",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 67.5,
+        "wifi_rssi": -48
+      },
+      "hash": "9ab7e9d16de369aa476ccf08fd724a6bf6305c1061b368a220098b5d275cedc1",
+      "ecdsa_signature": "VftHoT/o5aqSe612fdhR+By1pTCwBpb9+0APP0MbGU1ET05ZvKovYBwY9sTSj9Zk4xtpX7d7aKLsqOwjRxk9HA=="
+    },
+    {
+      "index": 66,
+      "timestamp": "2026-04-28T11:30:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.04,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.97,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.088,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "9ab7e9d16de369aa476ccf08fd724a6bf6305c1061b368a220098b5d275cedc1",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 67.0,
+        "wifi_rssi": -52
+      },
+      "hash": "f1c47d784721eb6856cbf64243234c3ca58392e05b82f7024e468be7fc968c8b",
+      "ecdsa_signature": "4rki+0fo98DPuiFhfZLctDSyNP4+rD+A7mjYp00ce4nbhXRj9v8LD9RUT3ApXKLsEYwDTA5axoFf6biPIxJMHQ=="
+    },
+    {
+      "index": 67,
+      "timestamp": "2026-04-28T11:35:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.63,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.82,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.091,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "f1c47d784721eb6856cbf64243234c3ca58392e05b82f7024e468be7fc968c8b",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 66.5,
+        "wifi_rssi": -58
+      },
+      "hash": "ba499eca8f7a49e2f51dba8691f2b01e6e6e791c110703c43b93349269732484",
+      "ecdsa_signature": "xFgrrEd8B/CHOlGjBYbQn76QRGuEIKWIvdVeQKIChtRIOCaxvEH2PExFj73IpiHK3PxmUXXsZ5yyG0nv7Uliaw=="
+    },
+    {
+      "index": 68,
+      "timestamp": "2026-04-28T11:40:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.63,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.99,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.073,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "ba499eca8f7a49e2f51dba8691f2b01e6e6e791c110703c43b93349269732484",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 66.0,
+        "wifi_rssi": -52
+      },
+      "hash": "91b4d3ea8f234437388e52e013f1a0908fe64622391872dc4cd017965b27a94a",
+      "ecdsa_signature": "3k8ekLsvjdiAjj/bD7e0ALAWKeSVquvBZ41KGlQAN4rrjnV1eGuThpXypXTrgsRCTtN/7mxM0Xm+CJpYyKGRow=="
+    },
+    {
+      "index": 69,
+      "timestamp": "2026-04-28T11:45:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.7,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.36,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.085,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "91b4d3ea8f234437388e52e013f1a0908fe64622391872dc4cd017965b27a94a",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 65.5,
+        "wifi_rssi": -46
+      },
+      "hash": "f33baa96d2fb90d35f556e3c1f12defc916bb6caf3819521d264678469d994ce",
+      "ecdsa_signature": "4PX6PTGBD/v7nPWKlskBIYm5x5nRmjrH9OHtNB1tls5seeQmzC//cNCfKIDFGN9vavbde5ecTlORuxUIl1OZrA=="
+    },
+    {
+      "index": 70,
+      "timestamp": "2026-04-28T11:50:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.19,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.87,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.059,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "f33baa96d2fb90d35f556e3c1f12defc916bb6caf3819521d264678469d994ce",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 65.0,
+        "wifi_rssi": -52
+      },
+      "hash": "d763866f9db695334a7e7af05a2005f63ce2ceb883b3f1216e9008e4d53fd96c",
+      "ecdsa_signature": "4I6K9xF+dGHBPTPNs4NiecZ9/UqvAf+lgP6XXwkNMZledl2H3vJoLQSwut9welDKeg5brBBC9X5I60Ts2foglQ=="
+    },
+    {
+      "index": 71,
+      "timestamp": "2026-04-28T11:55:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.73,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.68,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.079,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "d763866f9db695334a7e7af05a2005f63ce2ceb883b3f1216e9008e4d53fd96c",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 64.5,
+        "wifi_rssi": -53
+      },
+      "hash": "b8e15983cd635960c4852352a0e6cbe2827dd820301d06705889ce31c28ce223",
+      "ecdsa_signature": "OHgkae+3ULzv9XhIBwzyC8HGfHnq8UDOACCB7DVvBwIcxE2AKboQr63xAYBZcE7zruhbdg5rq2TK+cu57mlKfQ=="
+    },
+    {
+      "index": 72,
+      "timestamp": "2026-04-28T12:00:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.53,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 63.45,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.055,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "b8e15983cd635960c4852352a0e6cbe2827dd820301d06705889ce31c28ce223",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 64.0,
+        "wifi_rssi": -62
+      },
+      "hash": "4ec44c5356ab7e57d2ef44c5765e473c9f5af6314981633dfe33edaa6bbe20df",
+      "ecdsa_signature": "zpXfmFuWRU13sfiBcp3a4dLlDp+el5VRIRGdWw40mq5JLJ56f5B7ZRfg6DATIXrYzAWP6l9oed2gOG4Y6ZV1vg=="
+    },
+    {
+      "index": 73,
+      "timestamp": "2026-04-28T12:05:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.42,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.32,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.054,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "4ec44c5356ab7e57d2ef44c5765e473c9f5af6314981633dfe33edaa6bbe20df",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 63.5,
+        "wifi_rssi": -53
+      },
+      "hash": "a4dfbea8f3513638825e8ea04eb537856bfcad9058c133168070f7ecffe4da7a",
+      "ecdsa_signature": "9lzkLItseWkZn/JsaSU4V8SdL8z+bN9y2W4OzlBhkUFiBTLRxN/l1O6EKiw/QsGEJz0vjjXjxdbuG6Hw7mMKBQ=="
+    },
+    {
+      "index": 74,
+      "timestamp": "2026-04-28T12:10:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.34,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 72.31,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.051,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "a4dfbea8f3513638825e8ea04eb537856bfcad9058c133168070f7ecffe4da7a",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 63.0,
+        "wifi_rssi": -55
+      },
+      "hash": "b689971efc0235559af696e669e3159e3c94ed5016f395a9bcbd589edc097c00",
+      "ecdsa_signature": "6vSweZLTg0fs5aJVuzcTHP7glzpWjdbPNIe2bOZuZKYs/XyuGNTyfdkMgDeSJvr57OuffuUv3l6rRRzgza4CYw=="
+    },
+    {
+      "index": 75,
+      "timestamp": "2026-04-28T12:15:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.16,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 62.51,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.072,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "b689971efc0235559af696e669e3159e3c94ed5016f395a9bcbd589edc097c00",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 62.5,
+        "wifi_rssi": -63
+      },
+      "hash": "0a41e074d57c944cc9b817fd49ef6106893af7ca62c18a759e2be25680ca374f",
+      "ecdsa_signature": "1EqK1xX7XIKBmzNvJKNsVifEKA4d+camnzQd4P1xbrQOPDUuQuvQrtTtaBTQAnjvtbyokhXIgpzv4uKwGUiXFA=="
+    },
+    {
+      "index": 76,
+      "timestamp": "2026-04-28T12:20:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.07,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 68.46,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.072,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "0a41e074d57c944cc9b817fd49ef6106893af7ca62c18a759e2be25680ca374f",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 62.0,
+        "wifi_rssi": -51
+      },
+      "hash": "895d560755e90657f96a79443ec5c9859a4bf70a882caa3c637373b14d01cbd0",
+      "ecdsa_signature": "EbENc19wwJMFJTc7WNsg+4ljB3cqWb+1nxyI7QpGMXEbeG2Vcsa1ozJ903Q0C0wZKrALFOa9+9cYgh1uQsLClA=="
+    },
+    {
+      "index": 77,
+      "timestamp": "2026-04-28T12:25:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.22,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.46,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.056,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "895d560755e90657f96a79443ec5c9859a4bf70a882caa3c637373b14d01cbd0",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 61.5,
+        "wifi_rssi": -55
+      },
+      "hash": "b9031d1e6fa7b95ceca831b0a6f6ce92de29d3d0208d9cb3e8d97b0e09e69f6b",
+      "ecdsa_signature": "KsO22q4TqmoRMp/F66EBZWqu/AuoYa29s0f8EqVjMlWFpXHiB8qzYbIzGFtgU6AeM9hnhNlbrnx40AKzDX/AnA=="
+    },
+    {
+      "index": 78,
+      "timestamp": "2026-04-28T12:30:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.8,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.93,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.08,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "b9031d1e6fa7b95ceca831b0a6f6ce92de29d3d0208d9cb3e8d97b0e09e69f6b",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 61.0,
+        "wifi_rssi": -58
+      },
+      "hash": "3ee53aa2efb652f464433cc08650bafb469837beb92749616d9e5ca11788318e",
+      "ecdsa_signature": "MKfs04Rz+IkBUe2SIT5oZV3Q3Id2ZcKW2D6hVaLGdOYQIFAZbC62Tb4SBhbNovXJjog6/KPMklNVujcuEu7pJg=="
+    },
+    {
+      "index": 79,
+      "timestamp": "2026-04-28T12:35:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.63,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.57,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.077,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "3ee53aa2efb652f464433cc08650bafb469837beb92749616d9e5ca11788318e",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 60.5,
+        "wifi_rssi": -51
+      },
+      "hash": "a9cc03aa575611d0904feee59d52226b3a63433580da0f014e5360963e351562",
+      "ecdsa_signature": "8yGa6//PnYRDZK00tDH6yQoDgCUs/Qi+NK/jk4vMyiBsybvX4HsiRxpUAFW5iHRAxmrlY93/u2kglGn91P/ZqA=="
+    },
+    {
+      "index": 80,
+      "timestamp": "2026-04-28T12:40:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.61,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.24,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.069,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "a9cc03aa575611d0904feee59d52226b3a63433580da0f014e5360963e351562",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 60.0,
+        "wifi_rssi": -54
+      },
+      "hash": "c251788ff1c6929677f19fd386f1cb0ea864e5df7886f03865478ee8dc523e83",
+      "ecdsa_signature": "FWNf7cv5zjVQbmeBC1cpKxWWBEGSYoTo6vVMPko6ARg713iHkqZre08bGn28cMrSO1SCyVbhIIK+RnLQMMPOkQ=="
+    },
+    {
+      "index": 81,
+      "timestamp": "2026-04-28T12:45:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.72,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.76,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.071,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "c251788ff1c6929677f19fd386f1cb0ea864e5df7886f03865478ee8dc523e83",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 59.5,
+        "wifi_rssi": -51
+      },
+      "hash": "db6b81148eece0f80ef10946ca3e122e7d6c9920481ee61fa7e6c4c885bf0ef4",
+      "ecdsa_signature": "BdUeBZrjxYJ27b/oDrjYKRhfWqNNzzZKWqi7C+cSI0uQX+Uf9KUqIPa6I11Y+QisuZJx8IA3PCaW54pzmoOxrA=="
+    },
+    {
+      "index": 82,
+      "timestamp": "2026-04-28T12:50:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.01,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 68.95,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.063,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "db6b81148eece0f80ef10946ca3e122e7d6c9920481ee61fa7e6c4c885bf0ef4",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 59.0,
+        "wifi_rssi": -51
+      },
+      "hash": "43caf8b89d30ea92a163e15d5497c4378da9d3a2cf35b840a2c13cb13a02e4e6",
+      "ecdsa_signature": "uNJM25jP3L5+K31nEklTlgqzu7bLFEyrbIVg/1kIfkres599RFRMoxoUq6HYBSJK3EevYf06+i2i0nV7W+0raA=="
+    },
+    {
+      "index": 83,
+      "timestamp": "2026-04-28T12:55:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.16,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.16,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.052,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "43caf8b89d30ea92a163e15d5497c4378da9d3a2cf35b840a2c13cb13a02e4e6",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 58.5,
+        "wifi_rssi": -50
+      },
+      "hash": "b3e5a37e7fb187ac5752f3636c6d66106ef1bbf7d91720e865c203d6e6141054",
+      "ecdsa_signature": "VbSds6LD4sPCdX+DXjrlmFfjcHRPmD1E5isXCMp59Zj91ZE3uUXlKniPvKUsB80LG6JQhni6+1H8tliepqkMJg=="
+    },
+    {
+      "index": 84,
+      "timestamp": "2026-04-28T13:00:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.38,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.19,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.064,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "b3e5a37e7fb187ac5752f3636c6d66106ef1bbf7d91720e865c203d6e6141054",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 58.0,
+        "wifi_rssi": -52
+      },
+      "hash": "11ab73100da922c5f9f247d86c7110bff0733b44822ac7667fc0e3a606232275",
+      "ecdsa_signature": "1D6Lwvi3tRtQz329WrfqS2oxKMD0Q+h4wy4PDi7E8j1DQPpiZHktxoY3mYF4T36JnDrnP1Nz/0pbvSkKgH7OVw=="
+    },
+    {
+      "index": 85,
+      "timestamp": "2026-04-28T13:05:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.23,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.73,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.063,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "11ab73100da922c5f9f247d86c7110bff0733b44822ac7667fc0e3a606232275",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 57.5,
+        "wifi_rssi": -45
+      },
+      "hash": "412c47b29fdd14b16b6e1a73dc796e7063e8dd605b0fda7135045890f2574900",
+      "ecdsa_signature": "/gQBSAO/5egh+EV9vs1P1hlKwxFMdbaNuOmb/upn+4JyBZzBS0C2JvImX3iIrOjzgMZmnYX9tE4uCq4T2hEumw=="
+    },
+    {
+      "index": 86,
+      "timestamp": "2026-04-28T13:10:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.49,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 68.85,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.076,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "412c47b29fdd14b16b6e1a73dc796e7063e8dd605b0fda7135045890f2574900",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 57.0,
+        "wifi_rssi": -65
+      },
+      "hash": "c358a4c92daa10894e2023b3a78f3fbaadc0af9fb00e8de3e857eb423a1aa02e",
+      "ecdsa_signature": "afHskzzLTdBmmJalu9sH2Y3x42HKhe7ACirpgA8cSu8wZ48ogZUOtd5NJkTDkVqwmoI2Vs8DNVCmYoExT1ABaQ=="
+    },
+    {
+      "index": 87,
+      "timestamp": "2026-04-28T13:15:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.4,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.16,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.065,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "c358a4c92daa10894e2023b3a78f3fbaadc0af9fb00e8de3e857eb423a1aa02e",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 56.5,
+        "wifi_rssi": -57
+      },
+      "hash": "91686fea6db45e892ed0453bc748b2f3ab56968aac91eea1b3e44217f6870778",
+      "ecdsa_signature": "d8YIGOM/d8ESPF/FeUf1+FVMmGTWUR1vBZP/BLsueQ5C9dvEvlVA4N5Ccz3qQW/xztR0vYOAUO+8G2mavwhFFg=="
+    },
+    {
+      "index": 88,
+      "timestamp": "2026-04-28T13:20:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.81,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.67,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.083,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "91686fea6db45e892ed0453bc748b2f3ab56968aac91eea1b3e44217f6870778",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 56.0,
+        "wifi_rssi": -48
+      },
+      "hash": "30b65c1cebc7f2deebc25fe8508b3a7a6d09fa5e7d31582327868f1578f048d7",
+      "ecdsa_signature": "mXq+ELj+NPd/QO14cECzehnsnznnIoOXrBOnxfyuQOiev95aRzbxfvlFvUs0Eq47W3ss1kfizfGlo+UWaHXC+A=="
+    },
+    {
+      "index": 89,
+      "timestamp": "2026-04-28T13:25:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.87,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.75,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.064,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "30b65c1cebc7f2deebc25fe8508b3a7a6d09fa5e7d31582327868f1578f048d7",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 55.5,
+        "wifi_rssi": -61
+      },
+      "hash": "5ad78c8b8ccf525d72c5bbfeac52b58b246dbe41fd68c1faeb5bb262d15ece41",
+      "ecdsa_signature": "rYjsbjkJXzaHV5TKtGTtDqtMIU/62kT/FqftVob1Hcy/F9DOUSqg8Em4X3QWmhq28TbyC6GA3JYBex9Jvxrwzg=="
+    },
+    {
+      "index": 90,
+      "timestamp": "2026-04-28T13:30:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.53,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.8,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.059,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "5ad78c8b8ccf525d72c5bbfeac52b58b246dbe41fd68c1faeb5bb262d15ece41",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 55.0,
+        "wifi_rssi": -59
+      },
+      "hash": "5c3016e9ef13b8fc32b9c74d2c8682e20d330dc5f85a9dee81991df993954f6c",
+      "ecdsa_signature": "+sypiuZMwXdYY+ML28Yrvcs4cpK4QnOJTVeoxDQeNEZhb0yoEZtoH8yE44Au4nkXd3K85xvo1ov/akVXGFUH1A=="
+    },
+    {
+      "index": 91,
+      "timestamp": "2026-04-28T13:35:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.87,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 63.02,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.102,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "5c3016e9ef13b8fc32b9c74d2c8682e20d330dc5f85a9dee81991df993954f6c",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 54.5,
+        "wifi_rssi": -59
+      },
+      "hash": "ed535fb6969b39cb4a2c1962b434573d206788203c25b2fa18fef3ed53787bc8",
+      "ecdsa_signature": "jLVd8W9RUd9H533Wh/fkdOifqwjnNS7NDn9r9AS+5EneD53ogzg+E4E9UJPrE6Jan70xWJ2DKbgywRmqHbpkVg=="
+    },
+    {
+      "index": 92,
+      "timestamp": "2026-04-28T13:40:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.61,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 63.6,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.088,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "ed535fb6969b39cb4a2c1962b434573d206788203c25b2fa18fef3ed53787bc8",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 54.0,
+        "wifi_rssi": -50
+      },
+      "hash": "8af1aba12c8bded4dbd7023e7943b528e17ab2a2a553d50d709882bacedd4711",
+      "ecdsa_signature": "EEaPp1GGGDr9p2EPg5dOYQH1o1NaZAMsiFiIkLtujhtcM4ML6Ck/+QDvVjPybUWJEDmDiMurdcwdv+rergI0ag=="
+    },
+    {
+      "index": 93,
+      "timestamp": "2026-04-28T13:45:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.97,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.28,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.073,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "8af1aba12c8bded4dbd7023e7943b528e17ab2a2a553d50d709882bacedd4711",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 53.5,
+        "wifi_rssi": -52
+      },
+      "hash": "0239d470efec31abaefb274eaf8dfd4e7459c9479cb1100bf71ea211eef015e6",
+      "ecdsa_signature": "odcvGv3wN+Z2sBm/9x/2WIY59U1/QEEcSExbJ70TZfXzBRsKUIqFlBDuXPxSKIEsJQiV9EJIn4CwaJD11VMXlw=="
+    },
+    {
+      "index": 94,
+      "timestamp": "2026-04-28T13:50:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.13,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 63.71,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.054,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "0239d470efec31abaefb274eaf8dfd4e7459c9479cb1100bf71ea211eef015e6",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 53.0,
+        "wifi_rssi": -59
+      },
+      "hash": "d6e949708d7b088944fdc0e0b8b069f7bf87953013f834b199e549d6da333152",
+      "ecdsa_signature": "yoqrBhhvViTIzDES1iOwtJDQ/R8fuZSaiOQcu11BxQ7L/cDYrmObl1qLXf3MQiSmacVybOJRh2/Mr9iQZ/l+pg=="
+    },
+    {
+      "index": 95,
+      "timestamp": "2026-04-28T13:55:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.66,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.22,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.058,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "d6e949708d7b088944fdc0e0b8b069f7bf87953013f834b199e549d6da333152",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 52.5,
+        "wifi_rssi": -55
+      },
+      "hash": "c1b57a11b82c0e4069fbfce24682dbc09ac90581edca24380a943a9345ccdb7e",
+      "ecdsa_signature": "wP9/qJi6mSno+7y+RuTNVKFq6RHI5O4UOJzn3euc8zUZYLkqbfOlDEJeJ0zPWD5gt9CUk6YycWAUCuA5PZ4AZw=="
+    },
+    {
+      "index": 96,
+      "timestamp": "2026-04-28T14:00:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.08,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 63.97,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.061,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "c1b57a11b82c0e4069fbfce24682dbc09ac90581edca24380a943a9345ccdb7e",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 52.0,
+        "wifi_rssi": -51
+      },
+      "hash": "5ec3a52db91452b28a26f05878db3bf4e734bff77d6930d9ba3e1011cb0957bc",
+      "ecdsa_signature": "KawtKxMqzj3D1yPgdXrpLoUSAleMCinAhBFCj2mgiJTilMEhlE+iKcc6+VxPp1jL9zjoKpBx3RQZME6hLOeR8Q=="
+    },
+    {
+      "index": 97,
+      "timestamp": "2026-04-28T14:05:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.2,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.07,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.058,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "5ec3a52db91452b28a26f05878db3bf4e734bff77d6930d9ba3e1011cb0957bc",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 51.5,
+        "wifi_rssi": -58
+      },
+      "hash": "7add14ec487e1f65f71795aa6ef6eeaf1d7e2dc8b20538e192344351cef6bf85",
+      "ecdsa_signature": "U20PHwJ68vfNcRD7hRWC0m/1Aytanhy+xti8LHEYWJSqWPbNCctWEzfv60yQ2/At7PZQosBNKKoTKQYLijIYFQ=="
+    },
+    {
+      "index": 98,
+      "timestamp": "2026-04-28T14:10:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.45,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.34,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.076,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "7add14ec487e1f65f71795aa6ef6eeaf1d7e2dc8b20538e192344351cef6bf85",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 51.0,
+        "wifi_rssi": -45
+      },
+      "hash": "902a1f9eb1e1c2d75384c723c795c575d96442fd4a496dd1b4d1a37e4f2fbb97",
+      "ecdsa_signature": "Rhu4Fg82NCoAhY+ALmw94kPAlNlra+gY88tW1ESgKFklZedVIK54tD0JTbrTgJ4vzxNr7FEZrc+7ASWrV1Ypww=="
+    },
+    {
+      "index": 99,
+      "timestamp": "2026-04-28T14:15:00+00:00",
+      "device_id": "DEV-CC-NORM-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.21,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.74,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.077,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "902a1f9eb1e1c2d75384c723c795c575d96442fd4a496dd1b4d1a37e4f2fbb97",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 50.5,
+        "wifi_rssi": -45
+      },
+      "hash": "2b0097704340c749a633d1672efcce67bbb54f47d1ddb0449cec4aee6c798cba",
+      "ecdsa_signature": "5i3RFhDB/VCZIjm55c4Q+smXUOULGVrhXqOkb+RqD6ikcV8LLWIn/Yerixvw0FrPMEGo49+mDEZdhshmqcPRYg=="
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+Qty,Part,Value/Part#,Cost (INR),Source
+1,Microcontroller,ESP32-WROOM-32D,350-500,Robu.in
+1,Secure Element,ATECC608A-MAHDA,150-250,Mouser
+1,NOR Flash,W25Q128JVSIQ,120-180,Robu.in
+2,Temperature Sensor,DS18B20 TO-92,80-120 ea,Robu.in
+1,Humidity Sensor,DHT22/AM2302,150-250,Robu.in
+1,Accelerometer/Gyro,MPU-6050 module,120-180,Robu.in
+1,RTC Module,DS3231 + CR2032,120-200,Robu.in
+2,Reed Switch,MC-38 N/O,30-50 ea,Amazon.in
+1,LiPo Battery,3.7V 2000mAh,200-350,Robu.in
+1,Charger Module,TP4056 USB-C,30-60,Robu.in
+1,Enclosure,ABS 120x80x40mm,150-300,Amazon.in
+-,Passives (R/ C/ LED),Assorted,50-100,Local
+-,PCB (prototype),2-layer 10pcs,300-600,JLCPCB

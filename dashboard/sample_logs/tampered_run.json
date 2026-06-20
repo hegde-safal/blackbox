@@ -1,0 +1,3510 @@
+{
+  "version": "1.0",
+  "device_id": "DEV-CC-TAMP-001",
+  "genesis_hash": "bb859940c9368443e5e656ce3a5ffefd4caefdaeb4c538afdb5c7b33f5f0638f",
+  "record_count": 100,
+  "chain_head": "53baa60f8234e9b8eb6ff9546ef24d5c724532a11ebfc3acc4fec1dfbdc4878d",
+  "exported_at": "2026-04-30T06:36:40.666472+00:00",
+  "records": [
+    {
+      "index": 0,
+      "timestamp": "2026-04-28T06:00:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.62,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 68.28,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.058,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "bb859940c9368443e5e656ce3a5ffefd4caefdaeb4c538afdb5c7b33f5f0638f",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 100.0
+      },
+      "hash": "15edb37c8dadf651dbf1e6c665347bf63fe4fff006d073a7d8411a382870edbe",
+      "hmac_tag": "2d532e50e43b6af9e536613aa671e00b18da6f8239c4b15a2291fe7db7c3b55e"
+    },
+    {
+      "index": 1,
+      "timestamp": "2026-04-28T06:05:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.65,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.71,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.056,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "15edb37c8dadf651dbf1e6c665347bf63fe4fff006d073a7d8411a382870edbe",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 99.5
+      },
+      "hash": "6ba15a7117521e233282a01417ab778fdc584d94148b3e61ee4f69ec01550515",
+      "hmac_tag": "74cc32c1e5f15e57ba43cfbb4dafc79e8ad197861815e8036ef9a6d5214209eb"
+    },
+    {
+      "index": 2,
+      "timestamp": "2026-04-28T06:10:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.75,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.65,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.059,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "6ba15a7117521e233282a01417ab778fdc584d94148b3e61ee4f69ec01550515",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 99.0
+      },
+      "hash": "c2609dfba18b5525623b18c7f6650be3248e9d58fb9741cde0150b258da915b7",
+      "hmac_tag": "c72c0edf39facd9f375003cbb88c1d36cbadf6c71aed310cf7f890697752d053"
+    },
+    {
+      "index": 3,
+      "timestamp": "2026-04-28T06:15:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.95,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 71.03,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.05,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "c2609dfba18b5525623b18c7f6650be3248e9d58fb9741cde0150b258da915b7",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 98.5
+      },
+      "hash": "948dd4dc7a4bfa3a9c7b2a7f0fe336b9aa231da746cc379dbc25ccc250dbb28a",
+      "hmac_tag": "00be3b877a79809b97debde5b829f5d2ab75dafc0aecfd24d2c1af73fc0472a9"
+    },
+    {
+      "index": 4,
+      "timestamp": "2026-04-28T06:20:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.69,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 68.73,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.059,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "948dd4dc7a4bfa3a9c7b2a7f0fe336b9aa231da746cc379dbc25ccc250dbb28a",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 98.0
+      },
+      "hash": "9e2487088aaee1639a35d7570e9247e6fb06b6392e0e4cb9d6f44d0716d37826",
+      "hmac_tag": "082c04329a7aea2a1a7e609de1a234aa0df4c7512a7af31eff98e7f47e676b3e"
+    },
+    {
+      "index": 5,
+      "timestamp": "2026-04-28T06:25:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.14,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.36,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.056,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "9e2487088aaee1639a35d7570e9247e6fb06b6392e0e4cb9d6f44d0716d37826",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 97.5
+      },
+      "hash": "2e2fc500fa7b0bf8e8856e50e262203012ad81342883620fd24c14913e1e6c1b",
+      "hmac_tag": "99519615471f1ffc94ce53cbaeb80c52090fcc03803fab94177bfae6a54e4122"
+    },
+    {
+      "index": 6,
+      "timestamp": "2026-04-28T06:30:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.55,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.28,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.064,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "2e2fc500fa7b0bf8e8856e50e262203012ad81342883620fd24c14913e1e6c1b",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 97.0
+      },
+      "hash": "94e78efb69b6b7278f1d7c6f421494eeefdf7fb632530d011eb0d822275734f3",
+      "hmac_tag": "cb3fd0a7ec2e10e67c6d0ff9374a4c47614d5d5ebd8df6af20c3ffc98f725ecf"
+    },
+    {
+      "index": 7,
+      "timestamp": "2026-04-28T06:35:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.83,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.15,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.068,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "94e78efb69b6b7278f1d7c6f421494eeefdf7fb632530d011eb0d822275734f3",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 96.5
+      },
+      "hash": "540cf8e80fd0158134e2da94f9f1a3be7593e988e4fa6c67f06cfe346fa38977",
+      "hmac_tag": "bae629804a8608379ecb0d12c562678b6f48db3779fce6b0608ab64979e07e79"
+    },
+    {
+      "index": 8,
+      "timestamp": "2026-04-28T06:40:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.08,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 72.79,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.086,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "540cf8e80fd0158134e2da94f9f1a3be7593e988e4fa6c67f06cfe346fa38977",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 96.0
+      },
+      "hash": "ca14def744ebc75f93c2cfbf2579e04a0efa84c4fac9a48e2f4b5a1f3f8693a1",
+      "hmac_tag": "dc819d73e1db7f4005f63c752826876218799b246f615c7839f2fd318d56816a"
+    },
+    {
+      "index": 9,
+      "timestamp": "2026-04-28T06:45:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.9,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.6,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.07,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "ca14def744ebc75f93c2cfbf2579e04a0efa84c4fac9a48e2f4b5a1f3f8693a1",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 95.5
+      },
+      "hash": "c77d2bb26a9aa3c7dfb5e6a898c742878e28a855fa47495b6bfe5a3eccf7f2d5",
+      "hmac_tag": "c3dab5b38900ba74e2130a8da5ec9ce74153fbea274391910cd2aef07f348e7d"
+    },
+    {
+      "index": 10,
+      "timestamp": "2026-04-28T06:50:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.83,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.91,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.071,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "c77d2bb26a9aa3c7dfb5e6a898c742878e28a855fa47495b6bfe5a3eccf7f2d5",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 95.0
+      },
+      "hash": "6f9c5075c24ac044c6cffe81f53f857021f1d295b0adfd732513afa72ef97580",
+      "hmac_tag": "2e4ee97cbadf55f6c2486c0ecbf688f2fd512b673a7c9b7eadedab2bf24122e2"
+    },
+    {
+      "index": 11,
+      "timestamp": "2026-04-28T06:55:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.45,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.72,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 1.698,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "6f9c5075c24ac044c6cffe81f53f857021f1d295b0adfd732513afa72ef97580",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 94.5
+      },
+      "hash": "af9aeccf34d9cb91e3fafd7b92f93c7a00463981421896ca850d5e5859542ae3",
+      "hmac_tag": "91597001e00941248ce0950cb3d176c6b91ab63d0f44f1a2bef3ca958bd8d25b"
+    },
+    {
+      "index": 12,
+      "timestamp": "2026-04-28T07:00:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.22,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 74.16,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.075,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "af9aeccf34d9cb91e3fafd7b92f93c7a00463981421896ca850d5e5859542ae3",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 94.0
+      },
+      "hash": "4182c8aab5f827efa90c9eab822ddc19b6f672f15ec25fc1f3cf30a197738a61",
+      "hmac_tag": "47b7d85cb86591ee745d3ea9679dd7154b4b6c27a04e5fe06d66d03bc631cadf"
+    },
+    {
+      "index": 13,
+      "timestamp": "2026-04-28T07:05:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.74,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.86,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.067,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "4182c8aab5f827efa90c9eab822ddc19b6f672f15ec25fc1f3cf30a197738a61",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 93.5
+      },
+      "hash": "3387593ea2c86f022de0d70dd29d3c9309016bd9959d5231fe36f2dc637917ef",
+      "hmac_tag": "0335dfc2861547946b097604d817d88ef52cd3f319782ac78c29783d1f7049da"
+    },
+    {
+      "index": 14,
+      "timestamp": "2026-04-28T07:10:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.55,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 71.66,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.057,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "3387593ea2c86f022de0d70dd29d3c9309016bd9959d5231fe36f2dc637917ef",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 93.0
+      },
+      "hash": "4cba7f1a49683df4777f78ed597773d90440d13b7bfe0a9009f057a007ae9ca5",
+      "hmac_tag": "45399d45c376b5d8b1d46574d9b310464e0d85e20e3f5eacdcaf4a1689e1e787"
+    },
+    {
+      "index": 15,
+      "timestamp": "2026-04-28T07:15:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.06,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.77,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.052,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "4cba7f1a49683df4777f78ed597773d90440d13b7bfe0a9009f057a007ae9ca5",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 92.5
+      },
+      "hash": "fb739673cb25861739f901bf54ceaf2f2970555c2c5f7e5c6f6b4319406059aa",
+      "hmac_tag": "5628d957b61535a923fd4bb791317c6fb83cd675cc8f28bd0845d541c5446efb"
+    },
+    {
+      "index": 16,
+      "timestamp": "2026-04-28T07:20:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.89,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 73.44,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.057,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "fb739673cb25861739f901bf54ceaf2f2970555c2c5f7e5c6f6b4319406059aa",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 92.0
+      },
+      "hash": "3b11eaeb2b26e8e112267ce79684c7c468ad37f47af98dd13c90bedbd8d219de",
+      "hmac_tag": "33b71c95b3f55f97a18bffcadb3e2ad76d79daa858859f28346c6fd61b339626"
+    },
+    {
+      "index": 17,
+      "timestamp": "2026-04-28T07:25:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.13,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 76.13,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.053,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "3b11eaeb2b26e8e112267ce79684c7c468ad37f47af98dd13c90bedbd8d219de",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 91.5
+      },
+      "hash": "87e8ed6a5828e2eb1f866db24c9c7ff604b007c5333032847b6818da3b676296",
+      "hmac_tag": "d5a708cdf630548877d72d878ad1b414017921cab8dc36f1cdcc02d4fc457c3a"
+    },
+    {
+      "index": 18,
+      "timestamp": "2026-04-28T07:30:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.75,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 73.21,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.077,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "87e8ed6a5828e2eb1f866db24c9c7ff604b007c5333032847b6818da3b676296",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 91.0
+      },
+      "hash": "c4bb9d36f201d003e6af228337f66b9a54a769467ef4809a009a3f0834df2104",
+      "hmac_tag": "7994d09cca66a85054f07907f7919cc94eda0087d15e725cf9f0e804c91334c7"
+    },
+    {
+      "index": 19,
+      "timestamp": "2026-04-28T07:35:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.48,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.85,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.056,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "c4bb9d36f201d003e6af228337f66b9a54a769467ef4809a009a3f0834df2104",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 90.5
+      },
+      "hash": "62585d110dc2db6e20860b2bbc5fc6e0016562c083a52323c3ee328ce11b23ff",
+      "hmac_tag": "e153fe080babdf7955cafeb93c94ae39fc014e28983c1147e81f376a1fc1d881"
+    },
+    {
+      "index": 20,
+      "timestamp": "2026-04-28T07:40:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.65,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 72.17,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.06,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "62585d110dc2db6e20860b2bbc5fc6e0016562c083a52323c3ee328ce11b23ff",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 90.0
+      },
+      "hash": "6d0ce514e170dd5cc9b529a1fe3c1bbba2d9469162f690a24bd9b0485c6d1b81",
+      "hmac_tag": "dc43d702d0950cb6723eba3bd4b1206e66f139b26c56fd551368bbb5cdec1cf5"
+    },
+    {
+      "index": 21,
+      "timestamp": "2026-04-28T07:45:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.69,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.75,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.055,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "6d0ce514e170dd5cc9b529a1fe3c1bbba2d9469162f690a24bd9b0485c6d1b81",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 89.5
+      },
+      "hash": "1770b9b2ad2ef871e8e5c4a00fa001cdbb12e6feec52983d78163cfb86c752b6",
+      "hmac_tag": "8f54fdf260b48063f053775c4a921ab907fbb7fd8cc837c0960637176fe5249b"
+    },
+    {
+      "index": 22,
+      "timestamp": "2026-04-28T07:50:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.34,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 71.11,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.052,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "1770b9b2ad2ef871e8e5c4a00fa001cdbb12e6feec52983d78163cfb86c752b6",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 89.0
+      },
+      "hash": "fa5b4b6d45b5ed9d3b6dc927436de4c6dc3e5443adcc2640264b0d6c81390fc3",
+      "hmac_tag": "6f121305bd3d4fba8780c4ad667e05df7d3935c2eed4a5925074faec76a04ea8"
+    },
+    {
+      "index": 23,
+      "timestamp": "2026-04-28T07:55:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.36,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 72.99,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.064,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "fa5b4b6d45b5ed9d3b6dc927436de4c6dc3e5443adcc2640264b0d6c81390fc3",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 88.5
+      },
+      "hash": "a0d28f5be405c2cdff6523b9396669669b59ab312ba1c08243d873dd8f4cb12e",
+      "hmac_tag": "4e665d7cfef3f2ce7274e12616cefa36cea960bd1456daa6424c6a51c4645f86"
+    },
+    {
+      "index": 24,
+      "timestamp": "2026-04-28T08:00:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.51,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.88,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.083,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "a0d28f5be405c2cdff6523b9396669669b59ab312ba1c08243d873dd8f4cb12e",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 88.0
+      },
+      "hash": "107d728b86e6fe668e89127e474b12e871f902f6f50251b6d622377b0ebb6ea5",
+      "hmac_tag": "511f11dcaa32c06627d768778caad25990dc99ba576296040fe6b44bcde1638c"
+    },
+    {
+      "index": 25,
+      "timestamp": "2026-04-28T08:05:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.3,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 68.14,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.073,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "107d728b86e6fe668e89127e474b12e871f902f6f50251b6d622377b0ebb6ea5",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 87.5
+      },
+      "hash": "6c3b6228ab880eee05b1133661945dce9b3dc16c5f50d747d8f357b1298083b9",
+      "hmac_tag": "47d7757db4142c897d4defd552fd7c30facde4e5e2aac7ffdd20f6a47e849496"
+    },
+    {
+      "index": 26,
+      "timestamp": "2026-04-28T08:10:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.39,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 68.16,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.056,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "6c3b6228ab880eee05b1133661945dce9b3dc16c5f50d747d8f357b1298083b9",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 87.0
+      },
+      "hash": "19e5e6c4d9363a936c33fb57ef96e1822770e90e7423ed82418c3521c817dad1",
+      "hmac_tag": "b9e9fa051ccf5a5005d7105079312475d192005630ff7ec8ab9c525805bf56f4"
+    },
+    {
+      "index": 27,
+      "timestamp": "2026-04-28T08:15:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.66,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.36,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.058,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "19e5e6c4d9363a936c33fb57ef96e1822770e90e7423ed82418c3521c817dad1",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 86.5
+      },
+      "hash": "adc22b3f0f4305a3a4d27b410117baa1d8b58c3b13a9e9d35da376844e79eb12",
+      "hmac_tag": "83a6afe8ae60e969809075612afb1aed1ab8785c051342fac3bc64cde8af2022"
+    },
+    {
+      "index": 28,
+      "timestamp": "2026-04-28T08:20:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.4,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.86,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.061,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "adc22b3f0f4305a3a4d27b410117baa1d8b58c3b13a9e9d35da376844e79eb12",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 86.0
+      },
+      "hash": "4736d72e5456c774b0bab077cc998549a11b7573c0a4d4d727f35f535acd0e17",
+      "hmac_tag": "b53c5771f283a39af53f830f47efc49ae6d013824ccb1f18223f7f73fee976b2"
+    },
+    {
+      "index": 29,
+      "timestamp": "2026-04-28T08:25:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.99,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 71.71,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.067,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "4736d72e5456c774b0bab077cc998549a11b7573c0a4d4d727f35f535acd0e17",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 85.5
+      },
+      "hash": "f671bd0c117cdaf0e1bf11822741d6d5242ade0bd8381c2a112c440277df2a90",
+      "hmac_tag": "0499bf44f1bd5404e4d2fb96e3761c1ac79cc9c70ec1e2ecef798e8b7643faa5"
+    },
+    {
+      "index": 30,
+      "timestamp": "2026-04-28T08:30:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.58,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 72.3,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.078,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "f671bd0c117cdaf0e1bf11822741d6d5242ade0bd8381c2a112c440277df2a90",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 85.0
+      },
+      "hash": "8a5512c78553b58b6540a3f94135b86f0f1bee11a4b23657ab0cb01235f20347",
+      "hmac_tag": "056530f4527aadc803dd2f9fec4c74d080c03a2d615ca5bca33591a95424fc9d"
+    },
+    {
+      "index": 31,
+      "timestamp": "2026-04-28T08:35:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.96,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.58,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.055,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "8a5512c78553b58b6540a3f94135b86f0f1bee11a4b23657ab0cb01235f20347",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 84.5
+      },
+      "hash": "b3f46db61259da4249fc85549b7a06f5f859e8b3584abc17d1e210d1d0330727",
+      "hmac_tag": "586919f3b1c9b0f724b2b32e0e4dd9fd164729d574c190e634ec1b601447dff7"
+    },
+    {
+      "index": 32,
+      "timestamp": "2026-04-28T08:40:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.87,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.21,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.073,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "b3f46db61259da4249fc85549b7a06f5f859e8b3584abc17d1e210d1d0330727",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 84.0
+      },
+      "hash": "3eafa138ede026961c350d08e9e3ab2291eee8fcd0747a0e285f491dafd39cf5",
+      "hmac_tag": "76160519f33c5a9b629702f3b451ce8e7543f2f8b5ab55e981416f54a96abbc9"
+    },
+    {
+      "index": 33,
+      "timestamp": "2026-04-28T08:45:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.66,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.7,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.065,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "3eafa138ede026961c350d08e9e3ab2291eee8fcd0747a0e285f491dafd39cf5",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 83.5
+      },
+      "hash": "f0d7c752861794839355876874c28b5aab6dd33799d3c816003a334f55ab23f5",
+      "hmac_tag": "d0af0bdf0226970caefef13796ad0fe412da99b8f0034a70adca69a950b91f52"
+    },
+    {
+      "index": 34,
+      "timestamp": "2026-04-28T08:50:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.4,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.66,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.067,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "f0d7c752861794839355876874c28b5aab6dd33799d3c816003a334f55ab23f5",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 83.0
+      },
+      "hash": "7059762f78474a91692e596d0f3b32f53393d634d9b0142c83c7fbd60dfce9ad",
+      "hmac_tag": "ecf2474d4144a78f33cd50c180a65a26abac297eaa58311dfc1dfffc43ad735f"
+    },
+    {
+      "index": 35,
+      "timestamp": "2026-04-28T08:55:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.81,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.44,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.05,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "7059762f78474a91692e596d0f3b32f53393d634d9b0142c83c7fbd60dfce9ad",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 82.5
+      },
+      "hash": "132c923bc355ce85e7a304298ded2489ee886b997dfa7a8a7a9e147b89d3b82c",
+      "hmac_tag": "f21227f6988c94fe0b1312dac3737a3f7c9496a0f230a54912891a7ba992225e"
+    },
+    {
+      "index": 36,
+      "timestamp": "2026-04-28T09:00:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.33,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.54,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.053,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "132c923bc355ce85e7a304298ded2489ee886b997dfa7a8a7a9e147b89d3b82c",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 82.0
+      },
+      "hash": "024a7db3f297b4860978419b55bb372e095f318d1fafd6b950fd459cd842ed83",
+      "hmac_tag": "2f083fad2e2773d9b4a70184af18ae5d23ff8237d2c21f7c4acb76632f3db271"
+    },
+    {
+      "index": 37,
+      "timestamp": "2026-04-28T09:05:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.52,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.53,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.068,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "024a7db3f297b4860978419b55bb372e095f318d1fafd6b950fd459cd842ed83",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 81.5
+      },
+      "hash": "87f3c9ab3fc027821f315dd96e438d12944051e6d2bcb46fd188758bcf1bc7e4",
+      "hmac_tag": "bd089f054d96b98f49c7f34b9ef42e7246d62c7e45e43c409ec659299af9a202"
+    },
+    {
+      "index": 38,
+      "timestamp": "2026-04-28T09:10:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.4,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.81,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.07,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "87f3c9ab3fc027821f315dd96e438d12944051e6d2bcb46fd188758bcf1bc7e4",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 81.0
+      },
+      "hash": "8907b8ff3453d27f44ab93ea2800918e72766b1fedc21ac1ed81941a26050d86",
+      "hmac_tag": "95b23a5ebaa82a191a9eef75150c3a70570f17ce718921b530892ec7c3ea97ac"
+    },
+    {
+      "index": 39,
+      "timestamp": "2026-04-28T09:15:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.22,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.82,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.074,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "8907b8ff3453d27f44ab93ea2800918e72766b1fedc21ac1ed81941a26050d86",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 80.5
+      },
+      "hash": "e5ad34c7c9158c9ef0fbc6021478ab53cb30304ff652645b4fd28fbf88b92fb3",
+      "hmac_tag": "812631eb809c54cd66be76510863c6b423967d9766eea59c2b9307d525143e81"
+    },
+    {
+      "index": 40,
+      "timestamp": "2026-04-28T09:20:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.68,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.4,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.095,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 1.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "e5ad34c7c9158c9ef0fbc6021478ab53cb30304ff652645b4fd28fbf88b92fb3",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 80.0
+      },
+      "hash": "7ced2be783139c1ba774a7437b1ba15e046d0b917964510fcc34277a68c4dc06",
+      "hmac_tag": "b66768b6e06acafe844ba7ed25fc9cb373d0439ad0b28ffe5dc316b21bc670c0"
+    },
+    {
+      "index": 41,
+      "timestamp": "2026-04-28T09:25:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.48,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 62.11,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.057,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 1.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "7ced2be783139c1ba774a7437b1ba15e046d0b917964510fcc34277a68c4dc06",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 79.5
+      },
+      "hash": "3b9a6ebed53a8e3fbfbee54bbe628b02ba5f7c1bf433a80a33214a23b5edb66d",
+      "hmac_tag": "900d67cc596494a31bf5342a03c179acdf5ca7d3ae2305f084e7ed5ff92a77a9"
+    },
+    {
+      "index": 42,
+      "timestamp": "2026-04-28T09:30:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.98,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 61.95,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.052,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 1.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "3b9a6ebed53a8e3fbfbee54bbe628b02ba5f7c1bf433a80a33214a23b5edb66d",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 79.0
+      },
+      "hash": "63958d6af118b8192922ecca48583e3b7aaa850e70128a209ac6ebd39c396530",
+      "hmac_tag": "03c397ed632ab1356ba25b85366c5b7bd9521cca4a6ad03bbc3fcc454a011964"
+    },
+    {
+      "index": 43,
+      "timestamp": "2026-04-28T09:35:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.58,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 63.25,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.052,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 1.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "63958d6af118b8192922ecca48583e3b7aaa850e70128a209ac6ebd39c396530",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 78.5
+      },
+      "hash": "58cd26bca7f6c98aee1b2ef100c57ac2d732366f98ec7b9dcc706885799c4484",
+      "hmac_tag": "43b5e96e8da00d53e22bae67545418bd9e3b39083d352fb731672052aa2b3886"
+    },
+    {
+      "index": 44,
+      "timestamp": "2026-04-28T09:40:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.56,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.14,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.078,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 1.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "58cd26bca7f6c98aee1b2ef100c57ac2d732366f98ec7b9dcc706885799c4484",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 78.0
+      },
+      "hash": "ec9ea90cbfb99d960b09b3e9d69f9a1afb36f389677a96c166a308a3c63b6004",
+      "hmac_tag": "23ffb604e62d9ffa76891092da2d8f2fcb6101e9ede994d7ab40cd5393f17a4c"
+    },
+    {
+      "index": 45,
+      "timestamp": "2026-04-28T09:45:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.86,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 63.26,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.065,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 1.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "ec9ea90cbfb99d960b09b3e9d69f9a1afb36f389677a96c166a308a3c63b6004",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 77.5
+      },
+      "hash": "244ee5ed7a6db47b08e487b29b1c24d537a3f8d17b34c5461806a41cafec5653",
+      "hmac_tag": "05e9d7b605f0ea79eef3531a3618616d4b5d9dff89dc0ef24005303cdf81eecd"
+    },
+    {
+      "index": 46,
+      "timestamp": "2026-04-28T09:50:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.26,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.48,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.062,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "244ee5ed7a6db47b08e487b29b1c24d537a3f8d17b34c5461806a41cafec5653",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 77.0
+      },
+      "hash": "7cea5f6af796fcccb334af42e8c074e3ed354015feeffe667c855b1749568022",
+      "hmac_tag": "113be0c70d598f95b6861d4c8e95f56d7f51d8d99c0aa56b7fd474d29738e4e8"
+    },
+    {
+      "index": 47,
+      "timestamp": "2026-04-28T09:55:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.04,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 63.34,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.059,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "7cea5f6af796fcccb334af42e8c074e3ed354015feeffe667c855b1749568022",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 76.5
+      },
+      "hash": "5685750eccbc39ac691b60de107e32d58232846c4871ad838d6a637cfda60914",
+      "hmac_tag": "1770ee46e90dfcf283df2aef6d2b165da9ad786fc0c9a0cff5971107e715be56"
+    },
+    {
+      "index": 48,
+      "timestamp": "2026-04-28T10:00:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.41,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.8,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.055,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "5685750eccbc39ac691b60de107e32d58232846c4871ad838d6a637cfda60914",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 76.0
+      },
+      "hash": "0f5ba7ddb364c123d72c6eab0192d8e59415a12c3cbd0371a214f00ee9075964",
+      "hmac_tag": "746dc716241d080d8216ade618cc23cd4297eb832cdad4cfd24d7a381414d8dc"
+    },
+    {
+      "index": 49,
+      "timestamp": "2026-04-28T10:05:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.6,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.97,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.058,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "0f5ba7ddb364c123d72c6eab0192d8e59415a12c3cbd0371a214f00ee9075964",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 75.5
+      },
+      "hash": "d9fabb840af45a3083449a3ef868441940616fe19010d7ca8d0180f6a15c0d43",
+      "hmac_tag": "959835e23f15867d00b5ac609ad948d20ed5099c26eda0cfaefb937b1830c2ec"
+    },
+    {
+      "index": 50,
+      "timestamp": "2026-04-28T10:10:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.91,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.03,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.068,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "d9fabb840af45a3083449a3ef868441940616fe19010d7ca8d0180f6a15c0d43",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 75.0
+      },
+      "hash": "d04d399c936ee448a1117357ff9c7bb329f806030425bd83f604aae7912ae4ff",
+      "hmac_tag": "438e4a7dded9d71512f742d8c3934f7629b61b89e28ba06ce31578f9c0ddb642"
+    },
+    {
+      "index": 51,
+      "timestamp": "2026-04-28T10:15:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.5,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.35,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.061,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "d04d399c936ee448a1117357ff9c7bb329f806030425bd83f604aae7912ae4ff",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 74.5
+      },
+      "hash": "1ce3c49d371ab1b9868775ce084ea04d93d2b8277c5a3aac00de949fd5ecceb7",
+      "hmac_tag": "7431f741a972fc3ce877c5906a91fba51d9df75a1410c5896e0eeb02efb8a8eb"
+    },
+    {
+      "index": 52,
+      "timestamp": "2026-04-28T10:20:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.42,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.67,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.069,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "1ce3c49d371ab1b9868775ce084ea04d93d2b8277c5a3aac00de949fd5ecceb7",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 74.0
+      },
+      "hash": "e94a2ab9d4837602112391fd5a63dd8b76fd8282ecdbaf348e3583085ccf476c",
+      "hmac_tag": "0748fae9c9d5400fd8fa0532ef8b1ce83397415c209bf49f6a01595816c0e9b5"
+    },
+    {
+      "index": 53,
+      "timestamp": "2026-04-28T10:25:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.13,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 60.9,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.073,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "e94a2ab9d4837602112391fd5a63dd8b76fd8282ecdbaf348e3583085ccf476c",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 73.5
+      },
+      "hash": "154cdcba2c242f703789d551bb19d53bb9ad1be347be4e27b6d3e6e1a4d6f5f5",
+      "hmac_tag": "68c7d8a4627db59fb37215d54eaa997d3425aa5104b7fc98711b26d09b33efb7"
+    },
+    {
+      "index": 54,
+      "timestamp": "2026-04-28T10:30:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.59,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.43,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.074,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "154cdcba2c242f703789d551bb19d53bb9ad1be347be4e27b6d3e6e1a4d6f5f5",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 73.0
+      },
+      "hash": "8ad1d6c6992d54a9058593279e17d017a85da82ed3dc6739887cdda55fd2b68f",
+      "hmac_tag": "96e1b9d49353f47ff8bb62e39b1a3efc005a4d02508666a2e936679147f129fb"
+    },
+    {
+      "index": 55,
+      "timestamp": "2026-04-28T10:35:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.55,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.02,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.072,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "8ad1d6c6992d54a9058593279e17d017a85da82ed3dc6739887cdda55fd2b68f",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 72.5
+      },
+      "hash": "fed32b618ddd165d0852bc6525a6bf27ecea781798b2f237e58f820088cd70b9",
+      "hmac_tag": "009e14f9a2281c8dc18b4959d8d31b3f80e9cac0e7d6954b99254fcf0b5d490e"
+    },
+    {
+      "index": 56,
+      "timestamp": "2026-04-28T10:40:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.81,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 71.02,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.052,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "fed32b618ddd165d0852bc6525a6bf27ecea781798b2f237e58f820088cd70b9",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 72.0
+      },
+      "hash": "48e0f9a3b16ee09d12d87ece08a4639231fce7db2f93f37a0df505b989e8ad67",
+      "hmac_tag": "43e21d1fdcabadb9c0e479d68a2dc660ee9dadc431c4df417530f901bb61b685"
+    },
+    {
+      "index": 57,
+      "timestamp": "2026-04-28T10:45:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.94,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.12,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 2.07,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "48e0f9a3b16ee09d12d87ece08a4639231fce7db2f93f37a0df505b989e8ad67",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 71.5
+      },
+      "hash": "2cf966c0ea8374914417631aba96425d1069c5e90f1b78d398e28dc5c69e9796",
+      "hmac_tag": "3d140dc4c08e540c3cd544c2d7d7b79dc49e527766fa37ef2492e8c787f72583"
+    },
+    {
+      "index": 58,
+      "timestamp": "2026-04-28T10:50:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.21,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.75,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.061,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "2cf966c0ea8374914417631aba96425d1069c5e90f1b78d398e28dc5c69e9796",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 71.0
+      },
+      "hash": "f1e009525f1c43a37e1faf49e599584eb9a582cfb196ff2718ed3208ed42f955",
+      "hmac_tag": "613b81fc52ef99dbad07f00081c90a0faed6183b52583bf97aea5c46cc31df17"
+    },
+    {
+      "index": 59,
+      "timestamp": "2026-04-28T10:55:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.64,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 62.7,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.06,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "f1e009525f1c43a37e1faf49e599584eb9a582cfb196ff2718ed3208ed42f955",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 70.5
+      },
+      "hash": "434635b60807cea6d3a51f5233cb37978d2f0be0bdee3d568d8931f0d6c85b21",
+      "hmac_tag": "7ade368501ce2699622d002c8c707a558b26525767c1468866cc7d1c9945dcbf"
+    },
+    {
+      "index": 60,
+      "timestamp": "2026-04-28T11:00:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.74,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.53,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.099,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "434635b60807cea6d3a51f5233cb37978d2f0be0bdee3d568d8931f0d6c85b21",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 70.0
+      },
+      "hash": "8b8dbbd78ca8df28f76e00236b514b490aa48191041a2cef496dd9d7ce72db4a",
+      "hmac_tag": "7be7a3f784f184e24a7cd2f35a7b6fbe4b2d03297e7da3133d84d79270c72636"
+    },
+    {
+      "index": 61,
+      "timestamp": "2026-04-28T11:05:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.23,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 65.14,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.07,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "8b8dbbd78ca8df28f76e00236b514b490aa48191041a2cef496dd9d7ce72db4a",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 69.5
+      },
+      "hash": "c352acb4de131e4ea3f38d007ebb0fd9d6aa21e36a27d4b4d6d6a4ea761cc04a",
+      "hmac_tag": "15766129805dc3b3c93a7903817adeff59de5b37fb05dfd1c67e7bc2afc1d5bd"
+    },
+    {
+      "index": 62,
+      "timestamp": "2026-04-28T11:10:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.56,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 68.96,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.068,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "c352acb4de131e4ea3f38d007ebb0fd9d6aa21e36a27d4b4d6d6a4ea761cc04a",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 69.0
+      },
+      "hash": "f5440bd6637ea1f85c7cedeae5443b62450d8165e8016ea94333b1461780d8e9",
+      "hmac_tag": "fb068038737db814c1a172028cf8b4031d7cd3dbceeafbd0db30011abce8e536"
+    },
+    {
+      "index": 63,
+      "timestamp": "2026-04-28T11:15:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.65,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.85,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 1.337,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "f5440bd6637ea1f85c7cedeae5443b62450d8165e8016ea94333b1461780d8e9",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 68.5
+      },
+      "hash": "51a4df745b2db62aa53c74c027bbb90b0aa50e296f4837f5091cc476f35fb370",
+      "hmac_tag": "2934eb6182f1d35926b05bd65f2bb68402ecb3cc1dbdf72141995ef30e7462f3"
+    },
+    {
+      "index": 64,
+      "timestamp": "2026-04-28T11:20:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.47,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 63.79,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.059,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "51a4df745b2db62aa53c74c027bbb90b0aa50e296f4837f5091cc476f35fb370",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 68.0
+      },
+      "hash": "105ab2cd5fc1338cdfd949d6e790d4069cb2a8156685b42621d2f857b2735527",
+      "hmac_tag": "305a78f3031bc95317412312edad58ea7884dd375cf8c94abb2e7fc1637c7cd9"
+    },
+    {
+      "index": 65,
+      "timestamp": "2026-04-28T11:25:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.12,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 67.05,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.053,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "105ab2cd5fc1338cdfd949d6e790d4069cb2a8156685b42621d2f857b2735527",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 67.5
+      },
+      "hash": "0f4b207f3ebdaf955c52083f90b012712cc00bc7378ae504e29a18bae3d54811",
+      "hmac_tag": "fbf5edd6bd3440580fc5904e08497714c248338af7c00c3602785f69a977065e"
+    },
+    {
+      "index": 66,
+      "timestamp": "2026-04-28T11:30:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.92,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.82,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.052,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "0f4b207f3ebdaf955c52083f90b012712cc00bc7378ae504e29a18bae3d54811",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 67.0
+      },
+      "hash": "95c2c3bffbbfb5793465c148288b1527bf2ef1239c90e6787f538049d3e6418a",
+      "hmac_tag": "c71562613e63668d720d2db2b93d0614585cb485683cccb64ee9aedabd4a4c23"
+    },
+    {
+      "index": 67,
+      "timestamp": "2026-04-28T11:35:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.4,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 73.53,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.07,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "95c2c3bffbbfb5793465c148288b1527bf2ef1239c90e6787f538049d3e6418a",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 66.5
+      },
+      "hash": "422120a09875431edee3f444072dacc4fd934e6a6f25e5961409830664ef952a",
+      "hmac_tag": "0aa2d8bf68f0c9ad1221e599803e087234326a1c400848d3f79818c674b5b0bc"
+    },
+    {
+      "index": 68,
+      "timestamp": "2026-04-28T11:40:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.19,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 68.55,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.081,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "422120a09875431edee3f444072dacc4fd934e6a6f25e5961409830664ef952a",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 66.0
+      },
+      "hash": "1e673dbdd8d53f8323cbfd0af81adf233f9cad1ca993e993d00bfe386fea79c1",
+      "hmac_tag": "fbece066b8f2093994ce0727eb17b57bb87622219ce7b330e5fcee42bb7337a8"
+    },
+    {
+      "index": 69,
+      "timestamp": "2026-04-28T11:45:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.88,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 68.29,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.068,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "1e673dbdd8d53f8323cbfd0af81adf233f9cad1ca993e993d00bfe386fea79c1",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 65.5
+      },
+      "hash": "505c224566f65ba7cdba8071281106fc681ffa7d24578591be9af86a32cb5f67",
+      "hmac_tag": "15dc153eb972f6650d1d20de95196a911339c9cfc539f7948fd13fab000140a7"
+    },
+    {
+      "index": 70,
+      "timestamp": "2026-04-28T11:50:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.11,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 71.41,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.093,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "505c224566f65ba7cdba8071281106fc681ffa7d24578591be9af86a32cb5f67",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 65.0
+      },
+      "hash": "0f0067e3c08256c22a8444cf5141a30ca23d0a486f1ef01bfa6eb7ad67a62205",
+      "hmac_tag": "3903272cf1886ab6f12ad3a0596119e9d9b5ab8b6b6a59a0c5133d8b1c86a3d6"
+    },
+    {
+      "index": 71,
+      "timestamp": "2026-04-28T11:55:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.18,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.45,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.051,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "0f0067e3c08256c22a8444cf5141a30ca23d0a486f1ef01bfa6eb7ad67a62205",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 64.5
+      },
+      "hash": "b1ce98fd1c1db09935040972e92fedfac9ac79e175a36acb8843af9004eb7875",
+      "hmac_tag": "0eb611b29ee895431fdaa352762a69ac923b4a9823aefe396c922520148b6134"
+    },
+    {
+      "index": 72,
+      "timestamp": "2026-04-28T12:00:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.93,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.21,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.08,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "b1ce98fd1c1db09935040972e92fedfac9ac79e175a36acb8843af9004eb7875",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 64.0
+      },
+      "hash": "1bedf348c48fec9d0a6651de04cfb64d9cc500a83fef2d7f1ab651ba14a15bd4",
+      "hmac_tag": "439e298e8e8e7360ee45d48bec4f87d299af9ecdd45332df00bb757948299006"
+    },
+    {
+      "index": 73,
+      "timestamp": "2026-04-28T12:05:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.83,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.03,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.057,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "1bedf348c48fec9d0a6651de04cfb64d9cc500a83fef2d7f1ab651ba14a15bd4",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 63.5
+      },
+      "hash": "f673e499b8903df94ce45cf44b7fa370bede77e40ca8dcd1da51a1deacd35e18",
+      "hmac_tag": "d270cb06d2430fa57f446ce75f0e3bcc22351378ba91393555f6395053fa195a"
+    },
+    {
+      "index": 74,
+      "timestamp": "2026-04-28T12:10:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.34,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 72.64,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 1.098,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "f673e499b8903df94ce45cf44b7fa370bede77e40ca8dcd1da51a1deacd35e18",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 63.0
+      },
+      "hash": "5cc84498c2db69c5fd8c61c43fc0b24a28aa01cadb1eb94fe2a3561ab7cd475b",
+      "hmac_tag": "c5d1994e2601ebb64d7c355f0dec0e9dc7d743f40796f102dfb1acb896a53d41"
+    },
+    {
+      "index": 75,
+      "timestamp": "2026-04-28T12:15:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.83,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 71.63,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.062,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "5cc84498c2db69c5fd8c61c43fc0b24a28aa01cadb1eb94fe2a3561ab7cd475b",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 62.5
+      },
+      "hash": "e92326cc2c15b59feb647ba66af7e3be1682d896d8323346998301ebc2356f93",
+      "hmac_tag": "fdcbfac21d2197b0dc10b07a191f3bfb1e176e8a8c5469d9b77b65e62a932dda"
+    },
+    {
+      "index": 76,
+      "timestamp": "2026-04-28T12:20:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.87,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.08,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.068,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "e92326cc2c15b59feb647ba66af7e3be1682d896d8323346998301ebc2356f93",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 62.0
+      },
+      "hash": "6069e93a488e589dea581af61064c50420632b5f5d0d1b2d00376d5eca4c7068",
+      "hmac_tag": "14ad921ad439d52856fc012511777133d8c7ca729d6f5f82eb485293422ed07d"
+    },
+    {
+      "index": 77,
+      "timestamp": "2026-04-28T12:25:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 2.96,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.37,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.05,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "6069e93a488e589dea581af61064c50420632b5f5d0d1b2d00376d5eca4c7068",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 61.5
+      },
+      "hash": "72b6506eb7e1f5e0ee893609fdce9038d0a7f42c469935421cbdfd868c4aa770",
+      "hmac_tag": "fb7c805474bad81284d3a7b70f9adb7a96f26c97b51cf86afe4bdd5b85ffae47"
+    },
+    {
+      "index": 78,
+      "timestamp": "2026-04-28T12:30:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.04,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.61,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.066,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "72b6506eb7e1f5e0ee893609fdce9038d0a7f42c469935421cbdfd868c4aa770",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 61.0
+      },
+      "hash": "375014cec537eb11efd10acd689269c3d925e552c92d1cc53c056cc27149ba88",
+      "hmac_tag": "21ead95696c8560daf27da8b84e6c18e4a68171a17a9668acd61912337fa5cf0"
+    },
+    {
+      "index": 79,
+      "timestamp": "2026-04-28T12:35:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.41,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.64,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.051,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "375014cec537eb11efd10acd689269c3d925e552c92d1cc53c056cc27149ba88",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 60.5
+      },
+      "hash": "0a2aa09186bd00c702a3255597e8e42066d7ab95c1814e2bd6c4b56245251643",
+      "hmac_tag": "c8c44a27cacf02c61d95e178b67b2a210df445f987f84834bd29f4b83f854667"
+    },
+    {
+      "index": 80,
+      "timestamp": "2026-04-28T12:40:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.18,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 72.31,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.059,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "0a2aa09186bd00c702a3255597e8e42066d7ab95c1814e2bd6c4b56245251643",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 60.0
+      },
+      "hash": "78ce1e3ab8a09782e66323fd4b98ea468b58957b0ce8aa28e90877b3d96ca251",
+      "hmac_tag": "749d913387072d9bf5494e645ae567086100e6d3f5e007f6015159d7234395ed"
+    },
+    {
+      "index": 81,
+      "timestamp": "2026-04-28T12:45:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.24,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.96,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.077,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "78ce1e3ab8a09782e66323fd4b98ea468b58957b0ce8aa28e90877b3d96ca251",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 59.5
+      },
+      "hash": "baec000e9e6cf4529891bd5419f18cd48ed4b95b9e394fa65d01d4c1fe45c5c2",
+      "hmac_tag": "4e3eeee9ea605c318cb6eee18544e359be632a5ddf823673e5937518ae39d515"
+    },
+    {
+      "index": 82,
+      "timestamp": "2026-04-28T12:50:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.76,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 72.3,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.062,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "baec000e9e6cf4529891bd5419f18cd48ed4b95b9e394fa65d01d4c1fe45c5c2",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 59.0
+      },
+      "hash": "0bf42f32e28c362ae2c6267a33b1ec838b00d014774ca9d5cf7bda3198110a3f",
+      "hmac_tag": "38cf19c93a7aa797aaa5bd69b49a2f73ad453a111302388f402743e1c17345ef"
+    },
+    {
+      "index": 83,
+      "timestamp": "2026-04-28T12:55:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.39,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.85,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 1.739,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "0bf42f32e28c362ae2c6267a33b1ec838b00d014774ca9d5cf7bda3198110a3f",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 58.5
+      },
+      "hash": "eb7aef852bc300833c77c230f1c2b406f2ac90413b8ff62be2672f2407f778c3",
+      "hmac_tag": "86a3980ea66dfbaf0f90760ae15fb45f437d2cc30ca94bc0a467007c21bc252b"
+    },
+    {
+      "index": 84,
+      "timestamp": "2026-04-28T13:00:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.58,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.83,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.063,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "eb7aef852bc300833c77c230f1c2b406f2ac90413b8ff62be2672f2407f778c3",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 58.0
+      },
+      "hash": "8197784e522d693db3e64e711c56a706ab364fbb3348620748e191f5c25c6e42",
+      "hmac_tag": "5f3a8abc8c3f758c32a38f41abf01887896ffa1cc3fea8d528ee05e1e5baf0c8"
+    },
+    {
+      "index": 85,
+      "timestamp": "2026-04-28T13:05:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.86,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.02,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.056,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "8197784e522d693db3e64e711c56a706ab364fbb3348620748e191f5c25c6e42",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 57.5
+      },
+      "hash": "53f64a666c0f41cd9a7a3b8c7131c94eaf8e34aba7265b755c0842027cbe1a1e",
+      "hmac_tag": "2e81752634d0f7723dc5f5f5e4c315284534450081e366f2e2a7335a04ab071b"
+    },
+    {
+      "index": 86,
+      "timestamp": "2026-04-28T13:10:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.54,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.41,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.059,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "53f64a666c0f41cd9a7a3b8c7131c94eaf8e34aba7265b755c0842027cbe1a1e",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 57.0
+      },
+      "hash": "8a11a4ed53c4130e317f1e2c04842429496210e5420be5578e25fbe2090e9dbb",
+      "hmac_tag": "0f56f0b53a0269567bc3f808b65dc68a1be66965adb3abe1f871bb249a19ebe3"
+    },
+    {
+      "index": 87,
+      "timestamp": "2026-04-28T13:15:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.49,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 71.55,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.083,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "8a11a4ed53c4130e317f1e2c04842429496210e5420be5578e25fbe2090e9dbb",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 56.5
+      },
+      "hash": "ab1f9712a57367430d6725cc1d196f4fcd6d6ea08ef77054034940aaaf5c9ee8",
+      "hmac_tag": "cfbf7334600f7d0a3b67d5eee5d3d8f708a558e2547f1edd546003810a2ebe9e"
+    },
+    {
+      "index": 88,
+      "timestamp": "2026-04-28T13:20:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.39,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 71.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.052,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "ab1f9712a57367430d6725cc1d196f4fcd6d6ea08ef77054034940aaaf5c9ee8",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 56.0
+      },
+      "hash": "05c4497a3aa319e0d40643993aca9730a02e113fde1f41005ee1b7b424ee41e6",
+      "hmac_tag": "a7be76e11a06430d842652fa7eb3ec16c9c5c37906a608fbf9f909f9f3cbb739"
+    },
+    {
+      "index": 89,
+      "timestamp": "2026-04-28T13:25:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.88,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.65,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.071,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "05c4497a3aa319e0d40643993aca9730a02e113fde1f41005ee1b7b424ee41e6",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 55.5
+      },
+      "hash": "b92c86a6b6d307d05953804b75c76a80781e36af78ac5cd18fb7fa565ec86214",
+      "hmac_tag": "273ca1d15e9adc7f1bb5e1207faa79198d8fcd9435c0a1bf0ca9fc2c621dff4e"
+    },
+    {
+      "index": 90,
+      "timestamp": "2026-04-28T13:30:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.0,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.5,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.065,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "b92c86a6b6d307d05953804b75c76a80781e36af78ac5cd18fb7fa565ec86214",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 55.0
+      },
+      "hash": "ca6c8ce1f0d39e52f2727f26a009b86a702b7b50b62832e7be8d7d7d39971e7f",
+      "hmac_tag": "66125112f9c3f33aab995c697f78d523c4248c30adb82d606038e758094208c3"
+    },
+    {
+      "index": 91,
+      "timestamp": "2026-04-28T13:35:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.83,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.89,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.084,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "ca6c8ce1f0d39e52f2727f26a009b86a702b7b50b62832e7be8d7d7d39971e7f",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 54.5
+      },
+      "hash": "dd44bf11eb5af7114361b0fa93b7e1fc5b5e2f06d01511c26506230a79034d37",
+      "hmac_tag": "7486cc1187af0f02ef2aa4a1e31c4b3eb270f1906473e2b8f6de6bc004577b4c"
+    },
+    {
+      "index": 92,
+      "timestamp": "2026-04-28T13:40:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.04,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.73,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.059,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "dd44bf11eb5af7114361b0fa93b7e1fc5b5e2f06d01511c26506230a79034d37",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 54.0
+      },
+      "hash": "f338bd58753cfc5fcbdcb277ef27d234712f8a6b9ae711a1a952ba525e4197a9",
+      "hmac_tag": "3f2f1997832a7600beceaa2b8c41919fc396c73f12cf3e35dec38bdf308aff4a"
+    },
+    {
+      "index": 93,
+      "timestamp": "2026-04-28T13:45:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.8,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 70.28,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.052,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "f338bd58753cfc5fcbdcb277ef27d234712f8a6b9ae711a1a952ba525e4197a9",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 53.5
+      },
+      "hash": "30949304b1042ab201ddb63fe53bea2bf4cf91772336ba4cb7020fbbc0572661",
+      "hmac_tag": "92a80038b08965d56212238ef25995fe7b7a1b35e0e53dc636415c91b773a006"
+    },
+    {
+      "index": 94,
+      "timestamp": "2026-04-28T13:50:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.35,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.71,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.065,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "30949304b1042ab201ddb63fe53bea2bf4cf91772336ba4cb7020fbbc0572661",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 53.0
+      },
+      "hash": "23d6ae0d51e65228edba62805923cfc8152ad7973cb58363d497653dcbda1673",
+      "hmac_tag": "3d612ba15901c851cd64d81da70c984d28b5710a8c4b58db23d18d6389893978"
+    },
+    {
+      "index": 95,
+      "timestamp": "2026-04-28T13:55:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.83,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.63,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.05,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "23d6ae0d51e65228edba62805923cfc8152ad7973cb58363d497653dcbda1673",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 52.5
+      },
+      "hash": "5c68e079b95f326ab27284a3157524c3320a29a5d3e8e102d5738f80fd4916a7",
+      "hmac_tag": "2dd3ffbd9e19448c8949d69979f56db0ce0946b8f3a18dafb373b412d49108b9"
+    },
+    {
+      "index": 96,
+      "timestamp": "2026-04-28T14:00:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.91,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.83,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.055,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "5c68e079b95f326ab27284a3157524c3320a29a5d3e8e102d5738f80fd4916a7",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 52.0
+      },
+      "hash": "3b38f824c7c5ac7333e6bd7faf9bd7c7668cd23a98074de4bf732fde183e7160",
+      "hmac_tag": "3651581ccdd7672ae1ca1f7780b596cc6a1a9c08b82080dbff005cc18e7d1ee2"
+    },
+    {
+      "index": 97,
+      "timestamp": "2026-04-28T14:05:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.55,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.32,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.066,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "3b38f824c7c5ac7333e6bd7faf9bd7c7668cd23a98074de4bf732fde183e7160",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 51.5
+      },
+      "hash": "278a24b7dd90e545cd6d52b029e42fd458d7d6015a051957e072ad099559f1fa",
+      "hmac_tag": "083b8f0deb2e9152e9806ade6d4c9b666d941e1cc1bfa2f5016616f1a05d0596"
+    },
+    {
+      "index": 98,
+      "timestamp": "2026-04-28T14:10:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.06,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 69.59,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.062,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "278a24b7dd90e545cd6d52b029e42fd458d7d6015a051957e072ad099559f1fa",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 51.0
+      },
+      "hash": "b2d5162c46713d4b61e0088c51aa4f2cc21f235a4b9219d99189ae5584ffcfac",
+      "hmac_tag": "faa71d766477a8c7e79cf1954982edbe3c37d7f7d6d2538846feb8c7677ab75a"
+    },
+    {
+      "index": 99,
+      "timestamp": "2026-04-28T14:15:00+00:00",
+      "device_id": "DEV-CC-TAMP-001",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 3.97,
+          "unit": "°C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 66.91,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.066,
+          "unit": "g"
+        },
+        {
+          "sensor_type": "door_state",
+          "value": 0.0,
+          "unit": "binary"
+        }
+      ],
+      "prev_hash": "b2d5162c46713d4b61e0088c51aa4f2cc21f235a4b9219d99189ae5584ffcfac",
+      "metadata": {
+        "boot_count": 1,
+        "firmware": "v0.1.0",
+        "battery_pct": 50.5
+      },
+      "hash": "53baa60f8234e9b8eb6ff9546ef24d5c724532a11ebfc3acc4fec1dfbdc4878d",
+      "hmac_tag": "fad5e7e666c40fba443a68e272b640a3af305db9acb46cf3462a9d0574664bc6"
+    }
+  ]
+}

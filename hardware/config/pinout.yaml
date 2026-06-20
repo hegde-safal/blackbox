@@ -1,0 +1,67 @@
+# ============================================================
+#  Hardware Pinout Configuration
+#  Board: ESP32-S3 (Dual-Core, Native USB)
+#  Use-case: Cold-chain / MSME Machinery Black Box
+# ============================================================
+
+board:
+  name: ESP32-S3
+  cpu: Xtensa LX7 dual-core @ 240 MHz
+  flash: W25Q64 8 MB SPI NOR (primary log)
+  ram: 512 KB SRAM
+
+# ── I2C Bus (sensors + secure element) ──────────────────────
+i2c:
+  sda: GPIO8
+  scl: GPIO9
+  frequency: 400000   # 400 kHz fast mode
+
+  devices:
+    mpu6050:
+      address: 0x69
+      purpose: Accelerometer + gyroscope (vibration / shock detection)
+    ds3231:
+      address: 0x68   # alt: 0x57 for EEPROM bank
+      purpose: Battery-backed RTC (tamper-resilient timekeeping)
+
+# ── SPI Bus (NOR flash primary log storage) ─────────────────
+spi:
+  mosi: GPIO11
+  miso: GPIO10
+  sck:  GPIO12
+
+  devices:
+    w25q64:           # 8 MB NOR flash — primary append-only log
+      cs:   GPIO4
+      purpose: Primary tamper-evident log storage
+      notes: >
+        Prefer over SD card. No moving parts, survives vibration.
+        Write cycle endurance ~100k per sector (sufficient for years
+        of logging at 1 record/min with 4 KB sectors).
+
+# ── 1-Wire Bus (temperature) ────────────────────────────────
+onewire:
+  devices:
+    dht22_primary:
+      pin: GPIO15
+      purpose: Primary temperature sensor (cold-chain)
+    dht22_secondary:
+      pin: GPIO16
+      purpose: Cross-validation / redundancy sensor
+      notes: Compare readings; >1°C delta flags sensor fault
+
+# ── Digital I/O ─────────────────────────────────────────────
+gpio:
+  door_switch:
+    pin: GPIO13         # INPUT_PULLUP, active-LOW reed switch
+    purpose: Enclosure tamper / cold-chain door open detection
+    interrupt: FALLING_EDGE
+
+  status_led:
+    pin: GPIO48
+    purpose: WS2812B RGB NeoPixel for threat level indication
+
+# ── Power ───────────────────────────────────────────────────
+power:
+  input: USB 5V or LiPo 3.7V via TP4056 charger module
+  backup_rtc_battery: CR2032 on DS3231 breakout (keeps time during power loss)
