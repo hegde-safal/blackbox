@@ -361,7 +361,13 @@
         "boot_count": 1,
         "firmware": "v0.1.0",
         "battery_pct": 95.5,
-        "wifi_rssi": -50
+        "wifi_rssi": -50,
+        "merkle_root": "dd3fd51e0fe3d6d2868c5fe24fa097a9bed768c159da8460425835d56b9ce3e2",
+        "checkpoint_id": 0,
+        "checkpoint_span": [
+          0,
+          9
+        ]
       },
       "hash": "c220e194fb01ac4b315ea4bf19c2a00d1b5f17ac10313c1ed30c52b0c3ce5247",
       "ecdsa_signature": "9ffSUV5QN94zbV5wo2iplSepcTVMVVb3xcCPDFQ8zOcU+ObLP4sETlCU5g8i+t9sjuPYJNa2r8ZjaJf0FtXdyQ=="
@@ -721,7 +727,13 @@
         "boot_count": 1,
         "firmware": "v0.1.0",
         "battery_pct": 90.5,
-        "wifi_rssi": -59
+        "wifi_rssi": -59,
+        "merkle_root": "620a556e76ed254f3a4139e61b368948adc41ccb7ab9d96532145e85d90e7a14",
+        "checkpoint_id": 1,
+        "checkpoint_span": [
+          10,
+          19
+        ]
       },
       "hash": "ba23dd88d3be431fcaa82cdb9f0206301e821bcab28555e34bae7915fc22d33f",
       "ecdsa_signature": "MIdNADJ/56YmpwMbUq69bp7JbZ538M0WcKIICb7nj1aeLeEnQWinwI4BIgWkJWFm90X+zt4Dnb4i96WpvILEaA=="
@@ -1081,7 +1093,13 @@
         "boot_count": 1,
         "firmware": "v0.1.0",
         "battery_pct": 85.5,
-        "wifi_rssi": -61
+        "wifi_rssi": -61,
+        "merkle_root": "4892966191d49dc1efdbe385776e2d67c14be89ee08d783fa7119b6236d85ac6",
+        "checkpoint_id": 2,
+        "checkpoint_span": [
+          20,
+          29
+        ]
       },
       "hash": "0ef342e5eaf761f67f8686004bc4932f432827846c1449a55cb9b1b37a36144c",
       "ecdsa_signature": "YyxH7p8KeXlSYbpFstsHOGW1Wr3sjesrBwf0Sg6QeF2pmMkrUOlvQBqcPm5bEPTSVcfoFaVHYqyGaK+5+q0UIA=="
@@ -1441,7 +1459,13 @@
         "boot_count": 1,
         "firmware": "v0.1.0",
         "battery_pct": 80.5,
-        "wifi_rssi": -58
+        "wifi_rssi": -58,
+        "merkle_root": "39f5950b6ea970f39d40a0cf59cd1a99d46ed6f79cd4c7bdbc72cc12d8bc9be7",
+        "checkpoint_id": 3,
+        "checkpoint_span": [
+          30,
+          39
+        ]
       },
       "hash": "6e248353b23b80b3c85c918799e05736793e487ad41a8c854c31ed26fdd44166",
       "ecdsa_signature": "dZwWpWREPa2iQBhUrypNN9GsnclBychNSeGeALf3YeqPJoE6lVWI7psAGIQ1WkWE1Eqd4jqqSEvB2y6HFUe/qw=="
@@ -1801,7 +1825,13 @@
         "boot_count": 1,
         "firmware": "v0.1.0",
         "battery_pct": 75.5,
-        "wifi_rssi": -63
+        "wifi_rssi": -63,
+        "merkle_root": "60ed1d65facedb7c9f31d2b3eb700262983a2341269388d14a96410a229a5e38",
+        "checkpoint_id": 4,
+        "checkpoint_span": [
+          40,
+          49
+        ]
       },
       "hash": "a280982b89174d960e56e15fd3ff1c818210ca41b7dde6e99956151be6f87f4b",
       "ecdsa_signature": "g+oFANdlrLTYkwiep815tqlxuCyMvuhGc/4aWAdwYA+QvloDfGKcXHJ+sJwzl58nvcRto/9c+5RlZ+Oc0BWMTg=="
@@ -2161,7 +2191,13 @@
         "boot_count": 1,
         "firmware": "v0.1.0",
         "battery_pct": 70.5,
-        "wifi_rssi": -60
+        "wifi_rssi": -60,
+        "merkle_root": "818c08971ba748d60ee1eebad5554cfdd0d1938d0452a5132eeb5f00f10268fb",
+        "checkpoint_id": 5,
+        "checkpoint_span": [
+          50,
+          59
+        ]
       },
       "hash": "237071556cc79773c64519e51a73ec06907303d793b4758ed40dd49cbab6ffb4",
       "ecdsa_signature": "BSA3YdMu6krnzXe+BZA+44twC9SzfyXCa4/dlzW1lrohg5qb8TtcMF4YWAjQn20CK8L8t8IsFHpVcHiTwCGvog=="
@@ -2521,7 +2557,13 @@
         "boot_count": 1,
         "firmware": "v0.1.0",
         "battery_pct": 65.5,
-        "wifi_rssi": -46
+        "wifi_rssi": -46,
+        "merkle_root": "0be6df69e22065b0783cbc5d5e9a58071ca5d1abb2e85387d48a2fae3c062a51",
+        "checkpoint_id": 6,
+        "checkpoint_span": [
+          60,
+          69
+        ]
       },
       "hash": "f33baa96d2fb90d35f556e3c1f12defc916bb6caf3819521d264678469d994ce",
       "ecdsa_signature": "4PX6PTGBD/v7nPWKlskBIYm5x5nRmjrH9OHtNB1tls5seeQmzC//cNCfKIDFGN9vavbde5ecTlORuxUIl1OZrA=="
@@ -2881,7 +2923,13 @@
         "boot_count": 1,
         "firmware": "v0.1.0",
         "battery_pct": 60.5,
-        "wifi_rssi": -51
+        "wifi_rssi": -51,
+        "merkle_root": "0a931a47b8efa5a4c7dc5d566add65225edd669bbc94e8038b42b1e77ed39265",
+        "checkpoint_id": 7,
+        "checkpoint_span": [
+          70,
+          79
+        ]
       },
       "hash": "a9cc03aa575611d0904feee59d52226b3a63433580da0f014e5360963e351562",
       "ecdsa_signature": "8yGa6//PnYRDZK00tDH6yQoDgCUs/Qi+NK/jk4vMyiBsybvX4HsiRxpUAFW5iHRAxmrlY93/u2kglGn91P/ZqA=="
@@ -3241,7 +3289,13 @@
         "boot_count": 1,
         "firmware": "v0.1.0",
         "battery_pct": 55.5,
-        "wifi_rssi": -61
+        "wifi_rssi": -61,
+        "merkle_root": "a27c27b8b5682c67e5a8755c283e74ea48989f3a27d2f2e4bd4f2e3c327b733c",
+        "checkpoint_id": 8,
+        "checkpoint_span": [
+          80,
+          89
+        ]
       },
       "hash": "5ad78c8b8ccf525d72c5bbfeac52b58b246dbe41fd68c1faeb5bb262d15ece41",
       "ecdsa_signature": "rYjsbjkJXzaHV5TKtGTtDqtMIU/62kT/FqftVob1Hcy/F9DOUSqg8Em4X3QWmhq28TbyC6GA3JYBex9Jvxrwzg=="
@@ -3601,7 +3655,13 @@
         "boot_count": 1,
         "firmware": "v0.1.0",
         "battery_pct": 50.5,
-        "wifi_rssi": -45
+        "wifi_rssi": -45,
+        "merkle_root": "2f0b6c41d5018b7b9a9fc9f03943ecce965fdadffbf7c5a624f8d74ac377457d",
+        "checkpoint_id": 9,
+        "checkpoint_span": [
+          90,
+          99
+        ]
       },
       "hash": "2b0097704340c749a633d1672efcce67bbb54f47d1ddb0449cec4aee6c798cba",
       "ecdsa_signature": "5i3RFhDB/VCZIjm55c4Q+smXUOULGVrhXqOkb+RqD6ikcV8LLWIn/Yerixvw0FrPMEGo49+mDEZdhshmqcPRYg=="

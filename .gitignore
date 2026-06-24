@@ -1,13 +1,19 @@
-# Environments
+# Environments and Python packages
 .env
+.env.*
 .venv
 env/
 venv/
 ENV/
 env.bak/
 venv.bak/
+bin/
+lib/
+lib64/
+include/
+share/
 
-# Python
+# Python Cache & Coverage
 __pycache__/
 *.py[cod]
 *$py.class
@@ -19,8 +25,6 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
-lib64/
 parts/
 sdist/
 var/
@@ -30,15 +34,35 @@ share/python-wheels/
 .installed.cfg
 *.egg
 MANIFEST
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+.coverage.*
 
-# IDEs
+# IDEs and Editors
 .idea/
 .vscode/
 *.swp
 *.swo
+.project
+.pydevproject
+.settings/
 
-# MacOS
+# OS-specific files
 .DS_Store
+Thumbs.db
+desktop.ini
 
-# Logs
+# Languages / Runtimes
+.python-version
+node_modules/
+npm-debug.log*
+
+# Application Logs and temp files
 *.log
+*.tmp
+temp/
+tmp/
+

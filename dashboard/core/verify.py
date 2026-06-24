@@ -339,6 +339,7 @@ def print_report(
     )
     if verification.first_tamper_index is not None:
         ver_table.add_row("First Tamper At", f"[red]Record #{verification.first_tamper_index}[/red]")
+    ver_table.add_row("Max Threat Score", str(sensor_analysis.get("stats", {}).get("threat_score", 0)))
     console.print(ver_table)
 
     # ── Tampered Records Detail ──
@@ -395,6 +396,8 @@ def print_report(
         sensor_table.add_column("Notes")
 
         for sensor, stats in sensor_analysis["stats"].items():
+            if sensor == "threat_score":
+                continue
             notes = ""
             if sensor == "temperature" and stats.get("excursion_count", 0) > 0:
                 notes = f"[red]⚠️ {stats['excursion_count']} excursion(s) >8°C[/red]"

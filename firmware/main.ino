@@ -21,7 +21,7 @@ char pass[] = "moto2511";
 const char *mqtt_server = "9ca1964a9f8b49e3aa11d05dfd9a07d6.s1.eu.hivemq.cloud";
 const int mqtt_port = 8883;
 const char *mqtt_user = "hegde_safal";
-const char *mqtt_pass = "--CENSORED--";
+const char *mqtt_pass = "Cheppu2122";
 const char *mqtt_topic = "cryonode/DEV-CC-LIVE-001/telemetry";
 
 // --- Pin Definitions ---

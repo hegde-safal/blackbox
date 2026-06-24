@@ -88,6 +88,12 @@
                                 <div class="stat-label">Perimeter State</div>
                             </div>
                         </div>
+                        <div class="anomaly-alert-banner" id="anomalyAlert" style="display:none; padding: 10px 14px; margin-top: 15px; margin-bottom: 15px; background: rgba(255, 100, 0, 0.15); border-left: 4px solid #ff6400; border-radius: 4px; color: #ff9e64; font-size: 0.9rem; font-weight: 500;">
+                            ⚠️ <span id="anomalyReason">Anomaly Detected!</span>
+                        </div>
+                        <div class="security-alert-banner" id="securityAlert" style="display:none; padding: 10px 14px; margin-top: 15px; margin-bottom: 15px; background: rgba(255, 0, 0, 0.15); border-left: 4px solid #ff0000; border-radius: 4px; color: #ff6b6b; font-size: 0.9rem; font-weight: 500;">
+                            🚨 <span id="securityReason">Security Violation Detected!</span>
+                        </div>
                         <div class="mqtt-log" id="mqttLog">
                             <div class="log-line text-muted">Awaiting MQTT data stream...</div>
                         </div>
@@ -141,6 +147,26 @@
                     <div class="action-bar mt-4">
                         <button class="btn btn-secondary" id="btnReport">📄 Export Forensic Report</button>
                         <button class="btn btn-secondary" id="btnNewUpload">📤 Verify Another</button>
+                    </div>
+                </div>
+
+                <!-- Merkle Audit Tool -->
+                <div class="card mt-4" id="merkleAuditSection" style="display:none;">
+                    <h3>Merkle Tree Audit Tool (O(log N) Verification)</h3>
+                    <p class="text-muted mb-4">Select a record index to audit using Merkle Proofs. This generates a sibling path verification without replaying the full linear hash chain.</p>
+                    <div style="display: flex; gap: 15px; align-items: center; margin-bottom: 20px;">
+                        <label for="auditIndexInput">Record Index to Audit:</label>
+                        <input type="number" id="auditIndexInput" min="0" value="0" class="input-field" style="width: 100px; padding: 8px 12px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 6px; color: #e2e8f0;">
+                        <button class="btn btn-primary" id="btnAuditRecord">Audit Record</button>
+                    </div>
+                    <div id="auditResultPanel" style="display:none; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; padding: 20px;">
+                        <h4 id="auditTitle" style="color: #00f0ff; margin-top: 0;"></h4>
+                        <p id="auditStatus" style="line-height: 1.6;"></p>
+                        
+                        <div style="margin-top: 15px;">
+                            <h5>Merkle Proof Hash Path:</h5>
+                            <pre id="merkleProofTree" style="font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; line-height: 1.6; background: rgba(0,0,0,0.2); padding: 15px; border-radius: 6px; max-height: 250px; overflow-y: auto; color: #a0aec0; margin: 0; white-space: pre-wrap; border: 1px solid rgba(255,255,255,0.05);"></pre>
+                        </div>
                     </div>
                 </div>
 
@@ -358,6 +384,46 @@
             document.getElementById('liveThreat').style.color = colorStr;
             twinObjects.material.color.setHex(colorHex);
 
+            // Handle Statistical Anomalies
+            const anomalyAlert = document.getElementById('anomalyAlert');
+            const anomalyReason = document.getElementById('anomalyReason');
+            if (data.anomaly_detected) {
+                anomalyAlert.style.display = 'block';
+                anomalyReason.textContent = data.anomaly_reason;
+                
+                const logDiv = document.getElementById('mqttLog');
+                const newLine = document.createElement('div');
+                newLine.className = 'log-line';
+                newLine.style.color = '#ff9e64';
+                newLine.style.fontWeight = 'bold';
+                const now = new Date().toLocaleTimeString();
+                newLine.textContent = `[${now}] ⚠️ ANOMALY: ${data.anomaly_reason}`;
+                logDiv.prepend(newLine);
+                if (logDiv.children.length > 10) logDiv.removeChild(logDiv.lastChild);
+            } else {
+                anomalyAlert.style.display = 'none';
+            }
+
+            // Handle Security Plausibility Violations
+            const securityAlert = document.getElementById('securityAlert');
+            const securityReason = document.getElementById('securityReason');
+            if (data.plausibility_failed) {
+                securityAlert.style.display = 'block';
+                securityReason.textContent = data.plausibility_reason;
+                
+                const logDiv = document.getElementById('mqttLog');
+                const newLine = document.createElement('div');
+                newLine.className = 'log-line';
+                newLine.style.color = '#ff6b6b';
+                newLine.style.fontWeight = 'bold';
+                const now = new Date().toLocaleTimeString();
+                newLine.textContent = `[${now}] 🚨 SECURITY ALERT: ${data.plausibility_reason}`;
+                logDiv.prepend(newLine);
+                if (logDiv.children.length > 10) logDiv.removeChild(logDiv.lastChild);
+            } else {
+                securityAlert.style.display = 'none';
+            }
+
             // Update Log (Safely handle missing timestamps)
             const logDiv = document.getElementById('mqttLog');
             const newLine = document.createElement('div');
@@ -447,6 +513,13 @@
             if (stats.temperature) document.getElementById('statTemp').textContent = stats.temperature.avg + '°C';
             if (stats.vibration) document.getElementById('statShocks').textContent = stats.vibration.shock_count || 0;
             if (stats.threat_score) document.getElementById('statThreatScore').textContent = stats.threat_score;
+
+            // Show Merkle audit tool and set maximum bounds
+            document.getElementById('merkleAuditSection').style.display = 'block';
+            const auditInput = document.getElementById('auditIndexInput');
+            auditInput.max = data.record_count - 1;
+            auditInput.value = 0;
+            document.getElementById('auditResultPanel').style.display = 'none';
         }
 
         async function loadChart(logId) {
@@ -466,6 +539,7 @@
         document.getElementById('btnNewUpload').addEventListener('click', () => {
             document.getElementById('resultSection').style.display = 'none';
             document.getElementById('chartSection').style.display = 'none';
+            document.getElementById('merkleAuditSection').style.display = 'none';
             document.getElementById('uploadSection').style.display = 'block';
             resetUpload();
         });
@@ -473,6 +547,56 @@
         document.getElementById('btnReport').addEventListener('click', async () => {
             if (!currentLogId) return;
             window.open(`/api/logs/${currentLogId}/report?format=markdown`, '_blank');
+        });
+
+        document.getElementById('btnAuditRecord').addEventListener('click', async () => {
+            if (!currentLogId) return;
+            const index = document.getElementById('auditIndexInput').value;
+            try {
+                const res = await fetch(`/api/logs/${currentLogId}/verify-record/${index}`);
+                const data = await res.json();
+                if (!res.ok) { alert(data.error || 'Audit failed'); return; }
+
+                const panel = document.getElementById('auditResultPanel');
+                panel.style.display = 'block';
+
+                const title = document.getElementById('auditTitle');
+                const status = document.getElementById('auditStatus');
+                const treeDiv = document.getElementById('merkleProofTree');
+
+                if (data.is_valid) {
+                    title.textContent = `✅ Record #${index} Verified successfully!`;
+                    title.style.color = '#00ff00';
+                } else {
+                    title.textContent = `❌ Record #${index} Verification Failed!`;
+                    title.style.color = '#ff6b6b';
+                }
+
+                let statusHTML = `<b>Record Hash:</b> <span style="color: #00f0ff;">${data.target_hash}</span><br>`;
+                statusHTML += `<b>Block Span:</b> Records ${data.span[0]} to ${data.span[1]} (Block size: ${data.block_hashes.length})<br>`;
+                statusHTML += `<b>Block Merkle Root:</b> <code>${data.root_hash}</code><br>`;
+                if (data.has_checkpoint) {
+                    statusHTML += `<b>Hardware NVS Checkpoint Root:</b> <code>${data.embedded_root}</code><br>`;
+                    if (data.root_hash === data.embedded_root) {
+                        statusHTML += `<span style="color: #00ff00; font-weight: bold;">✔ Merkle Root matches the embedded NVS hardware checkpoint!</span>`;
+                    } else {
+                        statusHTML += `<span style="color: #ff6b6b; font-weight: bold;">✘ WARNING: Root mismatch with hardware checkpoint!</span>`;
+                    }
+                } else {
+                    statusHTML += `<span class="text-muted">(No hardware checkpoint committed yet for this trailing block)</span>`;
+                }
+                status.innerHTML = statusHTML;
+
+                // Generate tree display
+                let treeHTML = `Leaf Hash (Record #${index}):\n  └─ ${data.target_hash}\n\n`;
+                treeHTML += `Merkle Sibling Path Proof:\n`;
+                data.proof.forEach((step, idx) => {
+                    const side = step.is_left ? "L" : "R";
+                    treeHTML += `  [Step ${idx + 1}] Combine with ${side}-sibling: ${step.sibling}\n`;
+                });
+                treeHTML += `\nResolved Merkle Root:\n  └─ ${data.root_hash}`;
+                treeDiv.textContent = treeHTML;
+            } catch (err) { alert('Audit error: ' + err.message); }
         });
 
     </script>

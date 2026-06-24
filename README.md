@@ -32,10 +32,35 @@ The physical device travels with the high-value asset. It monitors the environme
 The central intelligence hub hosted on the user's server or local machine.
 *   **Asynchronous Processing**: Built on FastAPI with a background daemon thread (`paho-mqtt`) to ingest thousands of MQTT packets without blocking the UI.
 *   **Automated Incident Webhooks**: When a critical threat is detected (Threat Score ≥ 50 or Door Breached), the backend instantly triggers the **Twilio API** to dispatch an automated SMS alert to security personnel.
+*   **Real-Time Statistical Anomaly Engine**: Ingests rolling windows of telemetry, applying EWMA drift detection and Z-Score spike detection ($> 3.0\sigma$) to flag environmental and kinetic anomalies instantly.
+*   **Sensor Cross-Validation & Plausibility Engine**: Checks physical state correlations (such as door-open state vs. temperature stability, and shock events vs. orientation changes) to catch hardware-level sensor spoofing or signal injection.
 *   **Interactive SPA Frontend**: 
     *   **3D Digital Twin**: Uses **Three.js** (WebGL) to render a live 3D representation of the box. The twin accurately rotates in 3D space to match the physical box's IMU data, and its lid swings open when the physical Reed Switch is triggered.
     *   **Geospatial Tracking**: Uses **Leaflet.js** for real-time fleet mapping.
     *   **Forensic Verifier**: Allows users to drag-and-drop offline NVS JSON logs to mathematically verify the ECDSA signature chain and prove non-repudiation.
+    *   **Merkle Tree Audit Tool**: Evaluates $O(\log n)$ cryptographic sub-proofs of individual records against hardware-anchored checkpoints, rendering sibling paths visually in ASCII.
+
+---
+
+## 🛡️ Advanced Core Engines
+
+### 1. Merkle Tree Checkpointing & Partial Auditing
+To support efficient audits without requiring full linear chain verification (an $O(n)$ operation), the ledger integrates periodic Merkle Tree checkpoints:
+- **Periodic Checkpoints**: Every $N = 10$ records, a Merkle Tree root is computed over the block hashes and embedded in the 10th record's metadata.
+- **$O(\log n)$ Auditing**: Users can request a sub-proof for any individual record index. The verifier returns the sibling hashes path, which is resolved to a root and validated against the NVS hardware-anchored checkpoint.
+- **Circular Hashing Protection**: Hashing utilizes a clean canonical payload that filters out checkpoint parameters during hash computation, ensuring cryptographic chain verification remains robust and backward-compatible.
+
+### 2. Statistical Anomaly Detection (EWMA / Z-Score)
+To identify gradual thermal excursions and sudden shocks:
+- **EWMA Drift Detector ($\alpha = 0.25$)**: Tracks the running exponentially smoothed average to flag slow temperature, humidity, or vibration drift. The vibration drift threshold is dynamically adapted (`3.0\text{ m/s}^2` for raw hardware telemetry, `0.5g` for simulation data) to prevent false positives from sensor noise.
+- **Z-Score Spike Detector ($> 3.0\sigma$)**: Dynamically evaluates standard deviation across a rolling buffer of 30 readings to immediately flag sudden sensor anomalies.
+
+### 3. Cross-Sensor Plausibility Engine
+Ensures physical plausibility of environmental data to flag signal injection:
+- **Thermal-Door Mismatch**: Flags if the door is open for $\ge 9$ seconds but no temperature change occurs. This is conditionally enforced only when the container temperature is actively cooled below $15^\circ\text{C}$, preventing false tamper alerts during room-temperature desk testing.
+- **Kinetic Mismatch**: Flags critical shock events (vibration $> 15.0\text{ m/s}^2$ or $< 4.0\text{ m/s}^2$ for raw hardware; $> 2.5g$ for simulation data) that record zero orientation change (tilt/rotation).
+- **Phantom Door Noise**: Detects rapid electrical toggling noise (transitions $\ge 3$ in 15 seconds) on the reed switch pin.
+
 
 ---
 

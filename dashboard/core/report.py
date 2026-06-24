@@ -44,7 +44,8 @@ def generate_markdown_report(
         f"**Generated:** {now}  ",
         f"**Log File:** `{filepath}`  ",
         f"**Device ID:** {metadata['device_id']}  ",
-        f"**Verdict:** {verdict}",
+        f"**Verdict:** {verdict}  ",
+        f"**Max Threat Score:** {sensor_analysis.get('stats', {}).get('threat_score', 0)}  ",
         "",
         "---",
         "",
@@ -57,6 +58,7 @@ def generate_markdown_report(
         f"| Record Count | {metadata['record_count']} |",
         f"| Chain Head | `{metadata['chain_head'][:32]}...` |",
         f"| Exported At | {metadata['exported_at']} |",
+        f"| Max Threat Score | {sensor_analysis.get('stats', {}).get('threat_score', 0)} |",
         "",
         "## 2. Hash Chain Verification",
         "",
@@ -124,12 +126,42 @@ def generate_markdown_report(
             "|--------|-----|-----|-----|-------|",
         ])
         for sensor, stats in sensor_analysis["stats"].items():
+            if sensor == "threat_score":
+                continue
+            
+            if sensor == "door_state":
+                lines.append(
+                    f"| Door State | - | - | "
+                    f"{stats.get('open_events', 0)} open event(s) | "
+                    f"{stats.get('total_open_records', 0)} records while open |"
+                )
+                continue
+            
+            if sensor == "battery":
+                lines.append(
+                    f"| Battery | {stats.get('min_pct', 0)}% | - | "
+                    f"{stats.get('start_pct', 0)}% → {stats.get('end_pct', 0)}% | "
+                    f"{'⚠️ LOW' if stats.get('end_pct', 100) < 15 else ''} |"
+                )
+                continue
+            
+            if sensor == "boot_count":
+                lines.append(
+                    f"| Boot Count | - | - | "
+                    f"{stats.get('unique_boots', 1)} boot(s) | "
+                    f"{'⚠️ Multiple reboots' if stats.get('unique_boots', 1) > 1 else ''} |"
+                )
+                continue
+
             notes = ""
             if sensor == "temperature" and stats.get("excursion_count", 0) > 0:
                 notes = f"⚠️ {stats['excursion_count']} excursion(s) >8°C"
+            elif sensor == "vibration" and stats.get("shock_count", 0) > 0:
+                notes = f"⚠️ {stats['shock_count']} shock event(s)"
+
             lines.append(
-                f"| {sensor.title()} | {stats['min']} | {stats['max']} | "
-                f"{stats['avg']} | {notes} |"
+                f"| {sensor.title()} | {stats.get('min', '')} | {stats.get('max', '')} | "
+                f"{stats.get('avg', '')} | {notes} |"
             )
         lines.append("")
 

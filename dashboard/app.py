@@ -15,6 +15,7 @@ Per PRD Phase 6: "Remote integrity-aware dashboard"
 from __future__ import annotations
 
 import json
+import math
 import tempfile
 import os
 from datetime import datetime, timezone
@@ -38,6 +39,9 @@ from dashboard.core.hash_chain import (
     VerificationResult,
     verify_chain,
     GENESIS_HASH,
+    compute_merkle_root,
+    generate_merkle_proof,
+    verify_merkle_proof,
 )
 from dashboard.core.verify import analyze_sensor_data, analyze_timestamps
 from dashboard.core.report import generate_json_report, generate_markdown_report
@@ -68,6 +72,23 @@ uploaded_logs: dict[str, dict] = {}
 # SSE Connected Clients (Queue per client)
 sse_clients: set[asyncio.Queue] = set()
 last_telemetry = None
+
+# ── Anomaly Detection State ───────────────────────────────────────────────────
+telemetry_windows: dict[str, list[float]] = {
+    "temperature": [],
+    "humidity": [],
+    "vibration": [],
+    "pitch": [],
+    "roll": [],
+    "door_state": []
+}
+WINDOW_SIZE = 30
+EWMA_ALPHA = 0.25
+ewma_estimates: dict[str, float] = {
+    "temperature": None,
+    "humidity": None,
+    "vibration": None
+}
 
 # ── Webhook Notification System ───────────────────────────────────────────────
 TWILIO_SID = os.getenv("TWILIO_ACCOUNT_SID", "")
@@ -121,30 +142,49 @@ def on_mqtt_message(client, userdata, msg):
         
         parsed = json.loads(raw_payload)
         
-        # The payload is now a strict LogRecord format
-        data = parsed
-        
-        # Extract metadata
-        meta = data.get("metadata", {})
-        threat_score = meta.get("threat_score", 0)
-        pitch = meta.get("pitch", 0.0)
-        roll = meta.get("roll", 0.0)
-        
-        # Extract sensor readings
-        temperature = 0.0
-        humidity = 0.0
-        vibration = 0.0
-        door_state = 0
-        
-        for reading in data.get("readings", []):
-            if reading["sensor_type"] == "temperature":
-                temperature = reading["value"]
-            elif reading["sensor_type"] == "humidity":
-                humidity = reading["value"]
-            elif reading["sensor_type"] == "vibration":
-                vibration = reading["value"]
-            elif reading["sensor_type"] == "door_state":
-                door_state = reading["value"]
+        # Support both legacy "payload"-wrapped format and strict LogRecord format
+        if "payload" in parsed:
+            payload_data = parsed["payload"]
+            device_id = payload_data.get("device_id", "unknown")
+            temperature = float(payload_data.get("temperature", 0.0))
+            humidity = float(payload_data.get("humidity", 0.0))
+            vibration = float(payload_data.get("vibration", 0.0))
+            pitch = float(payload_data.get("pitch", 0.0))
+            roll = float(payload_data.get("roll", 0.0))
+            door_state = int(payload_data.get("door_state", 0))
+            threat_score = int(payload_data.get("threat_score", 0))
+            
+            data = {
+                "device_id": device_id,
+                "index": payload_data.get("index", 0),
+                "timestamp": payload_data.get("timestamp", datetime.now(timezone.utc).isoformat()),
+                "metadata": {
+                    "pitch": pitch,
+                    "roll": roll,
+                    "threat_score": threat_score,
+                }
+            }
+        else:
+            data = parsed
+            meta = data.get("metadata", {})
+            threat_score = meta.get("threat_score", 0)
+            pitch = meta.get("pitch", 0.0)
+            roll = meta.get("roll", 0.0)
+            
+            temperature = 0.0
+            humidity = 0.0
+            vibration = 0.0
+            door_state = 0
+            
+            for reading in data.get("readings", []):
+                if reading["sensor_type"] == "temperature":
+                    temperature = reading["value"]
+                elif reading["sensor_type"] == "humidity":
+                    humidity = reading["value"]
+                elif reading["sensor_type"] == "vibration":
+                    vibration = reading["value"]
+                elif reading["sensor_type"] == "door_state":
+                    door_state = reading["value"]
         
         # Check for alerts
         if threat_score >= 50 or door_state >= 1.0:
@@ -154,6 +194,119 @@ def on_mqtt_message(client, userdata, msg):
                 on_mqtt_message.alert_sent = True
         else:
             on_mqtt_message.alert_sent = False
+
+        # Statistical Process Control (EWMA / Z-Score Anomaly Detection)
+        anomaly_detected = False
+        anomaly_reasons = []
+
+        for sensor_name, val in [("temperature", temperature), ("humidity", humidity), ("vibration", vibration)]:
+            # 1. Update rolling window
+            window = telemetry_windows[sensor_name]
+            window.append(val)
+            if len(window) > WINDOW_SIZE:
+                window.pop(0)
+
+            # 2. Z-Score Anomaly (Spikes)
+            if len(window) >= 10:
+                mean_val = sum(window) / len(window)
+                variance = sum((x - mean_val) ** 2 for x in window) / len(window)
+                std_dev = math.sqrt(variance)
+                
+                if std_dev > 0.01:
+                    z_score = (val - mean_val) / std_dev
+                    if abs(z_score) > 3.0:
+                        anomaly_detected = True
+                        anomaly_reasons.append(
+                            f"{sensor_name.title()} spike (Z={z_score:+.1f}σ)"
+                        )
+
+            # 3. EWMA Anomaly (Drifts)
+            prev_ewma = ewma_estimates[sensor_name]
+            if prev_ewma is None:
+                ewma_estimates[sensor_name] = val
+            else:
+                new_ewma = EWMA_ALPHA * val + (1 - EWMA_ALPHA) * prev_ewma
+                ewma_estimates[sensor_name] = new_ewma
+                
+                # Check for significant drift from moving average
+                # Dynamically set vibration threshold to prevent false alarms from raw m/s^2 sensor noise
+                drift_threshold = {
+                    "temperature": 2.0,
+                    "humidity": 10.0,
+                    "vibration": 3.0 if vibration > 2.0 else 0.5
+                }.get(sensor_name, 1.0)
+                
+                if abs(val - prev_ewma) > drift_threshold:
+                    anomaly_detected = True
+                    anomaly_reasons.append(
+                        f"{sensor_name.title()} drift (diff from EWMA={val - prev_ewma:+.1f})"
+                    )
+
+        anomaly_reason = "; ".join(anomaly_reasons) if anomaly_detected else ""
+
+        # Multi-Sensor Plausibility Validation
+        plausibility_failed = False
+        plausibility_reasons = []
+
+        # 1. Update pitch, roll, door_state windows
+        for s_name, s_val in [("pitch", pitch), ("roll", roll), ("door_state", door_state)]:
+            win = telemetry_windows[s_name]
+            win.append(s_val)
+            if len(win) > WINDOW_SIZE:
+                win.pop(0)
+
+        # Check A: Thermal-Door Correlation
+        door_win = telemetry_windows["door_state"]
+        temp_win = telemetry_windows["temperature"]
+        if len(door_win) >= 3 and all(d >= 1.0 for d in door_win[-3:]) and len(temp_win) >= 3:
+            # Only enforce thermal-door correlation if the container was actively cooled (e.g. mean temp < 15.0°C)
+            # to prevent false alarms during room-temperature desk testing
+            mean_temp = sum(temp_win[-3:]) / 3.0
+            if mean_temp < 15.0:
+                t_subset = temp_win[-3:]
+                temp_spread = max(t_subset) - min(t_subset)
+                if temp_spread <= 0.05:
+                    plausibility_failed = True
+                    plausibility_reasons.append("Thermal-door bypass (door open, temp static)")
+
+        # Check B: Kinetic Mismatch (Acc-Gyro Correlation)
+        pitch_win = telemetry_windows["pitch"]
+        roll_win = telemetry_windows["roll"]
+        
+        # Detect true shock events under both m/s^2 (normal ~9.81) and g-unit (normal ~0.1-1.0) representations
+        is_shock = False
+        if vibration > 15.0 or (0.5 < vibration < 4.0):
+            is_shock = True  # Shock / drop in m/s^2
+        elif 2.5 <= vibration < 8.0:
+            is_shock = True  # Shock in g-units
+            
+        if is_shock and len(pitch_win) >= 2 and len(roll_win) >= 2:
+            p_diff = abs(pitch_win[-1] - pitch_win[-2])
+            r_diff = abs(roll_win[-1] - roll_win[-2])
+            if p_diff <= 0.05 and r_diff <= 0.05:
+                plausibility_failed = True
+                plausibility_reasons.append("Kinematic mismatch (shock detected, zero tilt)")
+
+        # Check C: Temp-Humidity Decorrelation
+        if len(temp_win) >= 10 and len(telemetry_windows["humidity"]) >= 10:
+            t_change = max(temp_win) - min(temp_win)
+            h_win = telemetry_windows["humidity"]
+            h_change = max(h_win) - min(h_win)
+            if t_change >= 2.0 and h_change == 0.0:
+                plausibility_failed = True
+                plausibility_reasons.append("Sensor decorrelation (temp changed, humidity static)")
+
+        # Check D: Phantom Door Event (Rapid Toggling)
+        if len(door_win) >= 6:
+            transitions = 0
+            for k in range(len(door_win) - 5, len(door_win)):
+                if door_win[k] != door_win[k-1]:
+                    transitions += 1
+            if transitions >= 3:
+                plausibility_failed = True
+                plausibility_reasons.append("Phantom door toggling (rapid state switches)")
+
+        plausibility_reason = "; ".join(plausibility_reasons) if plausibility_failed else ""
             
         # Re-flatten the payload for the frontend UI (SSE)
         flat_telemetry = {
@@ -165,6 +318,10 @@ def on_mqtt_message(client, userdata, msg):
             "roll": roll,
             "door_state": door_state,
             "threat_score": threat_score,
+            "anomaly_detected": anomaly_detected,
+            "anomaly_reason": anomaly_reason,
+            "plausibility_failed": plausibility_failed,
+            "plausibility_reason": plausibility_reason,
         }
         
         last_telemetry = flat_telemetry
@@ -377,6 +534,55 @@ async def get_log_report(log_id: str, format: str = "json"):
         info["sensor_analysis"],
     )
     return JSONResponse(content=json_report)
+
+
+@app.get("/api/logs/{log_id}/verify-record/{record_index}")
+async def verify_record_merkle(log_id: str, record_index: int):
+    """Generate a Merkle proof and verify a specific record in the log."""
+    if log_id not in uploaded_logs:
+        return JSONResponse(status_code=404, content={"error": "Log not found"})
+
+    info = uploaded_logs[log_id]
+    records = info["records"]
+
+    if record_index < 0 or record_index >= len(records):
+        return JSONResponse(status_code=400, content={"error": "Record index out of range"})
+
+    # Checkpoint blocks of size 10
+    checkpoint_id = record_index // 10
+    start_idx = checkpoint_id * 10
+    end_idx = min(start_idx + 9, len(records) - 1)
+
+    block_hashes = [r.hash for r in records[start_idx:end_idx + 1]]
+    root_hash = compute_merkle_root(block_hashes)
+
+    local_index = record_index - start_idx
+    proof = generate_merkle_proof(block_hashes, local_index)
+    target_hash = records[record_index].hash
+    is_valid = verify_merkle_proof(target_hash, proof, root_hash)
+
+    # Check if there is an embedded checkpoint in metadata
+    has_checkpoint = False
+    embedded_root = None
+    checkpoint_record_idx = start_idx + 9
+    if checkpoint_record_idx < len(records):
+        checkpoint_rec = records[checkpoint_record_idx]
+        if isinstance(checkpoint_rec.metadata, dict) and "merkle_root" in checkpoint_rec.metadata:
+            has_checkpoint = True
+            embedded_root = checkpoint_rec.metadata["merkle_root"]
+
+    return JSONResponse(content={
+        "record_index": record_index,
+        "target_hash": target_hash,
+        "block_hashes": block_hashes,
+        "proof": proof,
+        "root_hash": root_hash,
+        "is_valid": is_valid,
+        "has_checkpoint": has_checkpoint,
+        "embedded_root": embedded_root,
+        "checkpoint_id": checkpoint_id,
+        "span": [start_idx, end_idx]
+    })
 
 
 # ── Live Telemetry & Phase 3 Mocks ────────────────────────────────────────────

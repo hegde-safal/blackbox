@@ -1,0 +1,190 @@
+{
+  "version": "1.0",
+  "device_id": "DEV-CC-LIVE-001",
+  "genesis_hash": "bb859940c9368443e5e656ce3a5ffefd4caefdaeb4c538afdb5c7b33f5f0638f",
+  "record_count": 5,
+  "chain_head": "54b047d1eab039afc78067776aef5cc26325046610f96e80e48ed256df881183",
+  "exported_at": "2026-06-24T17:25:59.746583+00:00",
+  "records": [
+    {
+      "device_id": "DEV-CC-LIVE-001",
+      "index": 0,
+      "metadata": {
+        "pitch": 0.0,
+        "roll": 0.0,
+        "threat_score": 0,
+        "public_key": "aa581d3020692822564e4c1bea3d1218e737e60efde2f2bf5884de547713b09469dbe4497f4cee0d48f90094340d4175f10d4defe1a9b933380792e2465546dd"
+      },
+      "prev_hash": "bb859940c9368443e5e656ce3a5ffefd4caefdaeb4c538afdb5c7b33f5f0638f",
+      "readings": [
+        {
+          "sensor_type": "door_state",
+          "unit": "binary",
+          "value": 0
+        },
+        {
+          "sensor_type": "humidity",
+          "unit": "%RH",
+          "value": 50.0
+        },
+        {
+          "sensor_type": "temperature",
+          "unit": "C",
+          "value": 25.0
+        },
+        {
+          "sensor_type": "vibration",
+          "unit": "g",
+          "value": 9.81
+        }
+      ],
+      "timestamp": "2026-06-24T17:25:59.746583Z",
+      "hash": "5d9e9ba25affdac579e92375e9a290a172192e6856a3252e79e2e3de3ba26b05",
+      "ecdsa_signature": "MEQCICiSpSBq0n8lodJLl2kNh5vix/BLtgF2qNr30GqGKRvOAiA6S8JUNmj1yZmb5i6R4e5O8YVKYWNHeLKEU4HHi4zO4g=="
+    },
+    {
+      "device_id": "DEV-CC-LIVE-001",
+      "index": 1,
+      "metadata": {
+        "pitch": 0.0,
+        "roll": 0.0,
+        "threat_score": 0,
+        "public_key": "aa581d3020692822564e4c1bea3d1218e737e60efde2f2bf5884de547713b09469dbe4497f4cee0d48f90094340d4175f10d4defe1a9b933380792e2465546dd"
+      },
+      "prev_hash": "5d9e9ba25affdac579e92375e9a290a172192e6856a3252e79e2e3de3ba26b05",
+      "readings": [
+        {
+          "sensor_type": "door_state",
+          "unit": "binary",
+          "value": 0
+        },
+        {
+          "sensor_type": "humidity",
+          "unit": "%RH",
+          "value": 50.0
+        },
+        {
+          "sensor_type": "temperature",
+          "unit": "C",
+          "value": 25.0
+        },
+        {
+          "sensor_type": "vibration",
+          "unit": "g",
+          "value": 9.81
+        }
+      ],
+      "timestamp": "2026-06-24T17:25:59.746583Z",
+      "hash": "8a96dde9e3200ea710748b7f680295e8dda0fcd56ef03e27bcf148fb1903c26a",
+      "ecdsa_signature": "MEYCIQCr/Q+mmkCUUGS4KrteIWXyFUXmlY4sRWZ5d/ZwM04d+wIhAIf1ix01t5A7BnYqJwgzTAl80b8wrU8i1FiSz+CXSLA9"
+    },
+    {
+      "device_id": "DEV-CC-LIVE-001",
+      "index": 2,
+      "metadata": {
+        "pitch": 0.0,
+        "roll": 0.0,
+        "threat_score": 0,
+        "public_key": "aa581d3020692822564e4c1bea3d1218e737e60efde2f2bf5884de547713b09469dbe4497f4cee0d48f90094340d4175f10d4defe1a9b933380792e2465546dd"
+      },
+      "prev_hash": "8a96dde9e3200ea710748b7f680295e8dda0fcd56ef03e27bcf148fb1903c26a",
+      "readings": [
+        {
+          "sensor_type": "door_state",
+          "unit": "binary",
+          "value": 0
+        },
+        {
+          "sensor_type": "humidity",
+          "unit": "%RH",
+          "value": 50.0
+        },
+        {
+          "sensor_type": "temperature",
+          "unit": "C",
+          "value": 25.0
+        },
+        {
+          "sensor_type": "vibration",
+          "unit": "g",
+          "value": 9.81
+        }
+      ],
+      "timestamp": "2026-06-24T17:25:59.746583Z",
+      "hash": "8ac245a9e89b01ed13bd34f328e1a45dbb34aa2c1b6c64f3701c39bbe7afffc6",
+      "ecdsa_signature": "MEQCICn9ucVS2rKRGydvbDsh7HUoXIY+LUPFdXuOhpxt/SqZAiBoESSFqiyDRO4kKv9G38f/MigANXMbTxxpHRsYemaSKA=="
+    },
+    {
+      "device_id": "DEV-CC-LIVE-001",
+      "index": 3,
+      "metadata": {
+        "pitch": 0.0,
+        "roll": 0.0,
+        "threat_score": 0,
+        "public_key": "aa581d3020692822564e4c1bea3d1218e737e60efde2f2bf5884de547713b09469dbe4497f4cee0d48f90094340d4175f10d4defe1a9b933380792e2465546dd"
+      },
+      "prev_hash": "8ac245a9e89b01ed13bd34f328e1a45dbb34aa2c1b6c64f3701c39bbe7afffc6",
+      "readings": [
+        {
+          "sensor_type": "door_state",
+          "unit": "binary",
+          "value": 0
+        },
+        {
+          "sensor_type": "humidity",
+          "unit": "%RH",
+          "value": 50.0
+        },
+        {
+          "sensor_type": "temperature",
+          "unit": "C",
+          "value": 25.0
+        },
+        {
+          "sensor_type": "vibration",
+          "unit": "g",
+          "value": 9.81
+        }
+      ],
+      "timestamp": "2026-06-24T17:25:59.746583Z",
+      "hash": "2cf4afdc5d96ad6de5fda707e54dd1907b8089808497fd412aa7d191f3760643",
+      "ecdsa_signature": "MEYCIQDM2pQ4fEH0rNxe+I5F0CPZ88zj7ekdmeLbsCu/9/7b0AIhANxdYlCjMQKKPOivIeVZcmhtwmmg/rmdaLwAT1XJ9oIp"
+    },
+    {
+      "device_id": "DEV-CC-LIVE-001",
+      "index": 4,
+      "metadata": {
+        "pitch": 0.0,
+        "roll": 0.0,
+        "threat_score": 0,
+        "public_key": "aa581d3020692822564e4c1bea3d1218e737e60efde2f2bf5884de547713b09469dbe4497f4cee0d48f90094340d4175f10d4defe1a9b933380792e2465546dd"
+      },
+      "prev_hash": "2cf4afdc5d96ad6de5fda707e54dd1907b8089808497fd412aa7d191f3760643",
+      "readings": [
+        {
+          "sensor_type": "door_state",
+          "unit": "binary",
+          "value": 0
+        },
+        {
+          "sensor_type": "humidity",
+          "unit": "%RH",
+          "value": 50.0
+        },
+        {
+          "sensor_type": "temperature",
+          "unit": "C",
+          "value": 25.0
+        },
+        {
+          "sensor_type": "vibration",
+          "unit": "g",
+          "value": 9.81
+        }
+      ],
+      "timestamp": "2026-06-24T17:25:59.746583Z",
+      "hash": "54b047d1eab039afc78067776aef5cc26325046610f96e80e48ed256df881183",
+      "ecdsa_signature": "MEYCIQDls/3MaDYYD5JMGMkPU5Bt9tsQ+01FPAQhR6+tZlfgGQIhANbGhUY+krgpaBH4vfzx2t9mKsOvn21mblL4VB3p85jB"
+    }
+  ]
+}

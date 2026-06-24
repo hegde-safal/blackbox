@@ -20,6 +20,7 @@ import base64
 import copy
 from dataclasses import dataclass, field, asdict
 import ecdsa
+import ecdsa.util
 from datetime import datetime, timezone
 from typing import Optional
 
@@ -43,6 +44,43 @@ def canonical_json(data: dict) -> str:
     return json.dumps(data, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
 
 
+def hardware_canonical_json(data, key=None, parent_dict=None) -> str:
+    """
+    Produce a canonical JSON string that exactly matches the fixed-point 
+    float representations constructed manually in the ESP32 firmware.
+    """
+    if isinstance(data, dict):
+        items = []
+        for k in sorted(data.keys()):
+            items.append(f'"{k}":{hardware_canonical_json(data[k], k, data)}')
+        return "{" + ",".join(items) + "}"
+    elif isinstance(data, list):
+        return "[" + ",".join(hardware_canonical_json(x, key, parent_dict) for x in data) + "]"
+    elif isinstance(data, str):
+        return json.dumps(data, ensure_ascii=False)
+    elif isinstance(data, bool):
+        return "true" if data else "false"
+    elif isinstance(data, (int, float)):
+        # Emulate ESP32 String(val, precision) formatting
+        if parent_dict and isinstance(parent_dict, dict) and parent_dict.get("sensor_type"):
+            sensor_type = parent_dict["sensor_type"]
+            if key == "value":
+                if sensor_type == "vibration":
+                    return f"{float(data):.3f}"
+                elif sensor_type in ("temperature", "humidity"):
+                    return f"{float(data):.1f}"
+                elif sensor_type == "door_state":
+                    return f"{int(data)}"
+        
+        if key in ("pitch", "roll"):
+            return f"{float(data):.1f}"
+            
+        return str(data)
+    elif data is None:
+        return "null"
+    return json.dumps(data)
+
+
 def compute_hash(data_str: str) -> str:
     """Compute SHA-256 hex digest of a UTF-8 string."""
     return hashlib.sha256(data_str.encode("utf-8")).hexdigest()
@@ -53,13 +91,85 @@ def sign_ecdsa(private_key: ecdsa.SigningKey, data_str: str) -> str:
     signature = private_key.sign(data_str.encode("utf-8"), hashfunc=hashlib.sha256)
     return base64.b64encode(signature).decode("utf-8")
 
+
 def verify_ecdsa(public_key: ecdsa.VerifyingKey, signature_b64: str, data_str: str) -> bool:
-    """Verify an ECDSA signature."""
+    """Verify an ECDSA signature (supporting both raw and DER formats)."""
     try:
         signature = base64.b64decode(signature_b64)
-        return public_key.verify(signature, data_str.encode("utf-8"), hashfunc=hashlib.sha256)
+        try:
+            # Try raw signature first (simulation/mock logs)
+            return public_key.verify(signature, data_str.encode("utf-8"), hashfunc=hashlib.sha256)
+        except ecdsa.BadSignatureError:
+            # Fall back to decoding ASN.1 DER signature (mbedtls output)
+            return public_key.verify(signature, data_str.encode("utf-8"), hashfunc=hashlib.sha256, sigdecode=ecdsa.util.sigdecode_der)
     except (ecdsa.BadSignatureError, ValueError, TypeError):
         return False
+
+
+# ─── Merkle Tree Utilities (PRD §6.3 scalable auditing) ───────────────────────
+
+def compute_merkle_root(leaf_hashes: list[str]) -> str:
+    """Compute the Merkle root hash of a list of leaf hashes."""
+    if not leaf_hashes:
+        return ""
+    
+    current_level = [hashlib.sha256(h.encode("utf-8")).hexdigest() for h in leaf_hashes]
+    
+    while len(current_level) > 1:
+        next_level = []
+        for i in range(0, len(current_level), 2):
+            left = current_level[i]
+            right = current_level[i + 1] if i + 1 < len(current_level) else left
+            combined = hashlib.sha256((left + right).encode("utf-8")).hexdigest()
+            next_level.append(combined)
+        current_level = next_level
+        
+    return current_level[0]
+
+
+def generate_merkle_proof(leaf_hashes: list[str], leaf_index: int) -> list[dict]:
+    """
+    Generate a Merkle proof for a given leaf index.
+    Returns a list of dicts: [{"sibling": str, "is_left": bool}, ...]
+    """
+    if not leaf_hashes or leaf_index < 0 or leaf_index >= len(leaf_hashes):
+        return []
+        
+    current_level = [hashlib.sha256(h.encode("utf-8")).hexdigest() for h in leaf_hashes]
+    proof = []
+    idx = leaf_index
+    
+    while len(current_level) > 1:
+        if idx % 2 == 0:
+            sibling = current_level[idx + 1] if idx + 1 < len(current_level) else current_level[idx]
+            proof.append({"sibling": sibling, "is_left": False})
+        else:
+            sibling = current_level[idx - 1]
+            proof.append({"sibling": sibling, "is_left": True})
+        idx = idx // 2
+        
+        next_level = []
+        for i in range(0, len(current_level), 2):
+            left = current_level[i]
+            right = current_level[i + 1] if i + 1 < len(current_level) else left
+            combined = hashlib.sha256((left + right).encode("utf-8")).hexdigest()
+            next_level.append(combined)
+        current_level = next_level
+        
+    return proof
+
+
+def verify_merkle_proof(leaf_hash: str, proof: list[dict], root_hash: str) -> bool:
+    """Verify that a leaf_hash with a Merkle proof resolves to root_hash."""
+    current = hashlib.sha256(leaf_hash.encode("utf-8")).hexdigest()
+    for step in proof:
+        sibling = step["sibling"]
+        if step["is_left"]:
+            combined = hashlib.sha256((sibling + current).encode("utf-8")).hexdigest()
+        else:
+            combined = hashlib.sha256((current + sibling).encode("utf-8")).hexdigest()
+        current = combined
+    return current == root_hash
 
 
 # ─── Genesis Anchor (PRD §3.1 gap: bootstrap trust) ─────────────────────────
@@ -108,19 +218,23 @@ class LogRecord:
         """
         The canonical payload used to compute this record's hash.
         Includes all fields EXCEPT hash and ecdsa_signature (those are derived).
+        Filters out Merkle checkpoint fields to avoid circular dependencies.
         """
+        meta_to_hash = {k: v for k, v in self.metadata.items() if k not in ("merkle_root", "checkpoint_id", "checkpoint_span")}
         return {
             "index": self.index,
             "timestamp": self.timestamp,
             "device_id": self.device_id,
             "readings": self.readings,
             "prev_hash": self.prev_hash,
-            "metadata": self.metadata,
+            "metadata": meta_to_hash,
         }
 
     def to_dict(self) -> dict:
         """Full record as a dictionary (for JSON export)."""
         d = self.payload_dict()
+        # Restore full metadata including checkpoints for serialization
+        d["metadata"] = self.metadata
         d["hash"] = self.hash
         if self.ecdsa_signature:
             d["ecdsa_signature"] = self.ecdsa_signature
@@ -223,6 +337,16 @@ class HashChain:
         if self.ecdsa_private_key:
             ecdsa_signature = sign_ecdsa(self.ecdsa_private_key, record_hash)
 
+        # Checkpoint: Every 10th record, compute Merkle root over the last 10 record hashes
+        meta = metadata or {}
+        if (index + 1) % 10 == 0:
+            block_hashes = [r.hash for r in self.records[-(10-1):]] + [record_hash]
+            root = compute_merkle_root(block_hashes)
+            meta = meta.copy()
+            meta["merkle_root"] = root
+            meta["checkpoint_id"] = (index + 1) // 10 - 1
+            meta["checkpoint_span"] = [index - 9, index]
+
         record = LogRecord(
             index=index,
             timestamp=timestamp,
@@ -231,7 +355,7 @@ class HashChain:
             prev_hash=prev_hash,
             hash=record_hash,
             ecdsa_signature=ecdsa_signature,
-            metadata=metadata or {},
+            metadata=meta,
         )
 
         self.records.append(record)
@@ -369,6 +493,13 @@ def verify_chain(
         canonical = canonical_json(payload)
         expected_hash = compute_hash(record.prev_hash + canonical)
 
+        # Fall back to hardware-aware canonicalization if JCS doesn't match
+        if record.hash != expected_hash:
+            canonical_hw = hardware_canonical_json(payload)
+            expected_hash_hw = compute_hash(record.prev_hash + canonical_hw)
+            if record.hash == expected_hash_hw:
+                expected_hash = expected_hash_hw
+
         if record.hash != expected_hash:
             rv.is_valid = False
             rv.errors.append(
@@ -377,10 +508,43 @@ def verify_chain(
             )
 
         # Check 4: ECDSA Signature validity (if key available)
-        if ecdsa_public_key and record.ecdsa_signature:
-            if not verify_ecdsa(ecdsa_public_key, record.ecdsa_signature, record.hash):
+        pub_key = ecdsa_public_key
+        if not pub_key and isinstance(record.metadata, dict) and "public_key" in record.metadata:
+            try:
+                pub_key_str = record.metadata["public_key"]
+                if "-----BEGIN PUBLIC KEY-----" in pub_key_str:
+                    pub_key = ecdsa.VerifyingKey.from_pem(pub_key_str.encode("utf-8"))
+                else:
+                    pub_key_bytes = bytes.fromhex(pub_key_str)
+                    pub_key = ecdsa.VerifyingKey.from_string(pub_key_bytes, curve=ecdsa.NIST256p)
+            except Exception as ex:
+                rv.warnings.append(f"Failed to parse public key from metadata: {ex}")
+
+        if pub_key and record.ecdsa_signature:
+            if not verify_ecdsa(pub_key, record.ecdsa_signature, record.hash):
                 rv.is_valid = False
                 rv.errors.append("ECDSA signature verification failed — possible key compromise or forgery.")
+
+        # Check 5: Merkle Checkpoint validation
+        if isinstance(record.metadata, dict) and "merkle_root" in record.metadata:
+            checkpoint_root = record.metadata["merkle_root"]
+            span = record.metadata.get("checkpoint_span")
+            if span and len(span) == 2:
+                start_idx, end_idx = span
+                block_hashes = []
+                for k in range(start_idx, end_idx + 1):
+                    if k < len(records):
+                        block_hashes.append(records[k].hash)
+                
+                if len(block_hashes) == (end_idx - start_idx + 1):
+                    recomputed_root = compute_merkle_root(block_hashes)
+                    if recomputed_root != checkpoint_root:
+                        rv.is_valid = False
+                        rv.errors.append(
+                            f"Merkle root mismatch at checkpoint index {record.index}: "
+                            f"recomputed {recomputed_root[:16]}..., "
+                            f"stored {checkpoint_root[:16]}..."
+                        )
 
         # Check 5: Timestamp sanity (basic — non-decreasing)
         if i > 0:

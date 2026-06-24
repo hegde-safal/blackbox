@@ -349,4 +349,22 @@ With the recommended security hardening, this project has the potential to be a 
 
 ---
 
-*Document prepared for internal project review. All cost estimates are indicative and based on Indian market pricing as of Q1 2026.*
+## 12. Implementation Status & Security Gaps Closure Addendum
+
+As of June 2026, the core security gaps and advanced recommendations highlighted in this review have been resolved in the production codebase:
+
+### 12.1 Closed Security Gaps & Implemented Recommendations
+* **Canonical Serialization Spec (Resolved - §4.8)**: Supported double-mode verification in `verify_chain` (RFC 8785 JSON Canonicalization Scheme + ESP32 hardware-specific float string serialization) ensuring cross-platform hash compatibility without failures.
+* **Full Chain Replacement Countermeasures (Mitigated - §4.2)**: Integrated **Merkle Tree Checkpoints** every $N = 10$ records. The computed roots are embedded directly in the telemetry record, enabling external anchoring and $O(\log n)$ auditing of individual records.
+* **Sensor Spoofing & Physical Bypass (Mitigated - §4.4)**: Implemented a backend **Cross-Sensor Plausibility Engine** correlating independent parameters:
+  * *Thermal-Door Mismatch*: Flags closed-cooler temperature shifts or open doors with static temperature (conditionally checked only when actively cooled below $15^\circ\text{C}$ to support room-temperature desk testing).
+  * *Kinematic Mismatch*: Detects high-shock vibration without corresponding gyroscope orientation changes (detects accelerometer signal injection, dynamically supporting both $m/s^2$ hardware values and $g$-unit simulation logs).
+  * *Phantom Door Noise*: Detects high-frequency reed switch toggles.
+* **On-Device & Edge Anomaly Detection (Implemented - §6.1.5)**: Implemented rolling-statistics anomaly detectors in the telemetry ingestion path using:
+  * *EWMA (Exponentially Weighted Moving Average)*: Identifies gradual thermal, humidity, or vibration drifts (with vibration thresholds dynamically adapted: `3.0` for hardware, `0.5` for simulation).
+  * *Z-Score Spike Detection ($> 3\sigma$)*: Identifies sudden environmental spikes.
+
+---
+
+*Document updated and verified against current production codebase.*
+

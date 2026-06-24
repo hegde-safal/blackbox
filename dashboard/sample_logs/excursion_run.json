@@ -351,7 +351,13 @@
       "metadata": {
         "boot_count": 1,
         "firmware": "v0.1.0",
-        "battery_pct": 95.5
+        "battery_pct": 95.5,
+        "merkle_root": "842a92915d4223b091782874a77f5f16aa83620b85fc105aa58a90e53417a9fd",
+        "checkpoint_id": 0,
+        "checkpoint_span": [
+          0,
+          9
+        ]
       },
       "hash": "2dfee9d636d2eca42056cc23bfaa9a3ae41efcdd9b8332ccb8142adb12fd8dbf",
       "hmac_tag": "7e7d0ec1307ef572adb0c4778a23511714ea37eb3352311ca71bed84788b94a5"
@@ -701,7 +707,13 @@
       "metadata": {
         "boot_count": 1,
         "firmware": "v0.1.0",
-        "battery_pct": 90.5
+        "battery_pct": 90.5,
+        "merkle_root": "7f391a3683ea77815b677e69d624d2e006aa00a2f6075cfd40567aaff982d332",
+        "checkpoint_id": 1,
+        "checkpoint_span": [
+          10,
+          19
+        ]
       },
       "hash": "d535e24ac9cc02e40566389a4bf9a2a5c30b061aa2c0331cadc4c7a6ab0f5a08",
       "hmac_tag": "cdb4574aaeccc4ee26ac18452166c70437c2aad814e2dcaad39377d34b6ad3ac"
@@ -1051,7 +1063,13 @@
       "metadata": {
         "boot_count": 1,
         "firmware": "v0.1.0",
-        "battery_pct": 85.5
+        "battery_pct": 85.5,
+        "merkle_root": "33256f9d8b82c4f70dbb8c1d86c74ab375b7898bc0821f57304c2a8975f84764",
+        "checkpoint_id": 2,
+        "checkpoint_span": [
+          20,
+          29
+        ]
       },
       "hash": "e8cbba4a7738c09857e283eded5a552ae234098d58391939f13e6c7c9655bd30",
       "hmac_tag": "b6e4edd5c9f3419016cda6a345bd86a1ca3cb0d21881e94ff63e3fc18ef06e8a"
@@ -1401,7 +1419,13 @@
       "metadata": {
         "boot_count": 1,
         "firmware": "v0.1.0",
-        "battery_pct": 80.5
+        "battery_pct": 80.5,
+        "merkle_root": "322e154f6ebe9f7f61d9c5b8bc31870ac77bb2a1ce3d75fa01c0072f45688b6d",
+        "checkpoint_id": 3,
+        "checkpoint_span": [
+          30,
+          39
+        ]
       },
       "hash": "13da9ffde70e90e4511b39a15b6eb0fc591798af6af1c34c758a098b5c77103e",
       "hmac_tag": "43467ff29d45ce6c78d0e94de196e24a674bce7641b3a7e963fe2feb49454a89"
@@ -1751,7 +1775,13 @@
       "metadata": {
         "boot_count": 1,
         "firmware": "v0.1.0",
-        "battery_pct": 75.5
+        "battery_pct": 75.5,
+        "merkle_root": "de466d0f1bfe8a824ca175425a64dbff625a333cc2f22f381e964acb78614bfe",
+        "checkpoint_id": 4,
+        "checkpoint_span": [
+          40,
+          49
+        ]
       },
       "hash": "5f397dbfae6ae7423dcd0b661d39714c10d6f29d9e803111246e483b105a6311",
       "hmac_tag": "5a13315e5cf63ce3c4333d87fd75b24b6654259250727c2a3c6d4d83bf0150b3"
@@ -2101,7 +2131,13 @@
       "metadata": {
         "boot_count": 1,
         "firmware": "v0.1.0",
-        "battery_pct": 70.5
+        "battery_pct": 70.5,
+        "merkle_root": "dbdf12a74b29b061726998c55242d9b4ba9895d4ad8089775b9d182f27fce5fe",
+        "checkpoint_id": 5,
+        "checkpoint_span": [
+          50,
+          59
+        ]
       },
       "hash": "3302642418f0219789a562267b624faadfbeef8422e8b6a2fb1e197b474d7081",
       "hmac_tag": "4708f54f99d10f09cac406155bafd3289d817ac846ab59966b0182614ef2567c"
@@ -2451,7 +2487,13 @@
       "metadata": {
         "boot_count": 1,
         "firmware": "v0.1.0",
-        "battery_pct": 65.5
+        "battery_pct": 65.5,
+        "merkle_root": "64e0a65fcdb67455391c2877342082f0898425fd3389beaa932dfc5010bdd90f",
+        "checkpoint_id": 6,
+        "checkpoint_span": [
+          60,
+          69
+        ]
       },
       "hash": "89d2061bf81fb64a22d2fe1354a54b39ab979a337e9bfb634a08c4a926ea21c5",
       "hmac_tag": "6868d35496b10f96a83998d5ad622855343ee14fddfe3d5ef01a8b4ad505077e"
@@ -2801,7 +2843,13 @@
       "metadata": {
         "boot_count": 1,
         "firmware": "v0.1.0",
-        "battery_pct": 60.5
+        "battery_pct": 60.5,
+        "merkle_root": "103251448ee6d5a169bb1351e96f434f73064357e50699bc233fd695e5ddbe79",
+        "checkpoint_id": 7,
+        "checkpoint_span": [
+          70,
+          79
+        ]
       },
       "hash": "c2d716c47926f6f1f073b5fe687f63689cef964748a8faea31308cfb999fe916",
       "hmac_tag": "c72cbdb7092218e6678166e4c5262907c654cfac51f7524e4816a59fbb4d3e47"
@@ -3151,7 +3199,13 @@
       "metadata": {
         "boot_count": 1,
         "firmware": "v0.1.0",
-        "battery_pct": 55.5
+        "battery_pct": 55.5,
+        "merkle_root": "ba52e3587cb76e6e5921dd5873ca19047e92365e22acc082384468f6050040ec",
+        "checkpoint_id": 8,
+        "checkpoint_span": [
+          80,
+          89
+        ]
       },
       "hash": "470e3e3b074aba72f1cbd8731e6a311c1a1f5c46862bbbbabd8ff67e3cbd9732",
       "hmac_tag": "2e6bf1d75cd2e7abb93045b043c7206ebac81111fe572e5ca237b563cde7a2b5"
@@ -3501,7 +3555,13 @@
       "metadata": {
         "boot_count": 1,
         "firmware": "v0.1.0",
-        "battery_pct": 50.5
+        "battery_pct": 50.5,
+        "merkle_root": "bf8bac93d4108219f76fe0187c99c9b0c6e358749e7e1b6de26386e2173918ab",
+        "checkpoint_id": 9,
+        "checkpoint_span": [
+          90,
+          99
+        ]
       },
       "hash": "26a8ad55f99e8a1fb9a7181c11fed690eabd4a4f19f75c32f618ca663b2e9cfc",
       "hmac_tag": "a47dcce3c5ca99ccd12bd064fcc547eac20fcbeda2a83195bfa963cb79041c37"

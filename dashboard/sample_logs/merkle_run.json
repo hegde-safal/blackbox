@@ -1,0 +1,649 @@
+{
+  "version": "1.0",
+  "device_id": "DEV-MERKLE-AUDIT",
+  "genesis_hash": "bb859940c9368443e5e656ce3a5ffefd4caefdaeb4c538afdb5c7b33f5f0638f",
+  "record_count": 25,
+  "chain_head": "2690e37e82086bc52ce8c7d4e7e1022007c59044d479f91b161f58ddbe5fbbe4",
+  "exported_at": "2026-06-24T17:17:34.654056+00:00",
+  "records": [
+    {
+      "index": 0,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.0,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 60.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 1.2,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "bb859940c9368443e5e656ce3a5ffefd4caefdaeb4c538afdb5c7b33f5f0638f",
+      "metadata": {},
+      "hash": "b85200c420d566597257cca79b302feefde9bf121c7fabf6cae8e6166bc7b962"
+    },
+    {
+      "index": 1,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.5,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 62.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.1,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "b85200c420d566597257cca79b302feefde9bf121c7fabf6cae8e6166bc7b962",
+      "metadata": {},
+      "hash": "4c2b14efea93bb936b7604bf19f5d95bc4da4299e77e7a65d0403a814736a852"
+    },
+    {
+      "index": 2,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 5.0,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.1,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "4c2b14efea93bb936b7604bf19f5d95bc4da4299e77e7a65d0403a814736a852",
+      "metadata": {},
+      "hash": "4a29c0ac708648ef4f6eecaecc79a0f955bea1cc52a30dfa47af29fb51558d4e"
+    },
+    {
+      "index": 3,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 5.5,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 60.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.1,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "4a29c0ac708648ef4f6eecaecc79a0f955bea1cc52a30dfa47af29fb51558d4e",
+      "metadata": {},
+      "hash": "501aca1f813ebc92321dc06808b8478aee8b7fa34dece15b4237e54703c43545"
+    },
+    {
+      "index": 4,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 6.0,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 62.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 1.2,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "501aca1f813ebc92321dc06808b8478aee8b7fa34dece15b4237e54703c43545",
+      "metadata": {},
+      "hash": "4c8edb933e8b99491e5bf67dffd5c917a2040926b2122596b8b3d0879bc8ca13"
+    },
+    {
+      "index": 5,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.0,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.1,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "4c8edb933e8b99491e5bf67dffd5c917a2040926b2122596b8b3d0879bc8ca13",
+      "metadata": {},
+      "hash": "4b2a2db8b4942e9ed2d1ac55b056b10a1f298ec5cae950f289edf450e9389414"
+    },
+    {
+      "index": 6,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.5,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 60.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.1,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "4b2a2db8b4942e9ed2d1ac55b056b10a1f298ec5cae950f289edf450e9389414",
+      "metadata": {},
+      "hash": "0ed0a0ac2e9f3c777baf36afc0b6e9dc34abc8c32de2bcb93c4880f6b071f45c"
+    },
+    {
+      "index": 7,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 5.0,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 62.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.1,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "0ed0a0ac2e9f3c777baf36afc0b6e9dc34abc8c32de2bcb93c4880f6b071f45c",
+      "metadata": {},
+      "hash": "5a689dcb6ff41bf1ee062ac73624043bf5e0493a89dd8c9610e3690ea9ae9e32"
+    },
+    {
+      "index": 8,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 5.5,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 1.2,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "5a689dcb6ff41bf1ee062ac73624043bf5e0493a89dd8c9610e3690ea9ae9e32",
+      "metadata": {},
+      "hash": "6ecff3ea02012d273a050c78c4ee3804d912f8d36939cd0c07457731e1240092"
+    },
+    {
+      "index": 9,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 6.0,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 60.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.1,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "6ecff3ea02012d273a050c78c4ee3804d912f8d36939cd0c07457731e1240092",
+      "metadata": {
+        "merkle_root": "39bd96b5d8f7799d4dc7bd2c8a7cb8e897c2855aec06db4d70b0162f1a32fd3a",
+        "checkpoint_id": 0,
+        "checkpoint_span": [
+          0,
+          9
+        ]
+      },
+      "hash": "03540110284bb399e72364ab6e49a56688a106f6a3816660a7dbb43c43ea805c"
+    },
+    {
+      "index": 10,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.0,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 62.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.1,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "03540110284bb399e72364ab6e49a56688a106f6a3816660a7dbb43c43ea805c",
+      "metadata": {},
+      "hash": "4d49bcc5304947e651f0784ab7054977904c98877d6bee9cf9183aa036815cc8"
+    },
+    {
+      "index": 11,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.5,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.1,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "4d49bcc5304947e651f0784ab7054977904c98877d6bee9cf9183aa036815cc8",
+      "metadata": {},
+      "hash": "f354687b2a78ecf313b1ed2f46c288224e3ae962363bac97ab7a972dbd3ce633"
+    },
+    {
+      "index": 12,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 5.0,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 60.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 1.2,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "f354687b2a78ecf313b1ed2f46c288224e3ae962363bac97ab7a972dbd3ce633",
+      "metadata": {},
+      "hash": "86a507659d777c8da0aad02d7321d3bd3d43a554a6f13ab933b35a98c86fe873"
+    },
+    {
+      "index": 13,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 5.5,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 62.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.1,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "86a507659d777c8da0aad02d7321d3bd3d43a554a6f13ab933b35a98c86fe873",
+      "metadata": {},
+      "hash": "910f961792b4dae8adda3f8a6ab5a00f7697e44d6c50a67603bac5ff08189917"
+    },
+    {
+      "index": 14,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 6.0,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.1,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "910f961792b4dae8adda3f8a6ab5a00f7697e44d6c50a67603bac5ff08189917",
+      "metadata": {},
+      "hash": "374ebe1fcbcd5e13d6c38edcb9632baa32851cc762dd47d070af80db5653f6ab"
+    },
+    {
+      "index": 15,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.0,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 60.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.1,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "374ebe1fcbcd5e13d6c38edcb9632baa32851cc762dd47d070af80db5653f6ab",
+      "metadata": {},
+      "hash": "59b9c51773025385420a9511667963cfaa36c1adffc828c428f59deca5f506b4"
+    },
+    {
+      "index": 16,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.5,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 62.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 1.2,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "59b9c51773025385420a9511667963cfaa36c1adffc828c428f59deca5f506b4",
+      "metadata": {},
+      "hash": "6f761e1a61c55f8a75442e1ec2a1b9b2d634c7e36eabb3bc13fde5d9864d82e8"
+    },
+    {
+      "index": 17,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 5.0,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.1,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "6f761e1a61c55f8a75442e1ec2a1b9b2d634c7e36eabb3bc13fde5d9864d82e8",
+      "metadata": {},
+      "hash": "d9740c2876af5815b85b2a9bda80374173495e1aefcd8956830200daafb01b1d"
+    },
+    {
+      "index": 18,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 5.5,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 60.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.1,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "d9740c2876af5815b85b2a9bda80374173495e1aefcd8956830200daafb01b1d",
+      "metadata": {},
+      "hash": "033a8c04b5853ff95ba9c221c7f6e086ea6044f3ea9fc11b024b4c845895858f"
+    },
+    {
+      "index": 19,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 6.0,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 62.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.1,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "033a8c04b5853ff95ba9c221c7f6e086ea6044f3ea9fc11b024b4c845895858f",
+      "metadata": {
+        "merkle_root": "b764d3ebf80925f7834c07dbd07c985fd7283dab45d57f34a9e5385832837c9a",
+        "checkpoint_id": 1,
+        "checkpoint_span": [
+          10,
+          19
+        ]
+      },
+      "hash": "e68bbe4674a6ffda26015af2ee5f224aa478980870d0c10c5f4711f545a1f5eb"
+    },
+    {
+      "index": 20,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.0,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 1.2,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "e68bbe4674a6ffda26015af2ee5f224aa478980870d0c10c5f4711f545a1f5eb",
+      "metadata": {},
+      "hash": "b9a837eeafeba1510d53c4e5d2205721a8dfd5dfbef7eee165571ac9c475e94e"
+    },
+    {
+      "index": 21,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 4.5,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 60.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.1,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "b9a837eeafeba1510d53c4e5d2205721a8dfd5dfbef7eee165571ac9c475e94e",
+      "metadata": {},
+      "hash": "863a6ab1fb3f896fe46af82e4c93df7cd747232ac1a99f23ee5707b83523ac6c"
+    },
+    {
+      "index": 22,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 5.0,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 62.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.1,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "863a6ab1fb3f896fe46af82e4c93df7cd747232ac1a99f23ee5707b83523ac6c",
+      "metadata": {},
+      "hash": "4b28138203aefb14862562a8308b3007cf5fa80f6cc02d3d3a5945c769894416"
+    },
+    {
+      "index": 23,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 5.5,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 64.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 0.1,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "4b28138203aefb14862562a8308b3007cf5fa80f6cc02d3d3a5945c769894416",
+      "metadata": {},
+      "hash": "774980202ef79be0cd187f035694c7197f08f534dc8f26d83f7a715e56035601"
+    },
+    {
+      "index": 24,
+      "timestamp": "2026-06-24T17:17:34.654056+00:00",
+      "device_id": "DEV-MERKLE-AUDIT",
+      "readings": [
+        {
+          "sensor_type": "temperature",
+          "value": 6.0,
+          "unit": "C"
+        },
+        {
+          "sensor_type": "humidity",
+          "value": 60.0,
+          "unit": "%RH"
+        },
+        {
+          "sensor_type": "vibration",
+          "value": 1.2,
+          "unit": "g"
+        }
+      ],
+      "prev_hash": "774980202ef79be0cd187f035694c7197f08f534dc8f26d83f7a715e56035601",
+      "metadata": {},
+      "hash": "2690e37e82086bc52ce8c7d4e7e1022007c59044d479f91b161f58ddbe5fbbe4"
+    }
+  ]
+}

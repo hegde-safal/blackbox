@@ -44,18 +44,24 @@ graph TD
         BG["Paho-MQTT Daemon Thread"]
         API["FastAPI Event Loop"]
         VERIFY["Offline ECDSA Verifier"]
+        ANOMALY["Anomaly & Plausibility Engine"]
+        MERKLE["Merkle Audit Engine"]
         SMS["Twilio SMS Webhook"]
         
         subgraph Web UI ["Frontend Client"]
             SSE["Server-Sent Events (SSE)"]
             THREED["Three.js 3D Digital Twin"]
             MAP["Leaflet.js Geospatial Map"]
+            AUDIT["Merkle Audit Tool"]
         end
         
         BG <--> API
         API --> VERIFY
+        API --> ANOMALY
         API --> SMS
         API --> SSE
+        API <--> MERKLE
+        MERKLE <--> AUDIT
         SSE --> THREED
         SSE --> MAP
     end
@@ -65,7 +71,7 @@ graph TD
 ```
 
 ## 2. Telemetry & Alert Workflow
-This flowchart tracks the exact lifecycle of a single sensor reading, from physical detection all the way to cloud rendering and SMS alerts.
+This flowchart tracks the exact lifecycle of a single sensor reading, from physical detection all the way to cloud rendering, statistical anomaly processing, and SMS alerts.
 
 ```mermaid
 flowchart TD
@@ -89,7 +95,8 @@ flowchart TD
     subgraph Dashboard Cloud Processing
         direction TB
         Recv["Receive MQTT Payload"] --> Parse["Parse JSON & Verify Format"]
-        Parse --> Stream["Push data via SSE to Web UI"]
+        Parse --> AnomalyCheck["Run Anomaly & Plausibility Check"]
+        AnomalyCheck --> Stream["Push data + anomaly/plausibility status via SSE"]
         Stream --> Render["Rotate 3D Twin & Update Live Stats"]
         Parse --> CheckAlert{"Threat >= 50 or Door Open?"}
         
